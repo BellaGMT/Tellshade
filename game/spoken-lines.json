@@ -1,0 +1,5478 @@
+[
+ [
+  0,
+  "There’s a seat here for someone called Conscience."
+ ],
+ [
+  0,
+  "Does anyone else hear the rain getting louder?"
+ ],
+ [
+  0,
+  "Wait. Nobody touch the desk."
+ ],
+ [
+  0,
+  "I heard two bells. Who rang the second?"
+ ],
+ [
+  0,
+  "There’s a foreman in tomorrow’s paper. Funny thing. He’s been dead fifteen years."
+ ],
+ [
+  0,
+  "An envelope came to my desk. The flap was sealed with flour and water. I know a kitchen when I smell one."
+ ],
+ [
+  0,
+  "I had a pencil in one hand and my book in the other. Please don’t ask what I was writing."
+ ],
+ [
+  0,
+  "Fine. I wrote an accusation before I had a witness. I came here to kill a story."
+ ],
+ [
+  0,
+  "Find me the truth about the new will. I’ll give you my editor’s instruction in his own hand."
+ ],
+ [
+  0,
+  "I don’t give out names. Especially to people who ask nicely."
+ ],
+ [
+  0,
+  "Thank you. Give me a second to find my pencil."
+ ],
+ [
+  0,
+  "I came for a story. I would have preferred an interview."
+ ],
+ [
+  0,
+  "I ask questions for a living. I don’t supply verdicts."
+ ],
+ [
+  0,
+  "I print the story. My source stays out of it."
+ ],
+ [
+  0,
+  "Inez Rios. The Gazette. May I quote you?"
+ ],
+ [
+  0,
+  "I’ve got ink on my cuff again."
+ ],
+ [
+  0,
+  "Who told you I had a notebook?"
+ ],
+ [
+  0,
+  "Don’t turn round. He’s listening."
+ ],
+ [
+  0,
+  "Leave her out of this!"
+ ],
+ [
+  0,
+  "Wait. Did that come from the library?"
+ ],
+ [
+  0,
+  "Help! Somebody, over here!"
+ ],
+ [
+  0,
+  "Oh, that’s good."
+ ],
+ [
+  0,
+  "I can’t write his name. Just give me a minute."
+ ],
+ [
+  0,
+  "I thought I heard someone in the library. But when I opened the door, there was nobody there."
+ ],
+ [
+  0,
+  "I was there. I saw the desk."
+ ],
+ [
+  0,
+  "Did you see him fall?"
+ ],
+ [
+  0,
+  "I don’t know. Ask me another way."
+ ],
+ [
+  0,
+  "I can wait."
+ ],
+ [
+  0,
+  "Do you mean before the lights went out?"
+ ],
+ [
+  0,
+  "That’s not what you told me."
+ ],
+ [
+  0,
+  "Hold on. I’m still writing."
+ ],
+ [
+  1,
+  "Do come in. We were just discussing discretion."
+ ],
+ [
+  1,
+  "I told you to take the little stairs."
+ ],
+ [
+  1,
+  "He’s dead. Is that what you’re telling me?"
+ ],
+ [
+  1,
+  "You kept the letter, didn’t you?"
+ ],
+ [
+  1,
+  "If you’re here to sell me a scandal, at least spare me the family discount."
+ ],
+ [
+  1,
+  "The printer sent Father the bill. He paid for the first run himself. You thought that little hatchet job was your editor’s idea?"
+ ],
+ [
+  1,
+  "I was waiting for someone on the little stairs. I’d almost prefer you thought I was with Father."
+ ],
+ [
+  1,
+  "Yes, I offered money. Eight cottages stand between Father and a very profitable sale. Count the children at breakfast."
+ ],
+ [
+  1,
+  "Show me the letter with my seal. I’ll put my inheritance on the table. You may find it amusing."
+ ],
+ [
+  1,
+  "Back already? I thought a journalist preferred listening at doors."
+ ],
+ [
+  1,
+  "Father? … Father, please."
+ ],
+ [
+  1,
+  "I’m sorry. Whatever you wanted to ask me earlier… I can’t."
+ ],
+ [
+  1,
+  "They keep calling him the deceased. His name was Gideon."
+ ],
+ [
+  1,
+  "Have you ever tried to keep anything from a printer?"
+ ],
+ [
+  1,
+  "Thank you. Everyone else wants something of him, even now."
+ ],
+ [
+  1,
+  "You can quarrel with your father and still want him to come home."
+ ],
+ [
+  1,
+  "You’ll have to manage the accusation yourself."
+ ],
+ [
+  1,
+  "You expect confidence on credit?"
+ ],
+ [
+  1,
+  "Was anyone there who can confirm that?"
+ ],
+ [
+  1,
+  "The library. Very well."
+ ],
+ [
+  1,
+  "I’ll speak to them myself."
+ ],
+ [
+  1,
+  "Vera Blackwood. I’m afraid you’ve just met my father."
+ ],
+ [
+  1,
+  "Tea? The coffee has rather given up."
+ ],
+ [
+  1,
+  "Who let you into his study?"
+ ],
+ [
+  1,
+  "No names. There are people in the hall."
+ ],
+ [
+  1,
+  "Don’t you dare speak for him!"
+ ],
+ [
+  1,
+  "Oh, good heavens. What was that?"
+ ],
+ [
+  1,
+  "Help! Please, somebody help us!"
+ ],
+ [
+  1,
+  "Ha ha ha! How perfectly dreadful."
+ ],
+ [
+  1,
+  "Father? Father, please. Open your eyes."
+ ],
+ [
+  1,
+  "I thought I heard someone in the library. But when I opened the door, there was nobody there."
+ ],
+ [
+  1,
+  "You were the last person to see him, weren’t—"
+ ],
+ [
+  1,
+  "No! You don’t get to decide that!"
+ ],
+ [
+  1,
+  "Whatever do you mean?"
+ ],
+ [
+  1,
+  "I wasn’t finished."
+ ],
+ [
+  1,
+  "Where were you when the lights went out?"
+ ],
+ [
+  1,
+  "I’d sooner hear that from you."
+ ],
+ [
+  1,
+  "Not here. They’ll hear us."
+ ],
+ [
+  2,
+  "These figures don’t add up, Nell."
+ ],
+ [
+  2,
+  "Six pounds a month. How long do you expect me to hide it?"
+ ],
+ [
+  2,
+  "Somebody has been through the accounts."
+ ],
+ [
+  2,
+  "I counted three seconds between the bells."
+ ],
+ [
+  2,
+  "If he offers to show you the figures, ask for the ones in pencil."
+ ],
+ [
+  2,
+  "This one? Every month. Even before it arrived. I did suggest we call it flowers."
+ ],
+ [
+  2,
+  "I was counting between the sounds. I got to three. Then I started counting again."
+ ],
+ [
+  2,
+  "Six pounds. I entered it once a month so a woman who officially drowned could afford to live."
+ ],
+ [
+  2,
+  "Bring me Nell’s private ledger. I can tell you where every shilling went."
+ ],
+ [
+  2,
+  "The gentleman bills by the visit. I file the receipts."
+ ],
+ [
+  2,
+  "Would you mind staying until my hands stop?"
+ ],
+ [
+  2,
+  "One can’t balance a family the way one balances a book."
+ ],
+ [
+  2,
+  "I can account for money. People are rather more difficult."
+ ],
+ [
+  2,
+  "I’ve already signed quite enough for one evening."
+ ],
+ [
+  2,
+  "Where were you when the lights went out?"
+ ],
+ [
+  2,
+  "Was anyone there who can confirm that?"
+ ],
+ [
+  2,
+  "The library. Very well."
+ ],
+ [
+  2,
+  "I’ll speak to them myself."
+ ],
+ [
+  2,
+  "Ada Finch. I keep Mr Blackwood’s books."
+ ],
+ [
+  2,
+  "Two sugars. No, one. Thank you."
+ ],
+ [
+  2,
+  "Who put that figure there?"
+ ],
+ [
+  2,
+  "Those are copies. I’ve kept the originals."
+ ],
+ [
+  2,
+  "I said I’d counted them!"
+ ],
+ [
+  2,
+  "That was someone screaming, wasn’t it?"
+ ],
+ [
+  2,
+  "Help! Please! We need a doctor!"
+ ],
+ [
+  2,
+  "Oh, dear."
+ ],
+ [
+  2,
+  "We were just speaking to him."
+ ],
+ [
+  2,
+  "I thought I heard someone in the library. But when I opened the door, there was nobody there."
+ ],
+ [
+  2,
+  "I checked the figures twice."
+ ],
+ [
+  2,
+  "Three times, perhaps. Why do you ask?"
+ ],
+ [
+  2,
+  "I can’t quite follow. Which entry?"
+ ],
+ [
+  2,
+  "Please stop."
+ ],
+ [
+  2,
+  "Did anyone see you when the lights failed?"
+ ],
+ [
+  2,
+  "No, wait. I can’t do sums with you staring at me."
+ ],
+ [
+  2,
+  "I’ve lost my place again."
+ ],
+ [
+  3,
+  "The bridge is gone. We’re here for the night."
+ ],
+ [
+  3,
+  "In a glass box at the town hall. The one I pledged was a copy. Twice, if you’re being particular."
+ ],
+ [
+  3,
+  "I went to find the pianist. The music continued without him. Damned clever instrument."
+ ],
+ [
+  3,
+  "Stand back. Nobody touches anything. Who saw him last?"
+ ],
+ [
+  3,
+  "Where were you when the lights went out?"
+ ],
+ [
+  3,
+  "But I could see you when the light failed. Was anyone there who can confirm that?"
+ ],
+ [
+  3,
+  "Was anyone there who can confirm that?"
+ ],
+ [
+  3,
+  "Rios. I knew a reporter once. He got the date of my death precisely right and the year rather badly wrong."
+ ],
+ [
+  3,
+  "Very kind. Give me something useful to do."
+ ],
+ [
+  3,
+  "General Vale. Retired. The habit persists."
+ ],
+ [
+  3,
+  "Bad night for the bridge."
+ ],
+ [
+  3,
+  "Who gave you leave to do that?"
+ ],
+ [
+  3,
+  "Between ourselves, I know that voice."
+ ],
+ [
+  3,
+  "Quiet! Everyone stay where you are!"
+ ],
+ [
+  3,
+  "God almighty. Get back!"
+ ],
+ [
+  3,
+  "Help! Get a doctor in here!"
+ ],
+ [
+  3,
+  "Ha! Very good."
+ ],
+ [
+  3,
+  "I’ve written too many letters like this."
+ ],
+ [
+  3,
+  "I thought I heard someone in the library. But when I opened the door, there was nobody there."
+ ],
+ [
+  3,
+  "That’s quite enough!"
+ ],
+ [
+  3,
+  "Miss Rios! I’m speaking to you!"
+ ],
+ [
+  3,
+  "Be precise. What are you asking?"
+ ],
+ [
+  3,
+  "I’ll hear you out."
+ ],
+ [
+  3,
+  "Who can vouch for you?"
+ ],
+ [
+  3,
+  "One thing at a time."
+ ],
+ [
+  3,
+  "Keep clear of the desk."
+ ],
+ [
+  4,
+  "Let me see the register. In return I’ll admit who I meant to meet."
+ ],
+ [
+  4,
+  "The letter is hers. The music is a machine. That leaves my whereabouts entirely up to your imagination."
+ ],
+ [
+  4,
+  "Would you like me to take my hands off the keys and see?"
+ ],
+ [
+  4,
+  "I’d forgotten what a kind voice sounds like."
+ ],
+ [
+  4,
+  "I was engaged to play. The rest is a private matter."
+ ],
+ [
+  4,
+  "I can give you a name. It wouldn’t make it true."
+ ],
+ [
+  4,
+  "You first. What have you got in your pocket?"
+ ],
+ [
+  4,
+  "Luc March. I’m playing for my supper."
+ ],
+ [
+  4,
+  "The piano’s in better tune than the company."
+ ],
+ [
+  4,
+  "Who told you the music stopped?"
+ ],
+ [
+  4,
+  "I kept the tickets. Both of them."
+ ],
+ [
+  4,
+  "Stop putting words in my mouth!"
+ ],
+ [
+  4,
+  "Something’s wrong. Listen."
+ ],
+ [
+  4,
+  "Help! For heaven’s sake, somebody help!"
+ ],
+ [
+  4,
+  "Oh, splendid."
+ ],
+ [
+  4,
+  "I can’t play a note. Not tonight."
+ ],
+ [
+  4,
+  "I thought I heard someone in the library. But when I opened the door, there was nobody there."
+ ],
+ [
+  4,
+  "I’ve been asked for something light. In this house even the waltzes come with conditions."
+ ],
+ [
+  4,
+  "I was on the stairs long enough to discover that a promise isn’t an appointment."
+ ],
+ [
+  4,
+  "Which part would you like me to play again?"
+ ],
+ [
+  4,
+  "Charming."
+ ],
+ [
+  4,
+  "Where were you when the lights went out?"
+ ],
+ [
+  4,
+  "Beautifully. It even accepts criticism better than I do. A second roll records the house bells."
+ ],
+ [
+  4,
+  "No. Tonight was supposed to be…"
+ ],
+ [
+  5,
+  "Mind the step into the pantry. It comes as a surprise even when you know it’s there."
+ ],
+ [
+  5,
+  "Bring me Ada’s tuning book. You may read my private ledger here. The address stays inside this house."
+ ],
+ [
+  5,
+  "The memorial says she drowned. We wrote it that way because the man who hurt her knew how to read."
+ ],
+ [
+  5,
+  "Because a dead woman came for her money on Monday. She brought her daughter. I had six pounds and nowhere safe to put their names."
+ ],
+ [
+  5,
+  "I was at the linen press. I know what brass sounds like. The second sound came from a return."
+ ],
+ [
+  5,
+  "Have you tried the post office? I run a kitchen."
+ ],
+ [
+  5,
+  "That’s the first time anybody’s asked."
+ ],
+ [
+  5,
+  "Twenty years in his service. That’s longer than some marriages."
+ ],
+ [
+  5,
+  "I won’t put a rope round anybody’s neck on a guess."
+ ],
+ [
+  5,
+  "There are people upstairs who can hear every word."
+ ],
+ [
+  5,
+  "Was anyone there who can confirm that?"
+ ],
+ [
+  5,
+  "The library. Very well."
+ ],
+ [
+  5,
+  "I’ll speak to them myself."
+ ],
+ [
+  5,
+  "Nell Pike. I run the house. Most days."
+ ],
+ [
+  5,
+  "Mind the step, love. It sticks."
+ ],
+ [
+  5,
+  "Who’s been at my keys?"
+ ],
+ [
+  5,
+  "Keep your voice down. The door’s ajar."
+ ],
+ [
+  5,
+  "You leave that girl alone!"
+ ],
+ [
+  5,
+  "Mr Blackwood? Sir? Sir!"
+ ],
+ [
+  5,
+  "Help! Somebody! Please, help!"
+ ],
+ [
+  5,
+  "Oh, go on."
+ ],
+ [
+  5,
+  "I laid his place myself this morning."
+ ],
+ [
+  5,
+  "I thought I heard someone in the library. But when I opened the door, there was nobody there."
+ ],
+ [
+  5,
+  "Mind what you say. We have a journalist."
+ ],
+ [
+  5,
+  "He was alive when I brought the tea."
+ ],
+ [
+  5,
+  "What’s that you’re after, love?"
+ ],
+ [
+  5,
+  "Not a word of this downstairs."
+ ],
+ [
+  5,
+  "Where were you when the lights went out?"
+ ],
+ [
+  5,
+  "Hold on. You’ve left something."
+ ],
+ [
+  5,
+  "I’ll stay with him."
+ ],
+ [
+  6,
+  "Would somebody kindly explain what the devil is going on?"
+ ],
+ [
+  6,
+  "Gideon Blackwood. Welcome to my house."
+ ],
+ [
+  6,
+  "The port is older than the pianist."
+ ],
+ [
+  6,
+  "How did you acquire that letter?"
+ ],
+ [
+  6,
+  "One word of this and the sale is off."
+ ],
+ [
+  6,
+  "You forget whose house this is!"
+ ],
+ [
+  6,
+  "What the devil was that?"
+ ],
+ [
+  6,
+  "Help! Quickly, man! Help!"
+ ],
+ [
+  6,
+  "Ha ha ha! Excellent."
+ ],
+ [
+  6,
+  "She was very fond of this room."
+ ],
+ [
+  6,
+  "I thought I heard someone in the library. But when I opened the door, there was nobody there."
+ ],
+ [
+  6,
+  "I invited each of you because I trust your discretion."
+ ],
+ [
+  6,
+  "I would certainly hope so."
+ ],
+ [
+  6,
+  "Make your question a little clearer."
+ ],
+ [
+  6,
+  "I haven’t dismissed you."
+ ],
+ [
+  6,
+  "What brings you here at this hour?"
+ ],
+ [
+  6,
+  "I want an answer."
+ ],
+ [
+  6,
+  "You may leave us."
+ ],
+ [
+  1,
+  "How unusually optimistic of you, Father."
+ ],
+ [
+  3,
+  "Perhaps we should hear what he has to say."
+ ],
+ [
+  4,
+  "Oh, I've been looking forward to this."
+ ],
+ [
+  2,
+  "Are we certain this is the appropriate time?"
+ ],
+ [
+  5,
+  "Shall I bring another bottle, sir?"
+ ],
+ [
+  0,
+  "Something tells me I should be taking notes."
+ ],
+ [
+  0,
+  "When did you last see him, Miss Blackwood?"
+ ],
+ [
+  1,
+  "I was in the drawing room when the lights went out."
+ ],
+ [
+  0,
+  "That wasn't quite my question."
+ ],
+ [
+  1,
+  "No. I rather hoped you wouldn't notice."
+ ],
+ [
+  5,
+  "Help! Somebody, please! Mr. Blackwood isn't breathing!"
+ ],
+ [
+  3,
+  "Stand back. Nell, give me the lamp."
+ ],
+ [
+  2,
+  "But he was just here. We were talking."
+ ],
+ [
+  1,
+  "Father? Please... Say something."
+ ],
+ [
+  3,
+  "You have made a rather serious mistake, Miss Rios."
+ ],
+ [
+  0,
+  "Which one? I keep a list."
+ ],
+ [
+  4,
+  "She was with me. Ask anyone."
+ ],
+ [
+  2,
+  "I was there. You never came in."
+ ],
+ [
+  0,
+  "You had the key all evening."
+ ],
+ [
+  2,
+  "A key, yes. To the little cash box."
+ ],
+ [
+  1,
+  "Give it to her, Ada."
+ ],
+ [
+  5,
+  "If that's a cash box key, I'm the Queen of Spain."
+ ],
+ [
+  0,
+  "Funny. You heard the second bell. I only rang it once."
+ ],
+ [
+  0,
+  "I heard a return through the rain. You could hardly call that a clock."
+ ],
+ [
+  1,
+  "Gideon slid the notices of eviction beneath the fish knife. Vera picked up the bookend instead. At dawn eight envelopes lay unopened on the mat."
+ ],
+ [
+  1,
+  "Whoever used that exit must have wanted a witness. Think about that."
+ ],
+ [
+  2,
+  "He had typed her confession in triplicate. He asked her to sign the bottom copy first. When Ada took the bookend down the papers flew in every direction."
+ ],
+ [
+  2,
+  "A sum can be right and the account still false. Which tray did you trust?"
+ ],
+ [
+  3,
+  "Find the galley proof. I’ll show you what I owe. Leave my regiment out of it."
+ ],
+ [
+  3,
+  "I signed the manifest. I saw the men boarding. No, I didn’t count the women coming back off."
+ ],
+ [
+  3,
+  "Gideon began to read the 1916 statement in Bram’s own clipped voice. Bram struck once, then stood to attention in the dark until the return bell told him to move."
+ ],
+ [
+  3,
+  "The serving staff test these things. An old clipping can lead you anywhere."
+ ],
+ [
+  4,
+  "The envelope was already addressed to the evening papers. Gideon asked Luc to play something cheerful while he opened it. For once Luc did not take a request."
+ ],
+ [
+  4,
+  "A loud sound in the music room can come from a very long way off."
+ ],
+ [
+  5,
+  "Gideon had written the family’s new address on his cuff. Nell knew he would sell it. She put down the tea tray carefully. Only then did she pick up the brass."
+ ],
+ [
+  5,
+  "Have you checked what was in those trays before supper?"
+ ],
+ [
+  3,
+  "I should prefer to hear this in front of witnesses."
+ ],
+ [
+  3,
+  "Stand back. Give the girl some room."
+ ],
+ [
+  3,
+  "Listen. The music hasn’t stopped."
+ ],
+ [
+  4,
+  "Then why did you leave the door locked?"
+ ],
+ [
+  4,
+  "I was nowhere near that bell."
+ ],
+ [
+  4,
+  "The piano can play without me."
+ ],
+ [
+  5,
+  "Until she’s safe. Write it down as piano tuning."
+ ],
+ [
+  5,
+  "The second sound came from a return."
+ ],
+ [
+  3,
+  "I will not discuss the inquiry on the record."
+ ],
+ [
+  3,
+  "I wanted a correction in the newspaper. I still do."
+ ],
+ [
+  3,
+  "Bring me a witness, not a theory."
+ ],
+ [
+  0,
+  "Did you catch the words? I’d rather you quoted me accurately."
+ ],
+ [
+  1,
+  "Was the door open? Then how can you be so certain?"
+ ],
+ [
+  2,
+  "My voice? What did I say, exactly?"
+ ],
+ [
+  3,
+  "Repeat the words, if you please."
+ ],
+ [
+  4,
+  "A good ear. What did you hear?"
+ ],
+ [
+  5,
+  "Half this house carries sound up the stairs. Which door?"
+ ],
+ [
+  0,
+  "I couldn’t put you anywhere with certainty."
+ ],
+ [
+  1,
+  "I couldn’t put you anywhere with certainty."
+ ],
+ [
+  2,
+  "I couldn’t put you anywhere with certainty."
+ ],
+ [
+  3,
+  "I couldn’t put you anywhere with certainty."
+ ],
+ [
+  4,
+  "I couldn’t put you anywhere with certainty."
+ ],
+ [
+  5,
+  "I couldn’t put you anywhere with certainty."
+ ],
+ [
+  0,
+  "I saw him in the library. I didn’t see how it happened."
+ ],
+ [
+  1,
+  "I saw him in the library. I didn’t see how it happened."
+ ],
+ [
+  2,
+  "I saw him in the library. I didn’t see how it happened."
+ ],
+ [
+  3,
+  "I saw him in the library. I didn’t see how it happened."
+ ],
+ [
+  4,
+  "I saw him in the library. I didn’t see how it happened."
+ ],
+ [
+  5,
+  "I saw him in the library. I didn’t see how it happened."
+ ],
+ [
+  0,
+  "I was told. I wasn’t there to see it."
+ ],
+ [
+  1,
+  "I was told. I wasn’t there to see it."
+ ],
+ [
+  2,
+  "I was told. I wasn’t there to see it."
+ ],
+ [
+  3,
+  "I was told. I wasn’t there to see it."
+ ],
+ [
+  4,
+  "I was told. I wasn’t there to see it."
+ ],
+ [
+  5,
+  "I was told. I wasn’t there to see it."
+ ],
+ [
+  0,
+  "I haven’t an account from you yet."
+ ],
+ [
+  1,
+  "I haven’t an account from you yet."
+ ],
+ [
+  2,
+  "I haven’t an account from you yet."
+ ],
+ [
+  3,
+  "I haven’t an account from you yet."
+ ],
+ [
+  4,
+  "I haven’t an account from you yet."
+ ],
+ [
+  5,
+  "I haven’t an account from you yet."
+ ],
+ [
+  0,
+  "What exactly are you suggesting?"
+ ],
+ [
+  1,
+  "What exactly are you suggesting?"
+ ],
+ [
+  2,
+  "What exactly are you suggesting?"
+ ],
+ [
+  3,
+  "What exactly are you suggesting?"
+ ],
+ [
+  4,
+  "What exactly are you suggesting?"
+ ],
+ [
+  5,
+  "What exactly are you suggesting?"
+ ],
+ [
+  0,
+  "I wasn’t with them. Try asking them directly."
+ ],
+ [
+  1,
+  "I wasn’t with them. Try asking them directly."
+ ],
+ [
+  2,
+  "I wasn’t with them. Try asking them directly."
+ ],
+ [
+  3,
+  "I wasn’t with them. Try asking them directly."
+ ],
+ [
+  4,
+  "I wasn’t with them. Try asking them directly."
+ ],
+ [
+  5,
+  "I wasn’t with them. Try asking them directly."
+ ],
+ [
+  0,
+  "A bell, from the library. What’s happened?"
+ ],
+ [
+  1,
+  "A bell, from the library. What’s happened?"
+ ],
+ [
+  2,
+  "A bell, from the library. What’s happened?"
+ ],
+ [
+  3,
+  "A bell, from the library. What’s happened?"
+ ],
+ [
+  4,
+  "A bell, from the library. What’s happened?"
+ ],
+ [
+  5,
+  "A bell, from the library. What’s happened?"
+ ],
+ [
+  0,
+  "There’s a gap beside the book. I didn’t see who took the other support."
+ ],
+ [
+  1,
+  "There’s a gap beside the book. I didn’t see who took the other support."
+ ],
+ [
+  2,
+  "There’s a gap beside the book. I didn’t see who took the other support."
+ ],
+ [
+  3,
+  "There’s a gap beside the book. I didn’t see who took the other support."
+ ],
+ [
+  4,
+  "There’s a gap beside the book. I didn’t see who took the other support."
+ ],
+ [
+  5,
+  "There’s a gap beside the book. I didn’t see who took the other support."
+ ],
+ [
+  0,
+  "I couldn’t swear to that. Did you see it yourself?"
+ ],
+ [
+  1,
+  "I couldn’t swear to that. Did you see it yourself?"
+ ],
+ [
+  2,
+  "I couldn’t swear to that. Did you see it yourself?"
+ ],
+ [
+  3,
+  "I couldn’t swear to that. Did you see it yourself?"
+ ],
+ [
+  4,
+  "I couldn’t swear to that. Did you see it yourself?"
+ ],
+ [
+  5,
+  "I couldn’t swear to that. Did you see it yourself?"
+ ],
+ [
+  0,
+  "I’ll be in touch."
+ ],
+ [
+  1,
+  "Good evening."
+ ],
+ [
+  2,
+  "Oh. Yes. Quite."
+ ],
+ [
+  3,
+  "Very good."
+ ],
+ [
+  4,
+  "Until the next performance."
+ ],
+ [
+  5,
+  "Mind the step."
+ ],
+ [
+  0,
+  "Try a name, or tell me which moment you mean."
+ ],
+ [
+  1,
+  "Try a name, or tell me which moment you mean."
+ ],
+ [
+  2,
+  "Try a name, or tell me which moment you mean."
+ ],
+ [
+  3,
+  "Try a name, or tell me which moment you mean."
+ ],
+ [
+  4,
+  "Try a name, or tell me which moment you mean."
+ ],
+ [
+  5,
+  "Try a name, or tell me which moment you mean."
+ ],
+ [
+  0,
+  "I’ve still the same answer."
+ ],
+ [
+  1,
+  "Must we go round again?"
+ ],
+ [
+  2,
+  "I’ve checked it twice."
+ ],
+ [
+  3,
+  "I’ve answered that."
+ ],
+ [
+  4,
+  "We’ve played that tune."
+ ],
+ [
+  5,
+  "You heard me the first time."
+ ],
+ [
+  0,
+  "Did you find the name I asked about?"
+ ],
+ [
+  0,
+  "Hold on. I’ve only the margin left."
+ ],
+ [
+  0,
+  "Is this for the record this time?"
+ ],
+ [
+  0,
+  "At this rate I’ll have to interview you."
+ ],
+ [
+  1,
+  "Was there something else? I was about to find a chair."
+ ],
+ [
+  1,
+  "You’re remarkably persistent. Does it pay?"
+ ],
+ [
+  1,
+  "The last person to ask that many questions sent a bill."
+ ],
+ [
+  2,
+  "Just a moment. You’ve made me lose my place."
+ ],
+ [
+  2,
+  "You again. Let me put a finger on this figure."
+ ],
+ [
+  2,
+  "I’ve counted it twice since we spoke."
+ ],
+ [
+  2,
+  "I can add up or I can talk. Pick one."
+ ],
+ [
+  3,
+  "You have a supplementary question?"
+ ],
+ [
+  3,
+  "You’ve had my account. What’s missing?"
+ ],
+ [
+  3,
+  "There’s a difference between persistence and discipline."
+ ],
+ [
+  3,
+  "I do hope you kept notes the first time."
+ ],
+ [
+  4,
+  "An encore? That was quick."
+ ],
+ [
+  4,
+  "I thought we’d come to the end of that movement."
+ ],
+ [
+  4,
+  "You have a peculiar idea of a rest."
+ ],
+ [
+  4,
+  "Shall I put your question to music?"
+ ],
+ [
+  5,
+  "One moment. I’ve still got the silver to see to."
+ ],
+ [
+  5,
+  "Did you leave something behind?"
+ ],
+ [
+  5,
+  "You’ve been looking for me again. What is it?"
+ ],
+ [
+  5,
+  "At least stand where I can get past."
+ ],
+ [
+  0,
+  "I can’t write that sentence yet."
+ ],
+ [
+  0,
+  "I keep seeing the hand on the carpet."
+ ],
+ [
+  0,
+  "Say it slowly. I want the order right."
+ ],
+ [
+  1,
+  "I heard you the first time. Give me a moment."
+ ],
+ [
+  2,
+  "He was just… we were just speaking to him."
+ ],
+ [
+  2,
+  "I’ve folded this corner until it came away."
+ ],
+ [
+  2,
+  "If I give you a number, will you write it down?"
+ ],
+ [
+  3,
+  "Keep the doorway clear. I’ll take names."
+ ],
+ [
+  3,
+  "One person at a time. I need the sequence."
+ ],
+ [
+  3,
+  "I have no wish to go back in there. I will if I must."
+ ],
+ [
+  4,
+  "I can still hear the last bar. How absurd."
+ ],
+ [
+  4,
+  "Please don’t ask me to play."
+ ],
+ [
+  4,
+  "I can’t remember what I was about to say."
+ ],
+ [
+  5,
+  "I called him twice. He didn’t answer."
+ ],
+ [
+  5,
+  "Someone should sit with his daughter."
+ ],
+ [
+  5,
+  "I’ve gone and laid a place for him again."
+ ],
+ [
+  0,
+  "I’d rather keep the desk in view."
+ ],
+ [
+  1,
+  "I thought it might be easier coming back. It isn’t."
+ ],
+ [
+  2,
+  "I can’t stand by that desk again."
+ ],
+ [
+  3,
+  "Don’t disturb the carpet."
+ ],
+ [
+  4,
+  "Do we have to stand here?"
+ ],
+ [
+  5,
+  "I ought to have shut his eyes."
+ ],
+ [
+  0,
+  "What would you like me to change?"
+ ],
+ [
+  1,
+  "You asked me that already."
+ ],
+ [
+  2,
+  "You have my answer."
+ ],
+ [
+  3,
+  "Am I being cross-examined?"
+ ],
+ [
+  4,
+  "Are you listening for a different ending?"
+ ],
+ [
+  5,
+  "I haven’t forgotten what I told you."
+ ],
+ [
+  0,
+  "What exactly are you writing in that notebook?"
+ ],
+ [
+  1,
+  "What did your father mean to leave you?"
+ ],
+ [
+  2,
+  "Why did he need the household accounts tonight?"
+ ],
+ [
+  3,
+  "When did you last see Blackwood alone?"
+ ],
+ [
+  4,
+  "Who chose the music for tonight?"
+ ],
+ [
+  5,
+  "Who else had the run of the house?"
+ ],
+ [
+  0,
+  "A piece for the anniversary. He wanted a flattering one."
+ ],
+ [
+  0,
+  "I’ve a source to protect. You won’t get a name."
+ ],
+ [
+  0,
+  "I haven’t written a word about him."
+ ],
+ [
+  1,
+  "The estate. At least, that’s what he told me."
+ ],
+ [
+  1,
+  "There are people in the cottages to think about."
+ ],
+ [
+  1,
+  "We never discussed money."
+ ],
+ [
+  2,
+  "I keep his books. He expected an explanation."
+ ],
+ [
+  2,
+  "Some payments aren’t mine to explain."
+ ],
+ [
+  2,
+  "The accounts were perfectly in order."
+ ],
+ [
+  3,
+  "He called me an old comrade in front of everyone."
+ ],
+ [
+  3,
+  "The inquiry is a matter of record."
+ ],
+ [
+  3,
+  "We had no business together."
+ ],
+ [
+  4,
+  "He hired me. I chose the programme."
+ ],
+ [
+  4,
+  "There was a request. I can’t tell you whose."
+ ],
+ [
+  4,
+  "I never left the keyboard."
+ ],
+ [
+  5,
+  "I know which doors stick and which ones don’t."
+ ],
+ [
+  5,
+  "I won’t give you a list of the staff."
+ ],
+ [
+  5,
+  "No one ever borrowed my keys."
+ ],
+ [
+  0,
+  "I’ll leave a space beside that."
+ ],
+ [
+  1,
+  "How very convenient."
+ ],
+ [
+  2,
+  "That’s a different figure entirely."
+ ],
+ [
+  3,
+  "I shall need corroboration."
+ ],
+ [
+  4,
+  "That’s a variation I haven’t heard."
+ ],
+ [
+  5,
+  "I’ll remember you said so."
+ ],
+ [
+  0,
+  "All right. You can check my notes."
+ ],
+ [
+  1,
+  "I’d rather hear it from you than from them."
+ ],
+ [
+  2,
+  "That gives me something I can check."
+ ],
+ [
+  3,
+  "Thank you. That will do for now."
+ ],
+ [
+  4,
+  "I can work with that."
+ ],
+ [
+  5,
+  "Between ourselves, then."
+ ],
+ [
+  0,
+  "You’ve got my account of the blackout. What else have you heard?"
+ ],
+ [
+  1,
+  "You’ve got my account of the blackout. What else have you heard?"
+ ],
+ [
+  2,
+  "You’ve got my account of the blackout. What else have you heard?"
+ ],
+ [
+  3,
+  "You’ve got my account of the blackout. What else have you heard?"
+ ],
+ [
+  4,
+  "You’ve got my account of the blackout. What else have you heard?"
+ ],
+ [
+  5,
+  "You’ve got my account of the blackout. What else have you heard?"
+ ],
+ [
+  0,
+  "We keep meeting at the worst possible moments."
+ ],
+ [
+  1,
+  "We keep meeting at the worst possible moments."
+ ],
+ [
+  2,
+  "We keep meeting at the worst possible moments."
+ ],
+ [
+  3,
+  "We keep meeting at the worst possible moments."
+ ],
+ [
+  4,
+  "We keep meeting at the worst possible moments."
+ ],
+ [
+  5,
+  "We keep meeting at the worst possible moments."
+ ],
+ [
+  0,
+  "I took your advice. I’ve put the pencil down."
+ ],
+ [
+  1,
+  "I’m glad it’s you. Sit with me a moment."
+ ],
+ [
+  2,
+  "Thank you for waiting for me."
+ ],
+ [
+  3,
+  "I appreciated your discretion earlier."
+ ],
+ [
+  4,
+  "Will you stay a moment?"
+ ],
+ [
+  5,
+  "I’ve made tea. There’s enough for two."
+ ],
+ [
+  0,
+  "Did you hear someone calling from the library?"
+ ],
+ [
+  1,
+  "Did you hear someone calling from the library?"
+ ],
+ [
+  2,
+  "Did you hear someone calling from the library?"
+ ],
+ [
+  3,
+  "Did you hear someone calling from the library?"
+ ],
+ [
+  4,
+  "Did you hear someone calling from the library?"
+ ],
+ [
+  5,
+  "Did you hear someone calling from the library?"
+ ],
+ [
+  0,
+  "You gave me your word. Now the whole table has seen it."
+ ],
+ [
+  1,
+  "You gave me your word. Now the whole table has seen it."
+ ],
+ [
+  2,
+  "You gave me your word. Now the whole table has seen it."
+ ],
+ [
+  3,
+  "You gave me your word. Now the whole table has seen it."
+ ],
+ [
+  4,
+  "You gave me your word. Now the whole table has seen it."
+ ],
+ [
+  5,
+  "You gave me your word. Now the whole table has seen it."
+ ],
+ [
+  0,
+  "I read what you showed me. Keep your voice down."
+ ],
+ [
+  1,
+  "I read what you showed me. Keep your voice down."
+ ],
+ [
+  2,
+  "I read what you showed me. Keep your voice down."
+ ],
+ [
+  3,
+  "I read what you showed me. Keep your voice down."
+ ],
+ [
+  4,
+  "I read what you showed me. Keep your voice down."
+ ],
+ [
+  5,
+  "I read what you showed me. Keep your voice down."
+ ],
+ [
+  0,
+  "You wouldn’t answer me earlier. Why should I answer you now?"
+ ],
+ [
+  1,
+  "You wouldn’t answer me earlier. Why should I answer you now?"
+ ],
+ [
+  2,
+  "You wouldn’t answer me earlier. Why should I answer you now?"
+ ],
+ [
+  3,
+  "You wouldn’t answer me earlier. Why should I answer you now?"
+ ],
+ [
+  4,
+  "You wouldn’t answer me earlier. Why should I answer you now?"
+ ],
+ [
+  5,
+  "You wouldn’t answer me earlier. Why should I answer you now?"
+ ],
+ [
+  0,
+  "Back already? I thought you wanted a moment alone."
+ ],
+ [
+  1,
+  "Back already? I thought you wanted a moment alone."
+ ],
+ [
+  2,
+  "Back already? I thought you wanted a moment alone."
+ ],
+ [
+  3,
+  "Back already? I thought you wanted a moment alone."
+ ],
+ [
+  4,
+  "Back already? I thought you wanted a moment alone."
+ ],
+ [
+  5,
+  "Back already? I thought you wanted a moment alone."
+ ],
+ [
+  0,
+  "Before we go on, what did you make of my last answer?"
+ ],
+ [
+  1,
+  "Before we go on, what did you make of my last answer?"
+ ],
+ [
+  2,
+  "Before we go on, what did you make of my last answer?"
+ ],
+ [
+  3,
+  "Before we go on, what did you make of my last answer?"
+ ],
+ [
+  4,
+  "Before we go on, what did you make of my last answer?"
+ ],
+ [
+  5,
+  "Before we go on, what did you make of my last answer?"
+ ],
+ [
+  0,
+  "He’s dead. Is that what you’re telling me?"
+ ],
+ [
+  2,
+  "He’s dead. Is that what you’re telling me?"
+ ],
+ [
+  3,
+  "He’s dead. Is that what you’re telling me?"
+ ],
+ [
+  4,
+  "He’s dead. Is that what you’re telling me?"
+ ],
+ [
+  5,
+  "He’s dead. Is that what you’re telling me?"
+ ],
+ [
+  0,
+  "If you’re looking for the accounts, mind the drawer."
+ ],
+ [
+  1,
+  "If you’re looking for the accounts, mind the drawer."
+ ],
+ [
+  2,
+  "If you’re looking for the accounts, mind the drawer."
+ ],
+ [
+  3,
+  "If you’re looking for the accounts, mind the drawer."
+ ],
+ [
+  4,
+  "If you’re looking for the accounts, mind the drawer."
+ ],
+ [
+  5,
+  "If you’re looking for the accounts, mind the drawer."
+ ],
+ [
+  0,
+  "Try counting the rests between the notes."
+ ],
+ [
+  1,
+  "Try counting the rests between the notes."
+ ],
+ [
+  2,
+  "Try counting the rests between the notes."
+ ],
+ [
+  3,
+  "Try counting the rests between the notes."
+ ],
+ [
+  4,
+  "Try counting the rests between the notes."
+ ],
+ [
+  5,
+  "Try counting the rests between the notes."
+ ],
+ [
+  0,
+  "They’ve left the seventh place laid."
+ ],
+ [
+  1,
+  "They’ve left the seventh place laid."
+ ],
+ [
+  2,
+  "They’ve left the seventh place laid."
+ ],
+ [
+  3,
+  "They’ve left the seventh place laid."
+ ],
+ [
+  4,
+  "They’ve left the seventh place laid."
+ ],
+ [
+  5,
+  "They’ve left the seventh place laid."
+ ],
+ [
+  0,
+  "I’d rather speak without someone at the door."
+ ],
+ [
+  1,
+  "I’d rather speak without someone at the door."
+ ],
+ [
+  2,
+  "I’d rather speak without someone at the door."
+ ],
+ [
+  3,
+  "I’d rather speak without someone at the door."
+ ],
+ [
+  4,
+  "I’d rather speak without someone at the door."
+ ],
+ [
+  5,
+  "I’d rather speak without someone at the door."
+ ],
+ [
+  0,
+  "I can’t put a time to it. Ask them yourself."
+ ],
+ [
+  1,
+  "I can’t put a time to it. Ask them yourself."
+ ],
+ [
+  2,
+  "I can’t put a time to it. Ask them yourself."
+ ],
+ [
+  3,
+  "I can’t put a time to it. Ask them yourself."
+ ],
+ [
+  4,
+  "I can’t put a time to it. Ask them yourself."
+ ],
+ [
+  5,
+  "I can’t put a time to it. Ask them yourself."
+ ],
+ [
+  0,
+  "Which part of my account did you mean?"
+ ],
+ [
+  1,
+  "Which part of my account did you mean?"
+ ],
+ [
+  2,
+  "Which part of my account did you mean?"
+ ],
+ [
+  3,
+  "Which part of my account did you mean?"
+ ],
+ [
+  4,
+  "Which part of my account did you mean?"
+ ],
+ [
+  5,
+  "Which part of my account did you mean?"
+ ],
+ [
+  0,
+  "You’ll need more than a headline."
+ ],
+ [
+  1,
+  "An accusation? In my own house?"
+ ],
+ [
+  2,
+  "I can show you the books. Don’t shout."
+ ],
+ [
+  3,
+  "I’ll answer that in front of witnesses."
+ ],
+ [
+  4,
+  "Now we’re getting to the refrain."
+ ],
+ [
+  5,
+  "You might ask who had the keys."
+ ],
+ [
+  0,
+  "I won’t give you a source in public."
+ ],
+ [
+  1,
+  "With all of them listening? No."
+ ],
+ [
+  2,
+  "Those are private accounts."
+ ],
+ [
+  3,
+  "You may take that down as a refusal."
+ ],
+ [
+  4,
+  "We can talk after the others go."
+ ],
+ [
+  5,
+  "I won’t discuss the household at this table."
+ ],
+ [
+  0,
+  "There was a bell. What’s happened?"
+ ],
+ [
+  1,
+  "There was a bell. What’s happened?"
+ ],
+ [
+  2,
+  "There was a bell. What’s happened?"
+ ],
+ [
+  3,
+  "There was a bell. What’s happened?"
+ ],
+ [
+  4,
+  "There was a bell. What’s happened?"
+ ],
+ [
+  5,
+  "There was a bell. What’s happened?"
+ ],
+ [
+  0,
+  "Both hands were full. I can show you the page."
+ ],
+ [
+  1,
+  "I won’t name the person I was waiting for."
+ ],
+ [
+  2,
+  "Three seconds. I counted them."
+ ],
+ [
+  3,
+  "I heard the piano. That is all I can swear to."
+ ],
+ [
+  4,
+  "The stairs. You can ask who came looking."
+ ],
+ [
+  5,
+  "I know that bell better than you do."
+ ],
+ [
+  0,
+  "What’s happened? I heard a bell."
+ ],
+ [
+  1,
+  "What’s happened? I heard a bell."
+ ],
+ [
+  2,
+  "What’s happened? I heard a bell."
+ ],
+ [
+  3,
+  "What’s happened? I heard a bell."
+ ],
+ [
+  4,
+  "What’s happened? I heard a bell."
+ ],
+ [
+  5,
+  "What’s happened? I heard a bell."
+ ],
+ [
+  0,
+  "That’s Blackwood’s private drawer. Did he ask you to open it?"
+ ],
+ [
+  1,
+  "That’s Blackwood’s private drawer. Did he ask you to open it?"
+ ],
+ [
+  2,
+  "That’s Blackwood’s private drawer. Did he ask you to open it?"
+ ],
+ [
+  3,
+  "That’s Blackwood’s private drawer. Did he ask you to open it?"
+ ],
+ [
+  4,
+  "That’s Blackwood’s private drawer. Did he ask you to open it?"
+ ],
+ [
+  5,
+  "That’s Blackwood’s private drawer. Did he ask you to open it?"
+ ],
+ [
+  0,
+  "That watch in your hand. Where did you get it?"
+ ],
+ [
+  1,
+  "That watch in your hand. Where did you get it?"
+ ],
+ [
+  2,
+  "That watch in your hand. Where did you get it?"
+ ],
+ [
+  3,
+  "That watch in your hand. Where did you get it?"
+ ],
+ [
+  4,
+  "That watch in your hand. Where did you get it?"
+ ],
+ [
+  5,
+  "That watch in your hand. Where did you get it?"
+ ],
+ [
+  0,
+  "I saw the paper come apart. What was on it?"
+ ],
+ [
+  1,
+  "I saw the paper come apart. What was on it?"
+ ],
+ [
+  2,
+  "I saw the paper come apart. What was on it?"
+ ],
+ [
+  3,
+  "I saw the paper come apart. What was on it?"
+ ],
+ [
+  4,
+  "I saw the paper come apart. What was on it?"
+ ],
+ [
+  5,
+  "I saw the paper come apart. What was on it?"
+ ],
+ [
+  0,
+  "What did you just put in your pocket?"
+ ],
+ [
+  1,
+  "What did you just put in your pocket?"
+ ],
+ [
+  2,
+  "What did you just put in your pocket?"
+ ],
+ [
+  3,
+  "What did you just put in your pocket?"
+ ],
+ [
+  4,
+  "What did you just put in your pocket?"
+ ],
+ [
+  5,
+  "What did you just put in your pocket?"
+ ],
+ [
+  0,
+  "I saw you at the door. How much did you hear?"
+ ],
+ [
+  1,
+  "I saw you at the door. How much did you hear?"
+ ],
+ [
+  2,
+  "I saw you at the door. How much did you hear?"
+ ],
+ [
+  3,
+  "I saw you at the door. How much did you hear?"
+ ],
+ [
+  4,
+  "I saw you at the door. How much did you hear?"
+ ],
+ [
+  5,
+  "I saw you at the door. How much did you hear?"
+ ],
+ [
+  0,
+  "Why move that glass?"
+ ],
+ [
+  1,
+  "Why move that glass?"
+ ],
+ [
+  2,
+  "Why move that glass?"
+ ],
+ [
+  3,
+  "Why move that glass?"
+ ],
+ [
+  4,
+  "Why move that glass?"
+ ],
+ [
+  5,
+  "Why move that glass?"
+ ],
+ [
+  0,
+  "That’s two rooms now. Are you following me?"
+ ],
+ [
+  1,
+  "That’s two rooms now. Are you following me?"
+ ],
+ [
+  2,
+  "That’s two rooms now. Are you following me?"
+ ],
+ [
+  3,
+  "That’s two rooms now. Are you following me?"
+ ],
+ [
+  4,
+  "That’s two rooms now. Are you following me?"
+ ],
+ [
+  5,
+  "That’s two rooms now. Are you following me?"
+ ],
+ [
+  0,
+  "Where were you when the lights went out?"
+ ],
+ [
+  0,
+  "Was anyone there who can confirm that?"
+ ],
+ [
+  4,
+  "Was anyone there who can confirm that?"
+ ],
+ [
+  0,
+  "Keep my paper off the public board. I’ll tell you what I know. Agreed?"
+ ],
+ [
+  1,
+  "Keep my paper off the public board. I’ll tell you what I know. Agreed?"
+ ],
+ [
+  2,
+  "Keep my paper off the public board. I’ll tell you what I know. Agreed?"
+ ],
+ [
+  3,
+  "Keep my paper off the public board. I’ll tell you what I know. Agreed?"
+ ],
+ [
+  4,
+  "Keep my paper off the public board. I’ll tell you what I know. Agreed?"
+ ],
+ [
+  5,
+  "Keep my paper off the public board. I’ll tell you what I know. Agreed?"
+ ],
+ [
+  0,
+  "Could we speak in private?"
+ ],
+ [
+  1,
+  "Could we speak in private?"
+ ],
+ [
+  2,
+  "Could we speak in private?"
+ ],
+ [
+  3,
+  "Could we speak in private?"
+ ],
+ [
+  4,
+  "Could we speak in private?"
+ ],
+ [
+  5,
+  "Could we speak in private?"
+ ],
+ [
+  0,
+  "Can we agree to keep our private papers off the board?"
+ ],
+ [
+  1,
+  "Can we agree to keep our private papers off the board?"
+ ],
+ [
+  2,
+  "Can we agree to keep our private papers off the board?"
+ ],
+ [
+  3,
+  "Can we agree to keep our private papers off the board?"
+ ],
+ [
+  4,
+  "Can we agree to keep our private papers off the board?"
+ ],
+ [
+  5,
+  "Can we agree to keep our private papers off the board?"
+ ],
+ [
+  0,
+  "Have you anything you can show me?"
+ ],
+ [
+  1,
+  "Have you anything you can show me?"
+ ],
+ [
+  2,
+  "Have you anything you can show me?"
+ ],
+ [
+  3,
+  "Have you anything you can show me?"
+ ],
+ [
+  4,
+  "Have you anything you can show me?"
+ ],
+ [
+  5,
+  "Have you anything you can show me?"
+ ],
+ [
+  0,
+  "That’s the second time I’ve seen you together. What are you arranging?"
+ ],
+ [
+  1,
+  "That’s the second time I’ve seen you together. What are you arranging?"
+ ],
+ [
+  2,
+  "That’s the second time I’ve seen you together. What are you arranging?"
+ ],
+ [
+  3,
+  "That’s the second time I’ve seen you together. What are you arranging?"
+ ],
+ [
+  4,
+  "That’s the second time I’ve seen you together. What are you arranging?"
+ ],
+ [
+  5,
+  "That’s the second time I’ve seen you together. What are you arranging?"
+ ],
+ [
+  0,
+  "Yes. You have my word."
+ ],
+ [
+  1,
+  "Yes. You have my word."
+ ],
+ [
+  2,
+  "Yes. You have my word."
+ ],
+ [
+  3,
+  "Yes. You have my word."
+ ],
+ [
+  4,
+  "Yes. You have my word."
+ ],
+ [
+  5,
+  "Yes. You have my word."
+ ],
+ [
+  0,
+  "I can’t promise you that."
+ ],
+ [
+  1,
+  "I can’t promise you that."
+ ],
+ [
+  2,
+  "I can’t promise you that."
+ ],
+ [
+  3,
+  "I can’t promise you that."
+ ],
+ [
+  4,
+  "I can’t promise you that."
+ ],
+ [
+  5,
+  "I can’t promise you that."
+ ],
+ [
+  0,
+  "Yes, I saw them there."
+ ],
+ [
+  1,
+  "Yes, I saw them there."
+ ],
+ [
+  2,
+  "Yes, I saw them there."
+ ],
+ [
+  3,
+  "Yes, I saw them there."
+ ],
+ [
+  4,
+  "Yes, I saw them there."
+ ],
+ [
+  5,
+  "Yes, I saw them there."
+ ],
+ [
+  0,
+  "No, I didn’t see them."
+ ],
+ [
+  1,
+  "No, I didn’t see them."
+ ],
+ [
+  2,
+  "No, I didn’t see them."
+ ],
+ [
+  3,
+  "No, I didn’t see them."
+ ],
+ [
+  4,
+  "No, I didn’t see them."
+ ],
+ [
+  5,
+  "No, I didn’t see them."
+ ],
+ [
+  0,
+  "I can’t be certain."
+ ],
+ [
+  1,
+  "I can’t be certain."
+ ],
+ [
+  2,
+  "I can’t be certain."
+ ],
+ [
+  3,
+  "I can’t be certain."
+ ],
+ [
+  4,
+  "I can’t be certain."
+ ],
+ [
+  5,
+  "I can’t be certain."
+ ],
+ [
+  0,
+  "Yes. Between us."
+ ],
+ [
+  1,
+  "Yes. Between us."
+ ],
+ [
+  2,
+  "Yes. Between us."
+ ],
+ [
+  3,
+  "Yes. Between us."
+ ],
+ [
+  4,
+  "Yes. Between us."
+ ],
+ [
+  5,
+  "Yes. Between us."
+ ],
+ [
+  0,
+  "I’d rather have a witness."
+ ],
+ [
+  1,
+  "I’d rather have a witness."
+ ],
+ [
+  2,
+  "I’d rather have a witness."
+ ],
+ [
+  3,
+  "I’d rather have a witness."
+ ],
+ [
+  4,
+  "I’d rather have a witness."
+ ],
+ [
+  5,
+  "I’d rather have a witness."
+ ],
+ [
+  0,
+  "Leave it with me. I’ll keep it between us."
+ ],
+ [
+  1,
+  "Leave it with me. I’ll keep it between us."
+ ],
+ [
+  2,
+  "Leave it with me. I’ll keep it between us."
+ ],
+ [
+  3,
+  "Leave it with me. I’ll keep it between us."
+ ],
+ [
+  4,
+  "Leave it with me. I’ll keep it between us."
+ ],
+ [
+  5,
+  "Leave it with me. I’ll keep it between us."
+ ],
+ [
+  0,
+  "Tell me what you know first."
+ ],
+ [
+  1,
+  "Tell me what you know first."
+ ],
+ [
+  2,
+  "Tell me what you know first."
+ ],
+ [
+  3,
+  "Tell me what you know first."
+ ],
+ [
+  4,
+  "Tell me what you know first."
+ ],
+ [
+  5,
+  "Tell me what you know first."
+ ],
+ [
+  0,
+  "Yes. We were together."
+ ],
+ [
+  1,
+  "Yes. We were together."
+ ],
+ [
+  2,
+  "Yes. We were together."
+ ],
+ [
+  3,
+  "Yes. We were together."
+ ],
+ [
+  4,
+  "Yes. We were together."
+ ],
+ [
+  5,
+  "Yes. We were together."
+ ],
+ [
+  0,
+  "No. I can’t place them there."
+ ],
+ [
+  1,
+  "No. I can’t place them there."
+ ],
+ [
+  2,
+  "No. I can’t place them there."
+ ],
+ [
+  3,
+  "No. I can’t place them there."
+ ],
+ [
+  4,
+  "No. I can’t place them there."
+ ],
+ [
+  5,
+  "No. I can’t place them there."
+ ],
+ [
+  0,
+  "I remember a voice. I couldn’t say whose."
+ ],
+ [
+  1,
+  "I remember a voice. I couldn’t say whose."
+ ],
+ [
+  2,
+  "I remember a voice. I couldn’t say whose."
+ ],
+ [
+  3,
+  "I remember a voice. I couldn’t say whose."
+ ],
+ [
+  4,
+  "I remember a voice. I couldn’t say whose."
+ ],
+ [
+  5,
+  "I remember a voice. I couldn’t say whose."
+ ],
+ [
+  0,
+  "I stand by what I told you."
+ ],
+ [
+  1,
+  "I stand by what I told you."
+ ],
+ [
+  2,
+  "I stand by what I told you."
+ ],
+ [
+  3,
+  "I stand by what I told you."
+ ],
+ [
+  4,
+  "I stand by what I told you."
+ ],
+ [
+  5,
+  "I stand by what I told you."
+ ],
+ [
+  0,
+  "I was alone. I can’t prove it."
+ ],
+ [
+  1,
+  "I was alone. I can’t prove it."
+ ],
+ [
+  2,
+  "I was alone. I can’t prove it."
+ ],
+ [
+  3,
+  "I was alone. I can’t prove it."
+ ],
+ [
+  4,
+  "I was alone. I can’t prove it."
+ ],
+ [
+  5,
+  "I was alone. I can’t prove it."
+ ],
+ [
+  0,
+  "I was looking for a letter."
+ ],
+ [
+  1,
+  "I was looking for a letter."
+ ],
+ [
+  2,
+  "I was looking for a letter."
+ ],
+ [
+  3,
+  "I was looking for a letter."
+ ],
+ [
+  4,
+  "I was looking for a letter."
+ ],
+ [
+  5,
+  "I was looking for a letter."
+ ],
+ [
+  0,
+  "I was checking whether it was locked."
+ ],
+ [
+  1,
+  "I was checking whether it was locked."
+ ],
+ [
+  2,
+  "I was checking whether it was locked."
+ ],
+ [
+  3,
+  "I was checking whether it was locked."
+ ],
+ [
+  4,
+  "I was checking whether it was locked."
+ ],
+ [
+  5,
+  "I was checking whether it was locked."
+ ],
+ [
+  0,
+  "He asked me to."
+ ],
+ [
+  1,
+  "He asked me to."
+ ],
+ [
+  2,
+  "He asked me to."
+ ],
+ [
+  3,
+  "He asked me to."
+ ],
+ [
+  4,
+  "He asked me to."
+ ],
+ [
+  5,
+  "He asked me to."
+ ],
+ [
+  0,
+  "I tore it. It wasn’t mine to read."
+ ],
+ [
+  1,
+  "I tore it. It wasn’t mine to read."
+ ],
+ [
+  2,
+  "I tore it. It wasn’t mine to read."
+ ],
+ [
+  3,
+  "I tore it. It wasn’t mine to read."
+ ],
+ [
+  4,
+  "I tore it. It wasn’t mine to read."
+ ],
+ [
+  5,
+  "I tore it. It wasn’t mine to read."
+ ],
+ [
+  0,
+  "It came apart in my hands."
+ ],
+ [
+  1,
+  "It came apart in my hands."
+ ],
+ [
+  2,
+  "It came apart in my hands."
+ ],
+ [
+  3,
+  "It came apart in my hands."
+ ],
+ [
+  4,
+  "It came apart in my hands."
+ ],
+ [
+  5,
+  "It came apart in my hands."
+ ],
+ [
+  0,
+  "It was by the desk."
+ ],
+ [
+  1,
+  "It was by the desk."
+ ],
+ [
+  2,
+  "It was by the desk."
+ ],
+ [
+  3,
+  "It was by the desk."
+ ],
+ [
+  4,
+  "It was by the desk."
+ ],
+ [
+  5,
+  "It was by the desk."
+ ],
+ [
+  0,
+  "I’m keeping it safe."
+ ],
+ [
+  1,
+  "I’m keeping it safe."
+ ],
+ [
+  2,
+  "I’m keeping it safe."
+ ],
+ [
+  3,
+  "I’m keeping it safe."
+ ],
+ [
+  4,
+  "I’m keeping it safe."
+ ],
+ [
+  5,
+  "I’m keeping it safe."
+ ],
+ [
+  0,
+  "He gave it to me."
+ ],
+ [
+  1,
+  "He gave it to me."
+ ],
+ [
+  2,
+  "He gave it to me."
+ ],
+ [
+  3,
+  "He gave it to me."
+ ],
+ [
+  4,
+  "He gave it to me."
+ ],
+ [
+  5,
+  "He gave it to me."
+ ],
+ [
+  0,
+  "A private letter."
+ ],
+ [
+  1,
+  "A private letter."
+ ],
+ [
+  2,
+  "A private letter."
+ ],
+ [
+  3,
+  "A private letter."
+ ],
+ [
+  4,
+  "A private letter."
+ ],
+ [
+  5,
+  "A private letter."
+ ],
+ [
+  0,
+  "Just my own things."
+ ],
+ [
+  1,
+  "Just my own things."
+ ],
+ [
+  2,
+  "Just my own things."
+ ],
+ [
+  3,
+  "Just my own things."
+ ],
+ [
+  4,
+  "Just my own things."
+ ],
+ [
+  5,
+  "Just my own things."
+ ],
+ [
+  0,
+  "Enough to have questions."
+ ],
+ [
+  1,
+  "Enough to have questions."
+ ],
+ [
+  2,
+  "Enough to have questions."
+ ],
+ [
+  3,
+  "Enough to have questions."
+ ],
+ [
+  4,
+  "Enough to have questions."
+ ],
+ [
+  5,
+  "Enough to have questions."
+ ],
+ [
+  0,
+  "I was waiting to knock."
+ ],
+ [
+  1,
+  "I was waiting to knock."
+ ],
+ [
+  2,
+  "I was waiting to knock."
+ ],
+ [
+  3,
+  "I was waiting to knock."
+ ],
+ [
+  4,
+  "I was waiting to knock."
+ ],
+ [
+  5,
+  "I was waiting to knock."
+ ],
+ [
+  0,
+  "I wanted to see the rim."
+ ],
+ [
+  1,
+  "I wanted to see the rim."
+ ],
+ [
+  2,
+  "I wanted to see the rim."
+ ],
+ [
+  3,
+  "I wanted to see the rim."
+ ],
+ [
+  4,
+  "I wanted to see the rim."
+ ],
+ [
+  5,
+  "I wanted to see the rim."
+ ],
+ [
+  0,
+  "Someone asked me for it."
+ ],
+ [
+  1,
+  "Someone asked me for it."
+ ],
+ [
+  2,
+  "Someone asked me for it."
+ ],
+ [
+  3,
+  "Someone asked me for it."
+ ],
+ [
+  4,
+  "Someone asked me for it."
+ ],
+ [
+  5,
+  "Someone asked me for it."
+ ],
+ [
+  0,
+  "We seem to be looking for the same thing."
+ ],
+ [
+  1,
+  "We seem to be looking for the same thing."
+ ],
+ [
+  2,
+  "We seem to be looking for the same thing."
+ ],
+ [
+  3,
+  "We seem to be looking for the same thing."
+ ],
+ [
+  4,
+  "We seem to be looking for the same thing."
+ ],
+ [
+  5,
+  "We seem to be looking for the same thing."
+ ],
+ [
+  0,
+  "I wanted a word with you alone."
+ ],
+ [
+  1,
+  "I wanted a word with you alone."
+ ],
+ [
+  2,
+  "I wanted a word with you alone."
+ ],
+ [
+  3,
+  "I wanted a word with you alone."
+ ],
+ [
+  4,
+  "I wanted a word with you alone."
+ ],
+ [
+  5,
+  "I wanted a word with you alone."
+ ],
+ [
+  0,
+  "We exchanged papers."
+ ],
+ [
+  1,
+  "We exchanged papers."
+ ],
+ [
+  2,
+  "We exchanged papers."
+ ],
+ [
+  3,
+  "We exchanged papers."
+ ],
+ [
+  4,
+  "We exchanged papers."
+ ],
+ [
+  5,
+  "We exchanged papers."
+ ],
+ [
+  0,
+  "It concerns neither you nor this inquiry."
+ ],
+ [
+  1,
+  "It concerns neither you nor this inquiry."
+ ],
+ [
+  2,
+  "It concerns neither you nor this inquiry."
+ ],
+ [
+  3,
+  "It concerns neither you nor this inquiry."
+ ],
+ [
+  4,
+  "It concerns neither you nor this inquiry."
+ ],
+ [
+  5,
+  "It concerns neither you nor this inquiry."
+ ],
+ [
+  0,
+  "Show the table your proof."
+ ],
+ [
+  1,
+  "Show the table your proof."
+ ],
+ [
+  2,
+  "Show the table your proof."
+ ],
+ [
+  3,
+  "Show the table your proof."
+ ],
+ [
+  4,
+  "Show the table your proof."
+ ],
+ [
+  5,
+  "Show the table your proof."
+ ],
+ [
+  0,
+  "Why do you want to know?"
+ ],
+ [
+  1,
+  "Why do you want to know?"
+ ],
+ [
+  2,
+  "Why do you want to know?"
+ ],
+ [
+  3,
+  "Why do you want to know?"
+ ],
+ [
+  4,
+  "Why do you want to know?"
+ ],
+ [
+  5,
+  "Why do you want to know?"
+ ],
+ [
+  0,
+  "I’m not answering that."
+ ],
+ [
+  1,
+  "I’m not answering that."
+ ],
+ [
+  2,
+  "I’m not answering that."
+ ],
+ [
+  3,
+  "I’m not answering that."
+ ],
+ [
+  4,
+  "I’m not answering that."
+ ],
+ [
+  5,
+  "I’m not answering that."
+ ],
+ [
+  0,
+  "They’ve moved away."
+ ],
+ [
+  1,
+  "They’ve moved away."
+ ],
+ [
+  2,
+  "They’ve moved away."
+ ],
+ [
+  3,
+  "They’ve moved away."
+ ],
+ [
+  4,
+  "They’ve moved away."
+ ],
+ [
+  5,
+  "They’ve moved away."
+ ],
+ [
+  0,
+  "Was there anyone with you? A name, if you please."
+ ],
+ [
+  1,
+  "Was there anyone with you? A name, if you please."
+ ],
+ [
+  2,
+  "Was there anyone with you? A name, if you please."
+ ],
+ [
+  3,
+  "Was there anyone with you? A name, if you please."
+ ],
+ [
+  4,
+  "Was there anyone with you? A name, if you please."
+ ],
+ [
+  5,
+  "Was there anyone with you? A name, if you please."
+ ],
+ [
+  0,
+  "Did you see them yourself?"
+ ],
+ [
+  1,
+  "Did you see them yourself?"
+ ],
+ [
+  2,
+  "Did you see them yourself?"
+ ],
+ [
+  3,
+  "Did you see them yourself?"
+ ],
+ [
+  4,
+  "Did you see them yourself?"
+ ],
+ [
+  5,
+  "Did you see them yourself?"
+ ],
+ [
+  0,
+  "Which room were you in when the lights failed?"
+ ],
+ [
+  1,
+  "Which room were you in when the lights failed?"
+ ],
+ [
+  2,
+  "Which room were you in when the lights failed?"
+ ],
+ [
+  3,
+  "Which room were you in when the lights failed?"
+ ],
+ [
+  4,
+  "Which room were you in when the lights failed?"
+ ],
+ [
+  5,
+  "Which room were you in when the lights failed?"
+ ],
+ [
+  0,
+  "Then we haven’t an agreement."
+ ],
+ [
+  1,
+  "Then we haven’t an agreement."
+ ],
+ [
+  2,
+  "Then we haven’t an agreement."
+ ],
+ [
+  3,
+  "Then we haven’t an agreement."
+ ],
+ [
+  4,
+  "Then we haven’t an agreement."
+ ],
+ [
+  5,
+  "Then we haven’t an agreement."
+ ],
+ [
+  0,
+  "You gave me two rooms for the same minute."
+ ],
+ [
+  1,
+  "You gave me two rooms for the same minute."
+ ],
+ [
+  2,
+  "You gave me two rooms for the same minute."
+ ],
+ [
+  3,
+  "You gave me two rooms for the same minute."
+ ],
+ [
+  4,
+  "You gave me two rooms for the same minute."
+ ],
+ [
+  5,
+  "You gave me two rooms for the same minute."
+ ],
+ [
+  0,
+  "But I could see you when the light failed."
+ ],
+ [
+  1,
+  "But I could see you when the light failed."
+ ],
+ [
+  2,
+  "But I could see you when the light failed."
+ ],
+ [
+  3,
+  "But I could see you when the light failed."
+ ],
+ [
+  4,
+  "But I could see you when the light failed."
+ ],
+ [
+  5,
+  "But I could see you when the light failed."
+ ],
+ [
+  0,
+  "Yes. I remember seeing you."
+ ],
+ [
+  1,
+  "Yes. I remember seeing you."
+ ],
+ [
+  2,
+  "Yes. I remember seeing you."
+ ],
+ [
+  3,
+  "Yes. I remember seeing you."
+ ],
+ [
+  4,
+  "Yes. I remember seeing you."
+ ],
+ [
+  5,
+  "Yes. I remember seeing you."
+ ],
+ [
+  0,
+  "I’ll put that down."
+ ],
+ [
+  1,
+  "Then it’s your word alone."
+ ],
+ [
+  2,
+  "One person, then."
+ ],
+ [
+  3,
+  "Uncorroborated. Very well."
+ ],
+ [
+  4,
+  "A solo, then."
+ ],
+ [
+  5,
+  "I see."
+ ],
+ [
+  0,
+  "Let me read both sides before I say anything else."
+ ],
+ [
+  1,
+  "Let me read both sides before I say anything else."
+ ],
+ [
+  2,
+  "Let me read both sides before I say anything else."
+ ],
+ [
+  3,
+  "Let me read both sides before I say anything else."
+ ],
+ [
+  4,
+  "Let me read both sides before I say anything else."
+ ],
+ [
+  5,
+  "Let me read both sides before I say anything else."
+ ],
+ [
+  0,
+  "Then keep it safe. I’ll put in a word for you."
+ ],
+ [
+  1,
+  "Then keep it safe. I’ll put in a word for you."
+ ],
+ [
+  2,
+  "Then keep it safe. I’ll put in a word for you."
+ ],
+ [
+  3,
+  "Then keep it safe. I’ll put in a word for you."
+ ],
+ [
+  4,
+  "Then keep it safe. I’ll put in a word for you."
+ ],
+ [
+  5,
+  "Then keep it safe. I’ll put in a word for you."
+ ],
+ [
+  0,
+  "Thank you. I’ll tell them what you said."
+ ],
+ [
+  1,
+  "Thank you. I’ll tell them what you said."
+ ],
+ [
+  2,
+  "Thank you. I’ll tell them what you said."
+ ],
+ [
+  3,
+  "Thank you. I’ll tell them what you said."
+ ],
+ [
+  4,
+  "Thank you. I’ll tell them what you said."
+ ],
+ [
+  5,
+  "Thank you. I’ll tell them what you said."
+ ],
+ [
+  0,
+  "They can answer for themselves."
+ ],
+ [
+  1,
+  "They can answer for themselves."
+ ],
+ [
+  2,
+  "They can answer for themselves."
+ ],
+ [
+  3,
+  "They can answer for themselves."
+ ],
+ [
+  4,
+  "They can answer for themselves."
+ ],
+ [
+  5,
+  "They can answer for themselves."
+ ],
+ [
+  0,
+  "That is my account. You can ask the others."
+ ],
+ [
+  1,
+  "That is my account. You can ask the others."
+ ],
+ [
+  2,
+  "That is my account. You can ask the others."
+ ],
+ [
+  3,
+  "That is my account. You can ask the others."
+ ],
+ [
+  4,
+  "That is my account. You can ask the others."
+ ],
+ [
+  5,
+  "That is my account. You can ask the others."
+ ],
+ [
+  0,
+  "Because I’m going to have to answer the same question."
+ ],
+ [
+  1,
+  "Because I’m going to have to answer the same question."
+ ],
+ [
+  2,
+  "Because I’m going to have to answer the same question."
+ ],
+ [
+  3,
+  "Because I’m going to have to answer the same question."
+ ],
+ [
+  4,
+  "Because I’m going to have to answer the same question."
+ ],
+ [
+  5,
+  "Because I’m going to have to answer the same question."
+ ],
+ [
+  0,
+  "Then I’ll put both accounts before the table."
+ ],
+ [
+  1,
+  "Then I’ll put both accounts before the table."
+ ],
+ [
+  2,
+  "Then I’ll put both accounts before the table."
+ ],
+ [
+  3,
+  "Then I’ll put both accounts before the table."
+ ],
+ [
+  4,
+  "Then I’ll put both accounts before the table."
+ ],
+ [
+  5,
+  "Then I’ll put both accounts before the table."
+ ],
+ [
+  0,
+  "No. I was somewhere else."
+ ],
+ [
+  1,
+  "No. I was somewhere else."
+ ],
+ [
+  2,
+  "No. I was somewhere else."
+ ],
+ [
+  3,
+  "No. I was somewhere else."
+ ],
+ [
+  4,
+  "No. I was somewhere else."
+ ],
+ [
+  5,
+  "No. I was somewhere else."
+ ],
+ [
+  0,
+  "I couldn’t swear to it."
+ ],
+ [
+  1,
+  "I couldn’t swear to it."
+ ],
+ [
+  2,
+  "I couldn’t swear to it."
+ ],
+ [
+  3,
+  "I couldn’t swear to it."
+ ],
+ [
+  4,
+  "I couldn’t swear to it."
+ ],
+ [
+  5,
+  "I couldn’t swear to it."
+ ],
+ [
+  0,
+  "It’s Gideon. He’s dead. They found him in the library."
+ ],
+ [
+  1,
+  "It’s Gideon. He’s dead. They found him in the library."
+ ],
+ [
+  2,
+  "It’s Gideon. He’s dead. They found him in the library."
+ ],
+ [
+  3,
+  "It’s Gideon. He’s dead. They found him in the library."
+ ],
+ [
+  4,
+  "It’s Gideon. He’s dead. They found him in the library."
+ ],
+ [
+  5,
+  "It’s Gideon. He’s dead. They found him in the library."
+ ],
+ [
+  0,
+  "Vera… would you like me to stay?"
+ ],
+ [
+  2,
+  "Vera… would you like me to stay?"
+ ],
+ [
+  3,
+  "Vera… would you like me to stay?"
+ ],
+ [
+  4,
+  "Vera… would you like me to stay?"
+ ],
+ [
+  5,
+  "Vera… would you like me to stay?"
+ ],
+ [
+  1,
+  "Please. Just until they stop talking about him."
+ ],
+ [
+  0,
+  "I know them. Don’t turn that into a charge."
+ ],
+ [
+  1,
+  "I know them. Don’t turn that into a charge."
+ ],
+ [
+  2,
+  "I know them. Don’t turn that into a charge."
+ ],
+ [
+  3,
+  "I know them. Don’t turn that into a charge."
+ ],
+ [
+  4,
+  "I know them. Don’t turn that into a charge."
+ ],
+ [
+  5,
+  "I know them. Don’t turn that into a charge."
+ ],
+ [
+  0,
+  "When did they tell you that?"
+ ],
+ [
+  1,
+  "When did they tell you that?"
+ ],
+ [
+  2,
+  "When did they tell you that?"
+ ],
+ [
+  3,
+  "When did they tell you that?"
+ ],
+ [
+  4,
+  "When did they tell you that?"
+ ],
+ [
+  5,
+  "When did they tell you that?"
+ ],
+ [
+  0,
+  "Give me a minute. I want to see the back."
+ ],
+ [
+  1,
+  "Give me a minute. I want to see the back."
+ ],
+ [
+  2,
+  "Give me a minute. I want to see the back."
+ ],
+ [
+  3,
+  "Give me a minute. I want to see the back."
+ ],
+ [
+  4,
+  "Give me a minute. I want to see the back."
+ ],
+ [
+  5,
+  "Give me a minute. I want to see the back."
+ ],
+ [
+  0,
+  "Where did the bell find you?"
+ ],
+ [
+  1,
+  "When did you last see my father?"
+ ],
+ [
+  2,
+  "How many seconds between the two bells?"
+ ],
+ [
+  3,
+  "Account for the blackout, please."
+ ],
+ [
+  4,
+  "Did the music stop before the lights went?"
+ ],
+ [
+  5,
+  "Who else was in the passage?"
+ ],
+ [
+  0,
+  "Gideon is dead. In the library."
+ ],
+ [
+  1,
+  "Gideon is dead. In the library."
+ ],
+ [
+  2,
+  "Gideon is dead. In the library."
+ ],
+ [
+  3,
+  "Gideon is dead. In the library."
+ ],
+ [
+  4,
+  "Gideon is dead. In the library."
+ ],
+ [
+  5,
+  "Gideon is dead. In the library."
+ ],
+ [
+  0,
+  "They’re already speaking with someone."
+ ],
+ [
+  1,
+  "They’re already speaking with someone."
+ ],
+ [
+  2,
+  "They’re already speaking with someone."
+ ],
+ [
+  3,
+  "They’re already speaking with someone."
+ ],
+ [
+  4,
+  "They’re already speaking with someone."
+ ],
+ [
+  5,
+  "They’re already speaking with someone."
+ ],
+ [
+  0,
+  "What did you hear?"
+ ],
+ [
+  1,
+  "What did you hear?"
+ ],
+ [
+  2,
+  "What did you hear?"
+ ],
+ [
+  3,
+  "What did you hear?"
+ ],
+ [
+  4,
+  "What did you hear?"
+ ],
+ [
+  5,
+  "What did you hear?"
+ ],
+ [
+  0,
+  "I can speak for myself."
+ ],
+ [
+  1,
+  "I can speak for myself."
+ ],
+ [
+  2,
+  "I can speak for myself."
+ ],
+ [
+  3,
+  "I can speak for myself."
+ ],
+ [
+  4,
+  "I can speak for myself."
+ ],
+ [
+  5,
+  "I can speak for myself."
+ ],
+ [
+  0,
+  "Whose account is that?"
+ ],
+ [
+  1,
+  "Whose account is that?"
+ ],
+ [
+  2,
+  "Whose account is that?"
+ ],
+ [
+  3,
+  "Whose account is that?"
+ ],
+ [
+  4,
+  "Whose account is that?"
+ ],
+ [
+  5,
+  "Whose account is that?"
+ ],
+ [
+  0,
+  "Then go on. I’m listening."
+ ],
+ [
+  1,
+  "Then go on. I’m listening."
+ ],
+ [
+  2,
+  "Then go on. I’m listening."
+ ],
+ [
+  3,
+  "Then go on. I’m listening."
+ ],
+ [
+  4,
+  "Then go on. I’m listening."
+ ],
+ [
+  5,
+  "Then go on. I’m listening."
+ ],
+ [
+  0,
+  "It’s Gideon. He’s dead. In the library."
+ ],
+ [
+  1,
+  "It’s Gideon. He’s dead. In the library."
+ ],
+ [
+  2,
+  "It’s Gideon. He’s dead. In the library."
+ ],
+ [
+  3,
+  "It’s Gideon. He’s dead. In the library."
+ ],
+ [
+  4,
+  "It’s Gideon. He’s dead. In the library."
+ ],
+ [
+  5,
+  "It’s Gideon. He’s dead. In the library."
+ ],
+ [
+  0,
+  "Do you need a moment? I can stay."
+ ],
+ [
+  1,
+  "Do you need a moment? I can stay."
+ ],
+ [
+  2,
+  "Do you need a moment? I can stay."
+ ],
+ [
+  3,
+  "Do you need a moment? I can stay."
+ ],
+ [
+  4,
+  "Do you need a moment? I can stay."
+ ],
+ [
+  5,
+  "Do you need a moment? I can stay."
+ ],
+ [
+  0,
+  "About this room. What have you noticed?"
+ ],
+ [
+  1,
+  "About this room. What have you noticed?"
+ ],
+ [
+  2,
+  "About this room. What have you noticed?"
+ ],
+ [
+  3,
+  "About this room. What have you noticed?"
+ ],
+ [
+  4,
+  "About this room. What have you noticed?"
+ ],
+ [
+  5,
+  "About this room. What have you noticed?"
+ ],
+ [
+  0,
+  "Could you go over that again?"
+ ],
+ [
+  1,
+  "Could you go over that again?"
+ ],
+ [
+  2,
+  "Could you go over that again?"
+ ],
+ [
+  3,
+  "Could you go over that again?"
+ ],
+ [
+  4,
+  "Could you go over that again?"
+ ],
+ [
+  5,
+  "Could you go over that again?"
+ ],
+ [
+  0,
+  "I think you’re holding something back."
+ ],
+ [
+  1,
+  "I think you’re holding something back."
+ ],
+ [
+  2,
+  "I think you’re holding something back."
+ ],
+ [
+  3,
+  "I think you’re holding something back."
+ ],
+ [
+  4,
+  "I think you’re holding something back."
+ ],
+ [
+  5,
+  "I think you’re holding something back."
+ ],
+ [
+  0,
+  "Where were you when the lamps went out?"
+ ],
+ [
+  1,
+  "Where were you when the lamps went out?"
+ ],
+ [
+  2,
+  "Where were you when the lamps went out?"
+ ],
+ [
+  3,
+  "Where were you when the lamps went out?"
+ ],
+ [
+  4,
+  "Where were you when the lamps went out?"
+ ],
+ [
+  5,
+  "Where were you when the lamps went out?"
+ ],
+ [
+  0,
+  "What are you leaving out?"
+ ],
+ [
+  1,
+  "What are you leaving out?"
+ ],
+ [
+  2,
+  "What are you leaving out?"
+ ],
+ [
+  3,
+  "What are you leaving out?"
+ ],
+ [
+  4,
+  "What are you leaving out?"
+ ],
+ [
+  5,
+  "What are you leaving out?"
+ ],
+ [
+  0,
+  "What would you trade?"
+ ],
+ [
+  1,
+  "What would you trade?"
+ ],
+ [
+  2,
+  "What would you trade?"
+ ],
+ [
+  3,
+  "What would you trade?"
+ ],
+ [
+  4,
+  "What would you trade?"
+ ],
+ [
+  5,
+  "What would you trade?"
+ ],
+ [
+  0,
+  "Can you show me something?"
+ ],
+ [
+  1,
+  "Can you show me something?"
+ ],
+ [
+  2,
+  "Can you show me something?"
+ ],
+ [
+  3,
+  "Can you show me something?"
+ ],
+ [
+  4,
+  "Can you show me something?"
+ ],
+ [
+  5,
+  "Can you show me something?"
+ ],
+ [
+  0,
+  "Will you sign it?"
+ ],
+ [
+  1,
+  "Will you sign it?"
+ ],
+ [
+  2,
+  "Will you sign it?"
+ ],
+ [
+  3,
+  "Will you sign it?"
+ ],
+ [
+  4,
+  "Will you sign it?"
+ ],
+ [
+  5,
+  "Will you sign it?"
+ ],
+ [
+  3,
+  "I took it off for dinner. It catches on the linen."
+ ],
+ [
+  0,
+  "Let me see what you intend to print first."
+ ],
+ [
+  0,
+  "The light was poor. I wrote it down from memory."
+ ],
+ [
+  1,
+  "I only had it for a second. Give me that."
+ ],
+ [
+  2,
+  "I read it over a shoulder. Whose? I couldn’t say."
+ ],
+ [
+  3,
+  "I was repeating what a man told me."
+ ],
+ [
+  4,
+  "I may have read the line above it."
+ ],
+ [
+  5,
+  "I had my glasses upstairs."
+ ],
+ [
+  0,
+  "Yes. That’s the one I saw."
+ ],
+ [
+  1,
+  "Yes. That’s the one I saw."
+ ],
+ [
+  2,
+  "Yes. That’s the one I saw."
+ ],
+ [
+  3,
+  "Yes. That’s the one I saw."
+ ],
+ [
+  4,
+  "Yes. That’s the one I saw."
+ ],
+ [
+  5,
+  "Yes. That’s the one I saw."
+ ],
+ [
+  0,
+  "That belongs to someone else. You’ll have to ask them."
+ ],
+ [
+  1,
+  "That belongs to someone else. You’ll have to ask them."
+ ],
+ [
+  2,
+  "That belongs to someone else. You’ll have to ask them."
+ ],
+ [
+  3,
+  "That belongs to someone else. You’ll have to ask them."
+ ],
+ [
+  4,
+  "That belongs to someone else. You’ll have to ask them."
+ ],
+ [
+  5,
+  "That belongs to someone else. You’ll have to ask them."
+ ],
+ [
+  0,
+  "You have everything I can show you."
+ ],
+ [
+  1,
+  "You have everything I can show you."
+ ],
+ [
+  2,
+  "You have everything I can show you."
+ ],
+ [
+  3,
+  "You have everything I can show you."
+ ],
+ [
+  4,
+  "You have everything I can show you."
+ ],
+ [
+  5,
+  "You have everything I can show you."
+ ],
+ [
+  0,
+  "Read it quickly. I may need to deny this conversation."
+ ],
+ [
+  1,
+  "Read it quickly. I may need to deny this conversation."
+ ],
+ [
+  2,
+  "Read it quickly. I may need to deny this conversation."
+ ],
+ [
+  3,
+  "Read it quickly. I may need to deny this conversation."
+ ],
+ [
+  4,
+  "Read it quickly. I may need to deny this conversation."
+ ],
+ [
+  5,
+  "Read it quickly. I may need to deny this conversation."
+ ],
+ [
+  0,
+  "Show me a document in good faith first."
+ ],
+ [
+  1,
+  "Show me a document in good faith first."
+ ],
+ [
+  2,
+  "Show me a document in good faith first."
+ ],
+ [
+  3,
+  "Show me a document in good faith first."
+ ],
+ [
+  4,
+  "Show me a document in good faith first."
+ ],
+ [
+  5,
+  "Show me a document in good faith first."
+ ],
+ [
+  0,
+  "Agreed. There’s my signature. Remember your end of the bargain."
+ ],
+ [
+  1,
+  "Agreed. There’s my signature. Remember your end of the bargain."
+ ],
+ [
+  2,
+  "Agreed. There’s my signature. Remember your end of the bargain."
+ ],
+ [
+  3,
+  "Agreed. There’s my signature. Remember your end of the bargain."
+ ],
+ [
+  4,
+  "Agreed. There’s my signature. Remember your end of the bargain."
+ ],
+ [
+  5,
+  "Agreed. There’s my signature. Remember your end of the bargain."
+ ],
+ [
+  0,
+  "That's strange. I could have sworn this drawer was locked earlier."
+ ],
+ [
+  0,
+  "They ran my story on the front page!"
+ ],
+ [
+  0,
+  "A locked room. How original."
+ ],
+ [
+  0,
+  "Interesting. That's almost exactly what you told me the first time."
+ ],
+ [
+  0,
+  "Wait... Did you hear that? Someone's in here."
+ ],
+ [
+  0,
+  "My pen... I just had it."
+ ],
+ [
+  0,
+  "Open it! He is still inside!"
+ ],
+ [
+  0,
+  "You sold it? For a shilling?"
+ ],
+ [
+  0,
+  "Oh, thank goodness. The plate survived."
+ ],
+ [
+  0,
+  "One more question, then I am done."
+ ],
+ [
+  0,
+  "I had hoped you might ask me to stay."
+ ],
+ [
+  0,
+  "That part stays off the record."
+ ],
+ [
+  0,
+  "I’ll leave a space beside that. What is it this time?"
+ ],
+ [
+  0,
+  "I’ll leave a space beside that. You have my answer."
+ ],
+ [
+  0,
+  "What would you like me to change? I have nothing to add."
+ ],
+ [
+  0,
+  "What would you like me to change? Both hands were full. I can show you the page."
+ ],
+ [
+  0,
+  "I have questions about the interval between the bells."
+ ],
+ [
+  0,
+  "You wouldn’t give me a straight answer."
+ ],
+ [
+  0,
+  "Who told you to come?"
+ ],
+ [
+  0,
+  "Do you read the Gazette?"
+ ],
+ [
+  0,
+  "How often does a piano need tuning?"
+ ],
+ [
+  0,
+  "What went on that ribbon?"
+ ],
+ [
+  0,
+  "Can the piano play itself?"
+ ],
+ [
+  0,
+  "Have you sent any mail lately?"
+ ],
+ [
+  1,
+  "Miss Rios, has anyone ever told you that curiosity can be terribly inconvenient?"
+ ],
+ [
+  1,
+  "He remembered the roses. How lovely."
+ ],
+ [
+  1,
+  "How very public spirited of you."
+ ],
+ [
+  1,
+  "Surely he cannot have read it all?"
+ ],
+ [
+  1,
+  "How dare you suggest that I had anything to do with this!"
+ ],
+ [
+  1,
+  "Father! Somebody do something!"
+ ],
+ [
+  1,
+  "You told my father?"
+ ],
+ [
+  1,
+  "You came back after all."
+ ],
+ [
+  1,
+  "It has been a very long night."
+ ],
+ [
+  1,
+  "I kept the last dance for you."
+ ],
+ [
+  1,
+  "It changes nothing. Pass the salt."
+ ],
+ [
+  1,
+  "How very convenient. What is it this time?"
+ ],
+ [
+  1,
+  "How very convenient. You have my answer."
+ ],
+ [
+  1,
+  "You asked me that already. I have nothing to add."
+ ],
+ [
+  1,
+  "You asked me that already. I won’t name the person I was waiting for."
+ ],
+ [
+  1,
+  "I have questions about the interval between the bells."
+ ],
+ [
+  1,
+  "You wouldn’t give me a straight answer."
+ ],
+ [
+  1,
+  "Who told you to come?"
+ ],
+ [
+  1,
+  "Do you read the Gazette?"
+ ],
+ [
+  1,
+  "How often does a piano need tuning?"
+ ],
+ [
+  1,
+  "What went on that ribbon?"
+ ],
+ [
+  1,
+  "Can the piano play itself?"
+ ],
+ [
+  1,
+  "Have you sent any mail lately?"
+ ],
+ [
+  2,
+  "It balances! To the very penny."
+ ],
+ [
+  2,
+  "By all means, let us misplace another thousand."
+ ],
+ [
+  2,
+  "I was only checking the accounts. I didn't think anyone would mind."
+ ],
+ [
+  2,
+  "No, no, no... Those figures were different yesterday. I'm certain of it!"
+ ],
+ [
+  2,
+  "A second set of books?"
+ ],
+ [
+  2,
+  "There it is. On the other side."
+ ],
+ [
+  2,
+  "I cannot read another column."
+ ],
+ [
+  2,
+  "Was that note meant for me?"
+ ],
+ [
+  2,
+  "Everything is quite in order."
+ ],
+ [
+  2,
+  "That’s a different figure entirely. What is it this time?"
+ ],
+ [
+  2,
+  "That’s a different figure entirely. You have my answer."
+ ],
+ [
+  2,
+  "You have my answer. I have nothing to add."
+ ],
+ [
+  2,
+  "You have my answer. Three seconds. I counted them."
+ ],
+ [
+  2,
+  "I have questions about the interval between the bells."
+ ],
+ [
+  2,
+  "You wouldn’t give me a straight answer."
+ ],
+ [
+  2,
+  "Who told you to come?"
+ ],
+ [
+  2,
+  "Do you read the Gazette?"
+ ],
+ [
+  2,
+  "How often does a piano need tuning?"
+ ],
+ [
+  2,
+  "What went on that ribbon?"
+ ],
+ [
+  2,
+  "Can the piano play itself?"
+ ],
+ [
+  2,
+  "Have you sent any mail lately?"
+ ],
+ [
+  3,
+  "Nobody leaves this room until we've established what happened."
+ ],
+ [
+  3,
+  "A fine shot. Splendid!"
+ ],
+ [
+  3,
+  "Brilliant. Shall we invite the press as well?"
+ ],
+ [
+  3,
+  "Has anyone secured the garden door?"
+ ],
+ [
+  3,
+  "Back! Get back from that door!"
+ ],
+ [
+  3,
+  "You expect me to believe that?"
+ ],
+ [
+  3,
+  "All present. Good."
+ ],
+ [
+  3,
+  "I have been awake since dawn."
+ ],
+ [
+  3,
+  "I still have your letters. Every one."
+ ],
+ [
+  3,
+  "I shall make my report in the morning."
+ ],
+ [
+  3,
+  "I shall need corroboration. What is it this time?"
+ ],
+ [
+  3,
+  "I shall need corroboration. You have my answer."
+ ],
+ [
+  3,
+  "Am I being cross-examined? I have nothing to add."
+ ],
+ [
+  3,
+  "Am I being cross-examined? I heard the piano. That is all I can swear to."
+ ],
+ [
+  3,
+  "I have questions about the interval between the bells."
+ ],
+ [
+  3,
+  "You wouldn’t give me a straight answer."
+ ],
+ [
+  3,
+  "Who told you to come?"
+ ],
+ [
+  3,
+  "Do you read the Gazette?"
+ ],
+ [
+  3,
+  "How often does a piano need tuning?"
+ ],
+ [
+  3,
+  "What went on that ribbon?"
+ ],
+ [
+  3,
+  "Can the piano play itself?"
+ ],
+ [
+  3,
+  "Have you sent any mail lately?"
+ ],
+ [
+  4,
+  "A beautiful evening, wouldn't you say? Well, apart from the murder."
+ ],
+ [
+  4,
+  "They want an encore!"
+ ],
+ [
+  4,
+  "How kind. A piano with only six dead keys."
+ ],
+ [
+  4,
+  "I usually know the next note."
+ ],
+ [
+  4,
+  "The curtains! They are catching fire!"
+ ],
+ [
+  4,
+  "You never heard the piano?"
+ ],
+ [
+  4,
+  "Only the wind. Thank heaven."
+ ],
+ [
+  4,
+  "My hands have given up."
+ ],
+ [
+  4,
+  "I wrote this one for you."
+ ],
+ [
+  4,
+  "I was at the piano. Ask anyone. They could all hear me playing."
+ ],
+ [
+  4,
+  "That’s a variation I haven’t heard. What is it this time?"
+ ],
+ [
+  4,
+  "That’s a variation I haven’t heard. You have my answer."
+ ],
+ [
+  4,
+  "Are you listening for a different ending? I have nothing to add."
+ ],
+ [
+  4,
+  "Are you listening for a different ending? The stairs. You can ask who came looking."
+ ],
+ [
+  4,
+  "I have questions about the interval between the bells."
+ ],
+ [
+  4,
+  "You wouldn’t give me a straight answer."
+ ],
+ [
+  4,
+  "Who told you to come?"
+ ],
+ [
+  4,
+  "Do you read the Gazette?"
+ ],
+ [
+  4,
+  "How often does a piano need tuning?"
+ ],
+ [
+  4,
+  "What went on that ribbon?"
+ ],
+ [
+  4,
+  "Can the piano play itself?"
+ ],
+ [
+  4,
+  "Have you sent any mail lately?"
+ ],
+ [
+  5,
+  "I've worked in this house long enough to know when something isn't right."
+ ],
+ [
+  5,
+  "There, a proper rise at last."
+ ],
+ [
+  5,
+  "Shall I polish the rain too, sir?"
+ ],
+ [
+  5,
+  "Where have I put that second key?"
+ ],
+ [
+  5,
+  "Quickly! Fetch the doctor!"
+ ],
+ [
+  5,
+  "You ate the lot?"
+ ],
+ [
+  5,
+  "There now. He is breathing."
+ ],
+ [
+  5,
+  "Let the silver wait till morning."
+ ],
+ [
+  5,
+  "I saved you a place by the fire."
+ ],
+ [
+  5,
+  "I will see to it, miss."
+ ],
+ [
+  5,
+  "I’ll remember you said so. What is it this time?"
+ ],
+ [
+  5,
+  "I’ll remember you said so. You have my answer."
+ ],
+ [
+  5,
+  "I haven’t forgotten what I told you. I have nothing to add."
+ ],
+ [
+  5,
+  "I haven’t forgotten what I told you. I know that bell better than you do."
+ ],
+ [
+  5,
+  "I have questions about the interval between the bells."
+ ],
+ [
+  5,
+  "You wouldn’t give me a straight answer."
+ ],
+ [
+  5,
+  "Who told you to come?"
+ ],
+ [
+  5,
+  "Do you read the Gazette?"
+ ],
+ [
+  5,
+  "How often does a piano need tuning?"
+ ],
+ [
+  5,
+  "What went on that ribbon?"
+ ],
+ [
+  5,
+  "Can the piano play itself?"
+ ],
+ [
+  5,
+  "Have you sent any mail lately?"
+ ],
+ [
+  6,
+  "All seven of us at one table. Excellent."
+ ],
+ [
+  6,
+  "What an impressive display of loyalty."
+ ],
+ [
+  6,
+  "Is my solicitor here yet?"
+ ],
+ [
+  6,
+  "Where is she? Find her!"
+ ],
+ [
+  6,
+  "My own signature? Impossible."
+ ],
+ [
+  6,
+  "At last. A little peace."
+ ],
+ [
+  6,
+  "No more visitors tonight."
+ ],
+ [
+  6,
+  "I remember that dress. And that evening."
+ ],
+ [
+  6,
+  "You would be surprised how much I know about the people sitting at this table."
+ ],
+ [
+  0,
+  "“You can print her name,” Gideon said. “Or read it in the charge sheet.” Inez reached across the desk. The next edition went to press with a blank where her name should have been."
+ ],
+ [
+  0,
+  "Come in."
+ ],
+ [
+  0,
+  "I could make out a moth on the carbon."
+ ],
+ [
+  0,
+  "I could make out a rose on the carbon."
+ ],
+ [
+  0,
+  "I could make out a key on the carbon."
+ ],
+ [
+  0,
+  "I read the paper at the piano. The last line said Gallery."
+ ],
+ [
+  0,
+  "I read the paper at the piano. The last line said Pantry."
+ ],
+ [
+  0,
+  "I remember a notch in the slip from the pantry."
+ ],
+ [
+  0,
+  "I remember a notch in the slip from the gallery."
+ ],
+ [
+  0,
+  "I remember a hole in the slip from the pantry."
+ ],
+ [
+  0,
+  "I remember a hole in the slip from the gallery."
+ ],
+ [
+  0,
+  "… here for someone called Conscience."
+ ],
+ [
+  0,
+  "… hear the rain getting louder?"
+ ],
+ [
+  0,
+  "… Wait. Nobody touch the desk."
+ ],
+ [
+  0,
+  "… bells. Who rang the second?"
+ ],
+ [
+  0,
+  "I’m here in the dining room. Why do you ask?"
+ ],
+ [
+  0,
+  "I’m here in the library. Why do you ask?"
+ ],
+ [
+  0,
+  "I was in the library."
+ ],
+ [
+  0,
+  "The library. Very well."
+ ],
+ [
+  0,
+  "The dining room. Very well."
+ ],
+ [
+  0,
+  "I was in the dining room."
+ ],
+ [
+  1,
+  "Come in."
+ ],
+ [
+  1,
+  "I could make out a moth on the carbon."
+ ],
+ [
+  1,
+  "I could make out a rose on the carbon."
+ ],
+ [
+  1,
+  "I could make out a key on the carbon."
+ ],
+ [
+  1,
+  "I read the paper at the piano. The last line said Gallery."
+ ],
+ [
+  1,
+  "I read the paper at the piano. The last line said Pantry."
+ ],
+ [
+  1,
+  "I remember a notch in the slip from the pantry."
+ ],
+ [
+  1,
+  "I remember a notch in the slip from the gallery."
+ ],
+ [
+  1,
+  "I remember a hole in the slip from the pantry."
+ ],
+ [
+  1,
+  "I remember a hole in the slip from the gallery."
+ ],
+ [
+  1,
+  "… We were just discussing discretion."
+ ],
+ [
+  1,
+  "… to take the little stairs."
+ ],
+ [
+  1,
+  "… that what you’re telling me?"
+ ],
+ [
+  1,
+  "… kept the letter, didn’t you?"
+ ],
+ [
+  1,
+  "I’m here in the dining room. Why do you ask?"
+ ],
+ [
+  1,
+  "I’m here in the library. Why do you ask?"
+ ],
+ [
+  1,
+  "I was in the library."
+ ],
+ [
+  1,
+  "The dining room. Very well."
+ ],
+ [
+  1,
+  "I was in the dining room."
+ ],
+ [
+  2,
+  "Come in."
+ ],
+ [
+  2,
+  "I could make out a moth on the carbon."
+ ],
+ [
+  2,
+  "I could make out a rose on the carbon."
+ ],
+ [
+  2,
+  "I could make out a key on the carbon."
+ ],
+ [
+  2,
+  "I read the paper at the piano. The last line said Gallery."
+ ],
+ [
+  2,
+  "I read the paper at the piano. The last line said Pantry."
+ ],
+ [
+  2,
+  "I remember a notch in the slip from the pantry."
+ ],
+ [
+  2,
+  "I remember a notch in the slip from the gallery."
+ ],
+ [
+  2,
+  "I remember a hole in the slip from the pantry."
+ ],
+ [
+  2,
+  "I remember a hole in the slip from the gallery."
+ ],
+ [
+  2,
+  "… figures don’t add up, Nell."
+ ],
+ [
+  2,
+  "… expect me to hide it?"
+ ],
+ [
+  2,
+  "… has been through the accounts."
+ ],
+ [
+  2,
+  "… three seconds between the bells."
+ ],
+ [
+  2,
+  "I’m here in the dining room. Why do you ask?"
+ ],
+ [
+  2,
+  "I’m here in the library. Why do you ask?"
+ ],
+ [
+  2,
+  "I was in the library."
+ ],
+ [
+  2,
+  "The dining room. Very well."
+ ],
+ [
+  2,
+  "I was in the dining room."
+ ],
+ [
+  3,
+  "Come in."
+ ],
+ [
+  3,
+  "I could make out a moth on the carbon."
+ ],
+ [
+  3,
+  "I could make out a rose on the carbon."
+ ],
+ [
+  3,
+  "I could make out a key on the carbon."
+ ],
+ [
+  3,
+  "I read the paper at the piano. The last line said Gallery."
+ ],
+ [
+  3,
+  "I read the paper at the piano. The last line said Pantry."
+ ],
+ [
+  3,
+  "I remember a notch in the slip from the pantry."
+ ],
+ [
+  3,
+  "I remember a notch in the slip from the gallery."
+ ],
+ [
+  3,
+  "I remember a hole in the slip from the pantry."
+ ],
+ [
+  3,
+  "I remember a hole in the slip from the gallery."
+ ],
+ [
+  3,
+  "… this in front of witnesses."
+ ],
+ [
+  3,
+  "… We’re here for the night."
+ ],
+ [
+  3,
+  "… Give the girl some room."
+ ],
+ [
+  3,
+  "… Listen. The music hasn’t stopped."
+ ],
+ [
+  3,
+  "I’m here in the dining room. Why do you ask?"
+ ],
+ [
+  3,
+  "I’m here in the library. Why do you ask?"
+ ],
+ [
+  3,
+  "I was in the library."
+ ],
+ [
+  3,
+  "The library. Very well."
+ ],
+ [
+  3,
+  "The dining room. Very well."
+ ],
+ [
+  3,
+  "I was in the dining room."
+ ],
+ [
+  4,
+  "Come in."
+ ],
+ [
+  4,
+  "I could make out a moth on the carbon."
+ ],
+ [
+  4,
+  "I could make out a rose on the carbon."
+ ],
+ [
+  4,
+  "I could make out a key on the carbon."
+ ],
+ [
+  4,
+  "I read the paper at the piano. The last line said Gallery."
+ ],
+ [
+  4,
+  "I read the paper at the piano. The last line said Pantry."
+ ],
+ [
+  4,
+  "I remember a notch in the slip from the pantry."
+ ],
+ [
+  4,
+  "I remember a notch in the slip from the gallery."
+ ],
+ [
+  4,
+  "I remember a hole in the slip from the pantry."
+ ],
+ [
+  4,
+  "I remember a hole in the slip from the gallery."
+ ],
+ [
+  4,
+  "… you leave the door locked?"
+ ],
+ [
+  4,
+  "… the tickets. Both of them."
+ ],
+ [
+  4,
+  "… was nowhere near that bell."
+ ],
+ [
+  4,
+  "… piano can play without me."
+ ],
+ [
+  4,
+  "I’m here in the dining room. Why do you ask?"
+ ],
+ [
+  4,
+  "I’m here in the library. Why do you ask?"
+ ],
+ [
+  4,
+  "I was in the library."
+ ],
+ [
+  4,
+  "The library. Very well."
+ ],
+ [
+  4,
+  "The dining room. Very well."
+ ],
+ [
+  4,
+  "I was in the dining room."
+ ],
+ [
+  5,
+  "Come in."
+ ],
+ [
+  5,
+  "I could make out a moth on the carbon."
+ ],
+ [
+  5,
+  "I could make out a rose on the carbon."
+ ],
+ [
+  5,
+  "I could make out a key on the carbon."
+ ],
+ [
+  5,
+  "I read the paper at the piano. The last line said Gallery."
+ ],
+ [
+  5,
+  "I read the paper at the piano. The last line said Pantry."
+ ],
+ [
+  5,
+  "I remember a notch in the slip from the pantry."
+ ],
+ [
+  5,
+  "I remember a notch in the slip from the gallery."
+ ],
+ [
+  5,
+  "I remember a hole in the slip from the pantry."
+ ],
+ [
+  5,
+  "I remember a hole in the slip from the gallery."
+ ],
+ [
+  5,
+  "… say. We have a journalist."
+ ],
+ [
+  5,
+  "… it down as piano tuning."
+ ],
+ [
+  5,
+  "… when I brought the tea."
+ ],
+ [
+  5,
+  "… sound came from a return."
+ ],
+ [
+  5,
+  "I’m here in the dining room. Why do you ask?"
+ ],
+ [
+  5,
+  "I’m here in the library. Why do you ask?"
+ ],
+ [
+  5,
+  "I was in the library."
+ ],
+ [
+  5,
+  "The dining room. Very well."
+ ],
+ [
+  5,
+  "I was in the dining room."
+ ]
+]

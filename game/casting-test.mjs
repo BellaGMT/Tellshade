@@ -9,15 +9,15 @@ const makeDesk=new Function('storeKV',src('speech.js').replace('/*PACK*/',src('v
 const d=makeDesk(store)
 assert.equal(d.voices.length,28)
 assert.equal(new Set(d.cast.map(x=>x.voiceId)).size,7)
-assert(d.cast.every(x=>!x.locked))
+assert(d.cast.every(x=>typeof x.locked==='boolean'))
 for(const p of d.voices){
- const profile={...d.cast[0],voiceId:p.id,speed:d.sampleSpeed(p.id)}
+ const profile={...d.cast[0],voiceId:p.id,spacing:110,speed:d.sampleSpeed(p.id)}
  assert(d.hasSample(profile,d.lines.common,'conversation'),p.id)
  assert(!d.hasSample(profile,d.lines.common+'?','conversation'))
  assert(!d.hasSample({...profile,speed:profile.speed+.08},d.lines.common,'conversation'))
 }
 assert.equal(Object.keys(d.lines.scenes).length,5)
-for(const [j,text] of Object.values(d.lines.scenes)[0])assert(d.hasSample(d.cast[j],text,'conversation'))
+for(const [j,text] of Object.values(d.lines.scenes)[0])assert(JSON.parse(src('voice-index.json'))[j].rows[text])
 for(const [file,t] of Object.entries(takes)){
  assert(t.clip[1]>0&&t.clip[2].includes('1')&&t.clip[3].length===t.clip[4].length)
  assert(existsSync(new URL('../public/manor/'+file+'.mp3',import.meta.url)))

@@ -34,14 +34,14 @@ function animate(ms){
  }
  for(let {cv,c,id} of surfaces){
   c.resetTransform();c.clearRect(0,0,cv.width,cv.height);c.scale(cv.width/400,cv.height/460)
-  face(c,id,t,interviewMood(id),!calm&&houseSound.lips()&&focus===id,...pointer)
+  face(c,id,t,interviewMood(id),!calm&&houseSound.performing(id)&&houseSound.lips()&&focus===id,...pointer)
  }
  requestAnimationFrame(animate)
 }
-function attach(){screenplay.paint();surfaces=[...A.querySelectorAll('canvas[data-i]')].map(cv=>({cv,c:cv.getContext('2d'),id:+cv.dataset.i}))}
+function attach(){houseSound.subtitle();screenplay.paint();surfaces=[...A.querySelectorAll('canvas[data-i]')].map(cv=>({cv,c:cv.getContext('2d'),id:+cv.dataset.i}))}
 const drawing=(i,small=false)=>'<canvas class="'+(small?'':'art')+'" aria-label="'+roles[i][0]+'" data-i="'+i+'" width="'+(small?320:800)+'" height="'+(small?368:920)+'"></canvas>'
 const sky=r=>el('sky').style.backgroundImage='url('+r+'.jpg)'
-M.onclose=()=>{if(!M.open){M.classList.remove('mapOpen');casting.leave();audition.leave();rehearsal.leave();M.style.maxWidth='';M.style.width='';M.innerHTML=''}}
+M.onclose=()=>{if(!M.open){if(el('rehearsal')||el('scriptBody')||el('castLine'))houseSound.stopSpeech();M.classList.remove('mapOpen');casting.leave();audition.leave();rehearsal.leave();M.style.maxWidth='';M.style.width='';M.innerHTML=''}}
 function pop(title,body){
  M.classList.remove('mapOpen')
  M.innerHTML='<div class="row">'+meta(title)+btn('close','<span class="vis">Close</span>','plain small','close')+'</div>'+body
@@ -59,7 +59,7 @@ function render(){
  D.body.className=page==='home'?'title':world.visible()?'touring':page==='playing'&&s?.p===2?'dark':page;sky(s&&page==='playing'?s.room||1:0)
  let html='',foot='<footer>'+meta('England &nbsp; / &nbsp; November 1936')+btn('cinema','Between glances','plain small')+btn('supper:0','At supper','plain small')+btn('studyModel:glass','Object study','plain small','eye')+btn('help','How to play','plain small','book')+'</footer>'
  if(page==='home'){
- html=head()+'<section class="hero in"><div class="deco">Episode one</div><h1>Tellshade</h1><h2>The Last Supper at Blackwood Manor</h2><p>Six guests. One seat laid for Conscience.<br>By the second bell, your host will be dead.</p><div class="actions">'+btn('journey','Walk in as Inez','primary','quill')+btn('solo','Play solo')+btn('casting','The Casting Room')+btn('voiceSetup',voiceDesk.enabled?'Voice setup':'Install voices · '+voiceDesk.size,'plain small')+(offline?'':btn('host','Host a room','','people')+btn('join','Join','', 'exit'))+'</div>'+(saved?btn('resume','Resume as '+names[saved.i]+' · '+(parts[saved.p]||'Lobby')||'Resume','plain'):'')+'</section>'+foot
+ html=head()+'<section class="hero in"><div class="deco">Episode one</div><h1>Tellshade</h1><h2>The Last Supper at Blackwood Manor</h2><p>Six guests. One seat laid for Conscience.<br>By the second bell, your host will be dead.</p><div class="actions">'+btn('journey','Walk in as Inez','primary','quill')+btn('solo','Play solo')+btn('voiceSetup','Voice setup','plain small')+(offline?'':btn('host','Host a room','','people')+btn('join','Join','', 'exit'))+'</div>'+(saved?btn('resume','Resume as '+names[saved.i]+' · '+(parts[saved.p]||'Lobby')||'Resume','plain'):'')+'</section>'+foot
  }else if(page==='cast'){
  html=head()+'<section class="panel in">'+meta(mode==='join'?'Invitation':'The six guests')+'<h2>Choose your part</h2><div class="pickgrid">'+range.map(j=>btn('seat:'+j,drawing(j,true)+'<span>'+names[j]+'</span><small>'+roles[j][1]+'</small>','pick '+(j===seat?'active':''))).join('')+'</div><p style="margin-top:1em"><b>'+roles[seat][0]+'.</b> '+roles[seat][3]+'</p>'+
  (mode==='host'?'Invite up to five friends. Unclaimed seats become computer guests. Guilt is drawn when the host starts.':mode==='join'?'<label for="code">Room code</label><input id="code" maxlength="7" value="'+esc(draft.code)+'" placeholder="Seven characters" autocomplete="off" style="text-transform:uppercase">':'<div class="actions">'+['sleuth','random','murder'].map((k,z)=>btn('mode:'+k,['Investigate','Surprise me','Be the killer'][z],mode===k?'active':'')).join('')+'</div><small>'+({sleuth:'Five computer guests. One of them will kill Gideon.',random:'Fate chooses the murderer from all six guests.',murder:'Choose your escape, plant doubt and keep four votes off your name.'})[mode]+'</small>')+
@@ -95,7 +95,7 @@ function notebook(){
 }
 let encounterNumber=0,spokenPortrait=null
 function stage(id,line){
- focus=id;return '<div class="stage">'+drawing(id)+'<article class="caption">'+meta(roles[id][1]+(s.i===id?'   /   You':s.humans.includes(id)?'   /   Player':''))+'<h2>'+roles[id][0]+'</h2><p>'+esc(line||roles[id][2])+'</p></article></div>'
+ focus=id;return '<div class="stage">'+drawing(id)+'<article class="caption">'+meta(roles[id][1]+(s.i===id?'   /   You':s.humans.includes(id)?'   /   Player':''))+'<h2>'+roles[id][0]+'</h2><p data-utterance="'+esc(line||roles[id][2])+'">'+esc(line||roles[id][2])+'</p></article></div>'
 }
 function play(){
  const p=s.p,i=s.i,r=roles[i],q=p===3||p===5
@@ -125,7 +125,7 @@ function play(){
  else if(tab==='map')body+=map()
  else if(tab==='people')body+=people()
  else if(tab==='board')body+=board()
- else if(p===1)body+=(s.room===1?'<div class="hostLine"><canvas id="hostToast" width="640" height="400"></canvas><b>Gideon</b><p>“I invited each of you because I trust your discretion.”</p></div>':'')+btn('feed','Conversation log','small plain','feed')+'<p>'+r[5]+'</p>'+btn('read:'+personal[i],'Read your private paper')
+ else if(p===1)body+=(s.room===1?'<div class="hostLine"><canvas id="hostToast" width="640" height="400"></canvas><b>Gideon</b><p data-utterance="I invited each of you because I trust your discretion.">I invited each of you because I trust your discretion.</p></div>':'')+btn('feed','Conversation log','small plain','feed')+'<p>'+r[5]+'</p>'+btn('read:'+personal[i],'Read your private paper')
  else body+=hear()
  body+=act(['',guest>=0||tab!=='hear'?'Join the toast':'Raise a glass','','Call first hearing','Open second inquiry','Return to supper','Proceed to ballot'][p],q?btn('guide','House fittings','plain small'):'')
  }
@@ -177,7 +177,7 @@ function help(){
 }
 function feed(j=-1){screenplay.show(j)}
 function menu(){
- pop('Tellshade','<h2>House rules</h2><div class="stack">'+btn('casting','The Casting Room')+btn('voiceSetup','Voice setup','plain small')+btn('cinema','Between glances','plain small')+btn('supper:0','At supper','plain small')+btn('studyModel:glass','Object study','plain small','eye')+btn('help','How to play')+(page==='playing'?btn('recap','Story recap')+btn('hint','Optional hint'):'')+btn('castStudy:1','Cast rehearsal')+btn('studio','Visit Inez’s library')+btn('audio','Audio settings & sound check')+btn('motion',calm?'Enable motion':'Reduce motion')+(s&&page==='playing'?btn('brief','View my private brief')+btn('notes','Open notebook'):'')+
+ pop('Tellshade','<h2>House rules</h2><div class="stack">'+'<details><summary>Developer settings</summary>'+btn('casting','The Casting Room')+'</details>'+btn('voiceSetup','Voice setup','plain small')+btn('cinema','Between glances','plain small')+btn('supper:0','At supper','plain small')+btn('studyModel:glass','Object study','plain small','eye')+btn('help','How to play')+(page==='playing'?btn('recap','Story recap')+btn('hint','Optional hint'):'')+btn('castStudy:1','Cast rehearsal')+btn('studio','Visit Inez’s library')+btn('audio','Audio settings & sound check')+btn('motion',calm?'Enable motion':'Reduce motion')+(s&&page==='playing'?btn('brief','View my private brief')+btn('notes','Open notebook'):'')+
  (s&&!local&&s.host===s.i?s.offline.filter(x=>x!==s.i).map(x=>btn('auto:'+x,'Replace absent '+names[x]+' with a computer guest')).join(''):'')+
  btn('home','Return to title')+'</div><p class="dim">One current game is remembered on this device. A new deal replaces that shortcut. Network rooms expire after 24 hours of inactivity. Use fictional names and messages.</p>')
 }
@@ -192,9 +192,13 @@ function receive(v,fresh=false){
   if(s.p===3){if(!s.social?.actors[s.i]?.news)toast('A bell rings in the library.');fx('bell');setTimeout(()=>{if(s?.p===3)houseSound.play('bell',s.heard?.includes('bright')?.92:.46)},1020)}
   speaking=performance.now()+1500
   window.scrollTo(0,0)
- }else if(guest>=0&&!s.near?.includes(guest)){guest=-1;question=''}
+ }else if(guest>=0&&!s.near?.includes(guest)){houseSound.stopSpeech();guest=-1;question=''}
  render()
- if(change)director.phase(v,fresh)
+ voiceDesk.prepareScene(v)
+ if(change){
+  director.phase(v,fresh)
+  if(v.p===8&&!director.active)houseSound.say(v.end.k,plot[v.end.k].last)
+ }
  if(change&&s.p===3&&s.room===6&&!world.visible()&&fresh)pop('10:48 pm   /   The library','<h2>One bell too many</h2><p>When the light returns, Gideon lies beneath the desk. The book is still upright. Its brass support is gone.</p>'+note('Your memory\n'+s.heard)+'<p>The bell has stopped.</p>'+btn('close','Begin the inquiry','primary'))
 }
 let pollController,requestId=0
@@ -243,8 +247,8 @@ async function request(a,fresh=false){
 }
 async function doIt(k){
  let [cmd,x,y]=k.split(':'),j=Number(x)
+ if(['home','floor','guest','move','ask','castStudy','voices','line','casting','voiceSetup','resume'].includes(cmd))houseSound.stopSpeech()
  if(cmd==='casting'){casting.open();return}
- if(['journey','solo','host','join'].includes(cmd)&&!offline&&!storeKV('voiceChoiceMade')&&!voiceDesk.enabled){casting.setup(k);return}
  if(cmd==='voiceSetup'){casting.setup();return}
  if(audition.command(cmd,x,y))return
  if(director.command(cmd,x)||director.active)return
@@ -359,7 +363,11 @@ async function doIt(k){
  if(cmd==='cue'){rehearsal.cue(x);return}
  if(cmd==='studio'){
   pop('Inez Rios / Animation study','<iframe id="rehearsal" title="Inez in the library" style="border:0;width:100%;height:74dvh"></iframe>')
-  M.style.maxWidth='96vw';M.style.width='1250px';el('rehearsal').src='inez.html'
+  M.style.maxWidth='96vw';M.style.width='1250px';const study=el('rehearsal')
+  study.onload=()=>study.contentWindow.bindDirector?.({
+   play:()=>{houseSound.activate();houseSound.say(0,'Funny. You heard the second bell. I only rang it once.')},
+   playing:()=>houseSound.performing(0),shape:houseSound.shape,time:houseSound.elapsed,duration:houseSound.duration,stop:houseSound.stopSpeech})
+  study.src='inez.html'
  }
  if(cmd==='bell'){journal.add('Observation','One press of the desk bell. One note.');fx('bell');pop('Free observation','<h2>One press. One note.</h2><p>The brass button rises slowly. The sound dies away.</p>'+btn('line','Hear Inez','primary','sound'))}
  if(cmd==='line'){houseSound.stopSpeech();if(!sound)houseSound.toggle();houseSound.activate();render();houseSound.say(0,'Funny. You heard the second bell. I only rang it once.');pop('Inez Rios','<blockquote>“Funny. You heard the second bell. I only rang it once.”</blockquote><small>Inez rang it at the demonstration before supper.</small>')}
@@ -373,5 +381,4 @@ D.addEventListener('visibilitychange',()=>{if(!D.hidden)refreshRoom()})
 render();requestAnimationFrame(animate)
 
 if(location.hash==='#casting')casting.open()
-else if(!offline&&voiceDesk.enabled)voiceDesk.install().catch(()=>toast('Voices unavailable. Subtitles remain on.'))
 if(!offline&&'serviceWorker' in navigator)navigator.serviceWorker.register('voice-sw.js',{scope:'./'}).catch(()=>{})

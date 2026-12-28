@@ -1,25 +1,41 @@
-# Voice performance and verification
+# Listening and timing report
 
-## Measured in the local build
+## Episode one · provisional Kokoro cast
 
-Linux, headless Chromium, localhost, software rendering, CPU WebAssembly with one inference thread, 1440 × 910 viewport. These are individual runs in a shared test environment. An internet download adds network time.
+The build includes 1,369 distinct role and line combinations in 20 compressed banks (30,636,480 bytes). Headless desktop Chromium on Linux decoded all of them through the game, totaling 49 minutes 35 seconds of speech. All produced non-silent audio and mouth curves. No lines were missing from the release manifest. The latest measured first sample above 0.008 amplitude arrived at 38.7 ms. The studio archive and nonverbal sounds are separate from spoken lines.
 
-| Check | Result |
-|---|---|
-| Model, tokenizer, engine, runtime and 28 embeddings | 130,718,721 bytes in 21 files, excluding the game, optional cached clips and storage overhead |
-| First install through worker ready | 5.5–6.0 s on loopback including verification, caching and initialization |
-| First custom playback after clicking install | 15.1 s for “Miss Rios, I believe we have a problem.” |
-| Warm generation of that line | About 9 s for about 3 s of audio |
-| Studio animation during cold first line | 53–55 requestAnimationFrame callbacks/s. This measures scheduling, not GPU presentation. |
-| Resource envelope | Browser processes together reached roughly 1.6 GiB summed RSS. Shared pages can be counted more than once. An approximately 14 s installation and generation sample used about 43 CPU seconds across the whole browser, including software rendering. |
-| Offline | Installed on localhost, disabled networking, reopened /manor/play.html#casting and synthesized a different sentence in 5.5–6.1 s after initialization. |
-| Playback | Observed pause, resume, stop, A/B, blind test, seven dinner lines in order, custom speech, saved assignment, lock, reload, export and undo. Confirmed the assigned Vera voice and active mouth in the game’s typed reply path. No private audio cache was created. |
-| Visual layouts | Desktop and 390 × 844 browser viewport checked. A narrow browser viewport is not a physical phone test. |
+| Speaker | ID | Lines | Warm onset, ms | Caption minus onset, ms |
+|---|---|---:|---:|---:|
+| Inez | af_heart | 229 | 6 | −6 |
+| Vera | bf_emma | 226 | 3 | +6 |
+| Ada | bf_lily | 224 | 5 | −5 |
+| Bram | bm_george | 225 | 6 | −6 |
+| Luc | am_fenrir | 217 | 12 | 0 |
+| Nell | bf_alice | 221 | 4 | −4 |
+| Gideon | bm_fable | 27 | 5 | −5 |
 
-## Release checks still needed
+Each timing row measures one predecoded introduction using the mansion interview interface. A test-only AudioWorklet on the dialogue panner reports the first sample above 0.003 amplitude. The test compares that time with the audio clock on the first animation frame containing the caption. Negative numbers mean an early caption. The seven probes met the 100 ms start and 50 ms drift targets. They measure browser timing, excluding hardware output latency and display scanout. They do not guarantee every device meets those targets.
 
-Windows Chrome and Edge, macOS Safari and Chrome, Android Chrome, iPhone Safari and Chrome, and installed PWA mode have not been verified. WebGPU remains experimental. The test did not establish performance on low-memory devices, exact phoneme alignment, long-play thermal behavior, perceptual acting quality or cross-device recognition accuracy.
+Retrieval and decode across all banks over localhost took 4.7 ms at median, 11.8 ms at p95, 38.2 ms at p99 and 170.5 ms at worst. The slowest cold request exceeded 100 ms. Network delays can add to these times. Saving recordings offline reduces transfer cost.
 
-For device testing, check available storage, install, run a custom line twice, interrupt a long take, compare A/B, lock and reload, switch to airplane mode and synthesize fresh text. Check lip timing and sound against a second device. Remove the pack and verify that subtitles remain usable. Prepared takes avoid inference latency. Other scenes prepare their full cast in sequence and can take substantially longer. The app offers captions and an explicitly selected archive for devices that cannot run inference.
+## Live synthesis
 
-Run `node game/casting-test.mjs` for catalog, release configuration, take, cache, validation and local asset checks. Other regression commands are listed in README.md.
+With the model loaded, a fresh two-sentence Vera reading took 6.4–6.6 seconds to first speech on CPU. A run competing with other batch jobs took 10.3 seconds. Animation continued during generation. The caption stayed at an ellipsis and her lips stayed closed before speech. Playback and caption release were scheduled within a millisecond of one another. Long answers can have gaps between generated sentences. Custom questions that yield known answers use prepared audio. There is no paid speech service.
+
+## Coverage
+
+The local browser run used the playable journey, two typed questions to Vera, Gideon's toast, pause, resume, 20 rapid start and skip pairs, all eight phases and a voiced ending. Tests accelerated phase changes and skipped cinematics. Different runs reached different endings. Leaving during generation discarded the outdated reply while other speakers resumed. The studio test covered comparison, blind recognition, ensemble playback, export, reload, undo and an offline custom reading. A disposable release changed only Gideon's profile and spacing. His 27 lines rebuilt in one bank and the six other index entries remained identical.
+
+Run the Node checks in README.md. For optional instrumented browser checks, start the Node server and install playwright-core under tools. Set CHROMIUM to a local Chromium executable. Run the following from the project root in a second terminal.
+
+```sh
+node tools/check-flow.mjs
+node tools/check-decode.mjs
+node tools/check-dynamic.mjs
+```
+
+The last test needs the local model pack. Tests inject instrumentation in an isolated browser session. They do not write test hooks into shipped pages. Run against a disposable local database because the flow check creates a session.
+
+## Remaining review
+
+A line inventory is finite. Player quotations, assembled responses and future script changes can require local synthesis. Mouth shapes use energy and estimated vowels, without forced phoneme alignment. A successful decode cannot establish acting quality, correct pronunciation or intelligibility over every mix. There has been no complete human listening pass, physical mobile or Bluetooth test, exhaustive branch playthrough or multi-device network timing trial.

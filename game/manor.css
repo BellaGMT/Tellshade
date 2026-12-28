@@ -88,3 +88,13 @@ dialog.rehearsing{max-width:min(96vw,1000px);max-height:96dvh;padding:15px 22px}
 .interview button,.summons button{justify-content:flex-start;text-align:left;white-space:normal}
 .interview .stack{margin:16px 0}.interview .stack button{background:#241d1f63;border-color:#e7bd7a57}
 .summons{border-left:3px solid #c2a36e;padding:12px 18px;margin:16px 0;background:#24182662}
+
+#transportVoice:not([hidden]){position:fixed;z-index:48;right:clamp(10px,2vw,34px);bottom:max(10px,env(safe-area-inset-bottom));border:1px solid #99784788;background:#101619ef;display:flex;align-items:center;gap:3px;padding:3px 5px;border-radius:6px;box-shadow:0 3px 10px #09090b54}
+#transportVoice button{color:#f9deae;border:0;background:none;font-size:14px;min-height:32px;padding:4px 9px}
+#transportVoice button:hover{background:#84533855}
+#transportVoice span{font-size:13px;color:#e3ccaa;font-style:italic}
+#transportVoice [hidden]{display:none}
+@media(max-width:740px){#transportVoice:not([hidden]){bottom:auto;top:55px;right:6px}}
+
+@media(min-width:741px){body:has(.play) #transportVoice:not([hidden]){top:12px;bottom:auto;left:clamp(170px,21vw,360px);right:auto}}
+@media(max-width:1080px){body:has(.play) #transportVoice:not([hidden]){top:62px;bottom:auto;left:auto;right:8px}}

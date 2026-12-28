@@ -1,0 +1,9752 @@
+{
+ "0": {
+  "profile": {
+   "characterId": "inez_rios",
+   "characterName": "Inez Rios",
+   "voiceId": "af_heart",
+   "speed": 1.06,
+   "locked": false,
+   "pronunciations": {},
+   "spacing": 110,
+   "intensity": 0.65,
+   "pitchSemitones": 0,
+   "volume": 1,
+   "warmth": 0,
+   "clarity": 0,
+   "projection": 0.7
+  },
+  "files": [
+   "dialogue-0-c5a83f278954f7.bin",
+   "dialogue-0-ac9d345e5fd102.bin",
+   "dialogue-0-e0e71d590b7f3e.bin"
+  ],
+  "rows": {
+   "There’s a seat here for someone called Conscience.": [
+    0,
+    0,
+    23280,
+    54157,
+    "c2fc676550287fc3e9"
+   ],
+   "Does anyone else hear the rain getting louder?": [
+    0,
+    23280,
+    21360,
+    49713,
+    "7962946d88e7efe11c"
+   ],
+   "Wait. Nobody touch the desk.": [
+    0,
+    44640,
+    17280,
+    40253,
+    "7d0de2469b32d12405"
+   ],
+   "I heard two bells. Who rang the second?": [
+    0,
+    61920,
+    22320,
+    51997,
+    "6d61b12a595fb090f5"
+   ],
+   "There’s a foreman in tomorrow’s paper. Funny thing. He’s been dead fifteen years.": [
+    0,
+    84240,
+    43920,
+    104033,
+    "066ddcfe2f5af03bca"
+   ],
+   "An envelope came to my desk. The flap was sealed with flour and water. I know a kitchen when I smell one.": [
+    0,
+    128160,
+    61920,
+    147057,
+    "adc6a9358296e600b0"
+   ],
+   "I had a pencil in one hand and my book in the other. Please don’t ask what I was writing.": [
+    0,
+    190080,
+    46320,
+    109603,
+    "e07cfa398911fa0fb5"
+   ],
+   "Fine. I wrote an accusation before I had a witness. I came here to kill a story.": [
+    0,
+    236400,
+    46560,
+    110586,
+    "e1720b4161efa2a8af"
+   ],
+   "Find me the truth about the new will. I’ll give you my editor’s instruction in his own hand.": [
+    0,
+    282960,
+    48480,
+    114797,
+    "37d035668f26596af9"
+   ],
+   "I don’t give out names. Especially to people who ask nicely.": [
+    0,
+    331440,
+    33840,
+    79529,
+    "3948450fbaebb26601"
+   ],
+   "Thank you. Give me a second to find my pencil.": [
+    0,
+    365280,
+    24240,
+    56695,
+    "48d5456e31e5b9f450"
+   ],
+   "I came for a story. I would have preferred an interview.": [
+    0,
+    389520,
+    27840,
+    65648,
+    "65b8e4e6e11d146a82"
+   ],
+   "I ask questions for a living. I don’t supply verdicts.": [
+    0,
+    417360,
+    30720,
+    72523,
+    "d6ed42ce10d25737b5"
+   ],
+   "I print the story. My source stays out of it.": [
+    0,
+    448080,
+    24960,
+    58209,
+    "3398866bd3270b9995"
+   ],
+   "Inez Rios. The Gazette. May I quote you?": [
+    0,
+    473040,
+    24720,
+    57969,
+    "21fb43966ec781b3fd"
+   ],
+   "I’ve got ink on my cuff again.": [
+    0,
+    497760,
+    16080,
+    37033,
+    "3362d1791cdb783a55"
+   ],
+   "Who told you I had a notebook?": [
+    0,
+    513840,
+    16080,
+    37330,
+    "e982807e0dc364cb9a"
+   ],
+   "Don’t turn round. He’s listening.": [
+    0,
+    529920,
+    17040,
+    39264,
+    "f4b4630ddf4f4bbc5b"
+   ],
+   "Leave her out of this!": [
+    0,
+    546960,
+    11280,
+    25586,
+    "0bf223a6b287ec482b"
+   ],
+   "Wait. Did that come from the library?": [
+    0,
+    558240,
+    19680,
+    45795,
+    "55328b86f9c8dc8e03"
+   ],
+   "Help! Somebody, over here!": [
+    0,
+    577920,
+    14400,
+    32936,
+    "2b29115565571056ec"
+   ],
+   "Oh, that’s good.": [
+    0,
+    592320,
+    9120,
+    20446,
+    "b6e158fa734e565764"
+   ],
+   "I can’t write his name. Just give me a minute.": [
+    0,
+    601440,
+    23760,
+    55852,
+    "e933e588340d3bacec"
+   ],
+   "I thought I heard someone in the library. But when I opened the door, there was nobody there.": [
+    0,
+    625200,
+    47760,
+    113318,
+    "7eb22192221eb1608c"
+   ],
+   "I was there. I saw the desk.": [
+    0,
+    672960,
+    15840,
+    36487,
+    "3bb0e76e90a3754921"
+   ],
+   "Did you see him fall?": [
+    0,
+    688800,
+    11040,
+    25296,
+    "91409a2de849f8e56a"
+   ],
+   "I don’t know. Ask me another way.": [
+    0,
+    699840,
+    18720,
+    43615,
+    "f5f752b8957f76c73f"
+   ],
+   "I can wait.": [
+    0,
+    718560,
+    8400,
+    18810,
+    "bf910c7aa105ead73a"
+   ],
+   "Do you mean before the lights went out?": [
+    0,
+    726960,
+    17280,
+    40013,
+    "00cf49569261389cf8"
+   ],
+   "That’s not what you told me.": [
+    0,
+    744240,
+    13440,
+    30587,
+    "4a7fa1d7f32b21ae40"
+   ],
+   "Hold on. I’m still writing.": [
+    0,
+    757680,
+    16560,
+    38555,
+    "44bd673ffa6a3ddb3c"
+   ],
+   "Something tells me I should be taking notes.": [
+    0,
+    774240,
+    23760,
+    55396,
+    "29fb69590aa2b24925"
+   ],
+   "When did you last see him, Miss Blackwood?": [
+    0,
+    798000,
+    18720,
+    43632,
+    "45a0502f8e5ae24e37"
+   ],
+   "That wasn't quite my question.": [
+    0,
+    816720,
+    15120,
+    34963,
+    "533d906743ecfefa6a"
+   ],
+   "Which one? I keep a list.": [
+    0,
+    831840,
+    14640,
+    33445,
+    "af7502a850b665e03e"
+   ],
+   "You had the key all evening.": [
+    0,
+    846480,
+    14160,
+    32580,
+    "9b2ca230008fcb9ce9"
+   ],
+   "Funny. You heard the second bell. I only rang it once.": [
+    0,
+    860640,
+    30480,
+    71682,
+    "00510c407e3c592599"
+   ],
+   "I heard a return through the rain. You could hardly call that a clock.": [
+    0,
+    891120,
+    33840,
+    79768,
+    "65fa5dfd29304a70de"
+   ],
+   "Did you catch the words? I’d rather you quoted me accurately.": [
+    0,
+    924960,
+    30720,
+    72174,
+    "0ef6d961ca1cb21ede"
+   ],
+   "I couldn’t put you anywhere with certainty.": [
+    0,
+    955680,
+    17760,
+    40950,
+    "ff01d710fa6bedf5b6"
+   ],
+   "I saw him in the library. I didn’t see how it happened.": [
+    0,
+    973440,
+    29280,
+    68920,
+    "c086387d38b522fc45"
+   ],
+   "I was told. I wasn’t there to see it.": [
+    0,
+    1002720,
+    19680,
+    45801,
+    "5dc27b707c9f9dfb7c"
+   ],
+   "I haven’t an account from you yet.": [
+    0,
+    1022400,
+    15840,
+    36772,
+    "279f71561e060240ee"
+   ],
+   "What exactly are you suggesting?": [
+    0,
+    1038240,
+    16560,
+    38488,
+    "76bd74b05634734179"
+   ],
+   "I wasn’t with them. Try asking them directly.": [
+    0,
+    1054800,
+    24960,
+    58591,
+    "c514caddff8aa7b4a3"
+   ],
+   "A bell, from the library. What’s happened?": [
+    0,
+    1079760,
+    21600,
+    50565,
+    "57cbd180aa8c952061"
+   ],
+   "There’s a gap beside the book. I didn’t see who took the other support.": [
+    0,
+    1101360,
+    34320,
+    80898,
+    "7f7d4f36241f653adb"
+   ],
+   "I couldn’t swear to that. Did you see it yourself?": [
+    0,
+    1135680,
+    24240,
+    56610,
+    "722be51a1c99c7d500"
+   ],
+   "I’ll be in touch.": [
+    0,
+    1159920,
+    9840,
+    22311,
+    "4dc2db0b1321b98090"
+   ],
+   "Try a name, or tell me which moment you mean.": [
+    0,
+    1169760,
+    22080,
+    51714,
+    "b05825aa775bde705f"
+   ],
+   "I’ve still the same answer.": [
+    0,
+    1191840,
+    13680,
+    31115,
+    "104a1fe9a2b0163d57"
+   ],
+   "Did you find the name I asked about?": [
+    0,
+    1205520,
+    18240,
+    42112,
+    "8da4f1fd334c5a6ac4"
+   ],
+   "Hold on. I’ve only the margin left.": [
+    0,
+    1223760,
+    21120,
+    48970,
+    "a9b9985009068c6af2"
+   ],
+   "Is this for the record this time?": [
+    0,
+    1244880,
+    15600,
+    35921,
+    "b07c4ec9c19bdc3540"
+   ],
+   "At this rate I’ll have to interview you.": [
+    0,
+    1260480,
+    18000,
+    41621,
+    "1d554cef8467f8fc46"
+   ],
+   "I can’t write that sentence yet.": [
+    0,
+    1278480,
+    16080,
+    37107,
+    "f364ebd5fc6efaf4cf"
+   ],
+   "I keep seeing the hand on the carpet.": [
+    0,
+    1294560,
+    18480,
+    42780,
+    "797b7557aafe306aaa"
+   ],
+   "Say it slowly. I want the order right.": [
+    0,
+    1313040,
+    21600,
+    50629,
+    "b68a5265281dc1a6d6"
+   ],
+   "I’d rather keep the desk in view.": [
+    0,
+    1334640,
+    16800,
+    38613,
+    "6d87299ab971a0c85d"
+   ],
+   "What would you like me to change?": [
+    0,
+    1351440,
+    13680,
+    31576,
+    "fc5c5f15e5d9a7b8e7"
+   ],
+   "What exactly are you writing in that notebook?": [
+    0,
+    1365120,
+    21360,
+    50028,
+    "b34a3a7891d1070ea9"
+   ],
+   "A piece for the anniversary. He wanted a flattering one.": [
+    0,
+    1386480,
+    30480,
+    71818,
+    "0e074c99dcdf60f600"
+   ],
+   "I’ve a source to protect. You won’t get a name.": [
+    0,
+    1416960,
+    24000,
+    56402,
+    "bdebaa7a1592255cbe"
+   ],
+   "I haven’t written a word about him.": [
+    0,
+    1440960,
+    15840,
+    36774,
+    "9b997fdfe8f3a35f39"
+   ],
+   "I’ll leave a space beside that.": [
+    0,
+    1456800,
+    15360,
+    35664,
+    "e1321e6abdecdb272c"
+   ],
+   "All right. You can check my notes.": [
+    0,
+    1472160,
+    17760,
+    40977,
+    "09d997fb3e5f3019bb"
+   ],
+   "You’ve got my account of the blackout. What else have you heard?": [
+    0,
+    1489920,
+    29520,
+    69213,
+    "715bd85a7301cfc169"
+   ],
+   "We keep meeting at the worst possible moments.": [
+    0,
+    1519440,
+    24480,
+    57413,
+    "8bd62891d6dae1be43"
+   ],
+   "I took your advice. I’ve put the pencil down.": [
+    0,
+    1543920,
+    24240,
+    56479,
+    "45b8442036205bb841"
+   ],
+   "Did you hear someone calling from the library?": [
+    0,
+    1568160,
+    22080,
+    51767,
+    "ce73465e37827f3ede"
+   ],
+   "You gave me your word. Now the whole table has seen it.": [
+    0,
+    1590240,
+    28320,
+    66324,
+    "8adef68eb198bcc0b3"
+   ],
+   "I read what you showed me. Keep your voice down.": [
+    0,
+    1618560,
+    24240,
+    56912,
+    "63354fc997737ded9c"
+   ],
+   "You wouldn’t answer me earlier. Why should I answer you now?": [
+    0,
+    1642800,
+    28080,
+    65953,
+    "a5d42ce25678eaebaa"
+   ],
+   "Back already? I thought you wanted a moment alone.": [
+    0,
+    1670880,
+    23760,
+    55525,
+    "a2f37d324d03c0cc17"
+   ],
+   "Before we go on, what did you make of my last answer?": [
+    0,
+    1694640,
+    27840,
+    65339,
+    "66fb111bf263f890ec"
+   ],
+   "He’s dead. Is that what you’re telling me?": [
+    0,
+    1722480,
+    19200,
+    44543,
+    "dc2e969f70fad5d4ce"
+   ],
+   "If you’re looking for the accounts, mind the drawer.": [
+    0,
+    1741680,
+    23520,
+    55023,
+    "3f12995b8b94a74ccb"
+   ],
+   "Try counting the rests between the notes.": [
+    0,
+    1765200,
+    20160,
+    47032,
+    "6ef1bffb2474df1241"
+   ],
+   "They’ve left the seventh place laid.": [
+    1,
+    0,
+    16320,
+    37767,
+    "cc2c16ca95cf522c3f"
+   ],
+   "I’d rather speak without someone at the door.": [
+    1,
+    16320,
+    19680,
+    45903,
+    "76c1221741e8b115b7"
+   ],
+   "I can’t put a time to it. Ask them yourself.": [
+    1,
+    36000,
+    24480,
+    57496,
+    "9f9f2e53a4bb170541"
+   ],
+   "Which part of my account did you mean?": [
+    1,
+    60480,
+    17760,
+    41406,
+    "21f00a4aecb6ff1e3c"
+   ],
+   "You’ll need more than a headline.": [
+    1,
+    78240,
+    15120,
+    34847,
+    "82d86639a3a29d88cb"
+   ],
+   "I won’t give you a source in public.": [
+    1,
+    93360,
+    16800,
+    39054,
+    "390a4416f3cd4d752b"
+   ],
+   "There was a bell. What’s happened?": [
+    1,
+    110160,
+    15360,
+    35294,
+    "f11d38cc2ff57a594f"
+   ],
+   "Both hands were full. I can show you the page.": [
+    1,
+    125520,
+    24000,
+    56022,
+    "47807c4aa1fa07e70a"
+   ],
+   "What’s happened? I heard a bell.": [
+    1,
+    149520,
+    16080,
+    36904,
+    "ab6a308378e04fe6d0"
+   ],
+   "That’s Blackwood’s private drawer. Did he ask you to open it?": [
+    1,
+    165600,
+    30240,
+    71297,
+    "f3369658798db3a604"
+   ],
+   "That watch in your hand. Where did you get it?": [
+    1,
+    195840,
+    22560,
+    52581,
+    "e85a9f48d168a78a94"
+   ],
+   "I saw the paper come apart. What was on it?": [
+    1,
+    218400,
+    24000,
+    56155,
+    "f6561a8c8013356287"
+   ],
+   "What did you just put in your pocket?": [
+    1,
+    242400,
+    15840,
+    36468,
+    "9f5c3dde661aced3e8"
+   ],
+   "I saw you at the door. How much did you hear?": [
+    1,
+    258240,
+    23280,
+    54206,
+    "7f607f8409eb81ee10"
+   ],
+   "Why move that glass?": [
+    1,
+    281520,
+    12240,
+    28114,
+    "27acd419943941a3de"
+   ],
+   "That’s two rooms now. Are you following me?": [
+    1,
+    293760,
+    22080,
+    51738,
+    "3f9a80c5d7825496fb"
+   ],
+   "Where were you when the lights went out?": [
+    1,
+    315840,
+    16560,
+    38101,
+    "f9cab286173a3d2562"
+   ],
+   "Was anyone there who can confirm that?": [
+    1,
+    332400,
+    19920,
+    46345,
+    "53decb7c874dbce9d3"
+   ],
+   "Keep my paper off the public board. I’ll tell you what I know. Agreed?": [
+    1,
+    352320,
+    38160,
+    90166,
+    "77832c73da578aee8a"
+   ],
+   "Could we speak in private?": [
+    1,
+    390480,
+    13200,
+    30084,
+    "e00168797f59d85e45"
+   ],
+   "Can we agree to keep our private papers off the board?": [
+    1,
+    403680,
+    26400,
+    62126,
+    "7f28ef7bc093c54a4e"
+   ],
+   "Have you anything you can show me?": [
+    1,
+    430080,
+    15840,
+    36379,
+    "9abdcdde4f3de7509e"
+   ],
+   "That’s the second time I’ve seen you together. What are you arranging?": [
+    1,
+    445920,
+    33600,
+    79387,
+    "5765eb638a4696b365"
+   ],
+   "Yes. You have my word.": [
+    1,
+    479520,
+    13440,
+    30880,
+    "d21eb96af9ce186984"
+   ],
+   "I can’t promise you that.": [
+    1,
+    492960,
+    13200,
+    30221,
+    "080090b1ebe2a2e2ab"
+   ],
+   "Yes, I saw them there.": [
+    1,
+    506160,
+    13200,
+    30263,
+    "9919338a4e03072cae"
+   ],
+   "No, I didn’t see them.": [
+    1,
+    519360,
+    12480,
+    28491,
+    "2c1ff04f002f9a4558"
+   ],
+   "I can’t be certain.": [
+    1,
+    531840,
+    10560,
+    23884,
+    "3570027acc197083bb"
+   ],
+   "Yes. Between us.": [
+    1,
+    542400,
+    11040,
+    25216,
+    "c7af1d5f49a83b5e96"
+   ],
+   "I’d rather have a witness.": [
+    1,
+    553440,
+    12960,
+    29721,
+    "f19d8dae706167f0e5"
+   ],
+   "Leave it with me. I’ll keep it between us.": [
+    1,
+    566400,
+    21360,
+    49981,
+    "9dd54b331649c14b65"
+   ],
+   "Tell me what you know first.": [
+    1,
+    587760,
+    12960,
+    29811,
+    "173f2370f7680e6481"
+   ],
+   "Yes. We were together.": [
+    1,
+    600720,
+    12720,
+    29356,
+    "4e7f235233a4488ef6"
+   ],
+   "No. I can’t place them there.": [
+    1,
+    613440,
+    15600,
+    36066,
+    "4ee847a1e99f737279"
+   ],
+   "I remember a voice. I couldn’t say whose.": [
+    1,
+    629040,
+    22560,
+    52508,
+    "aad7505a82be8dd314"
+   ],
+   "I stand by what I told you.": [
+    1,
+    651600,
+    14880,
+    34297,
+    "28d1921d53bcc4399e"
+   ],
+   "I was alone. I can’t prove it.": [
+    1,
+    666480,
+    17040,
+    39611,
+    "3479602affb61f0e3a"
+   ],
+   "I was looking for a letter.": [
+    1,
+    683520,
+    13440,
+    30716,
+    "29282217c96bdddf79"
+   ],
+   "I was checking whether it was locked.": [
+    1,
+    696960,
+    17280,
+    39777,
+    "4bc0cb88c364f9901a"
+   ],
+   "He asked me to.": [
+    1,
+    714240,
+    9840,
+    22081,
+    "58f6880065645c622a"
+   ],
+   "I tore it. It wasn’t mine to read.": [
+    1,
+    724080,
+    18480,
+    42746,
+    "506047b50f1bd67183"
+   ],
+   "It came apart in my hands.": [
+    1,
+    742560,
+    14640,
+    33786,
+    "a6bf56b7c6372ed0d8"
+   ],
+   "It was by the desk.": [
+    1,
+    757200,
+    11040,
+    25104,
+    "169a67ab2edf5c48a3"
+   ],
+   "I’m keeping it safe.": [
+    1,
+    768240,
+    11520,
+    26080,
+    "d3e472417377317cf3"
+   ],
+   "He gave it to me.": [
+    1,
+    779760,
+    10320,
+    23247,
+    "6e0c69a8b0d5db7ef7"
+   ],
+   "A private letter.": [
+    1,
+    790080,
+    9360,
+    21089,
+    "be1e2eb41c50d83192"
+   ],
+   "Just my own things.": [
+    1,
+    799440,
+    12480,
+    28546,
+    "8b0c9b9eefc7720141"
+   ],
+   "Enough to have questions.": [
+    1,
+    811920,
+    13680,
+    31265,
+    "ee13bd8464df60431a"
+   ],
+   "I was waiting to knock.": [
+    1,
+    825600,
+    12240,
+    27809,
+    "b1faddcaa51ef45cac"
+   ],
+   "I wanted to see the rim.": [
+    1,
+    837840,
+    12240,
+    28016,
+    "bec282f48f861ce170"
+   ],
+   "Someone asked me for it.": [
+    1,
+    850080,
+    12960,
+    29612,
+    "9f53e66a382502db05"
+   ],
+   "We seem to be looking for the same thing.": [
+    1,
+    863040,
+    18960,
+    43893,
+    "80241ca7d91d4a463b"
+   ],
+   "I wanted a word with you alone.": [
+    1,
+    882000,
+    16320,
+    37867,
+    "d37750a3a928116e0f"
+   ],
+   "We exchanged papers.": [
+    1,
+    898320,
+    13920,
+    32060,
+    "64a3ceecd54f589340"
+   ],
+   "It concerns neither you nor this inquiry.": [
+    1,
+    912240,
+    21600,
+    50622,
+    "f8820028407c574cfc"
+   ],
+   "Show the table your proof.": [
+    1,
+    933840,
+    13440,
+    31022,
+    "621c740f0df40c0b16"
+   ],
+   "Why do you want to know?": [
+    1,
+    947280,
+    11280,
+    25708,
+    "1a63686c319738ec0e"
+   ],
+   "I’m not answering that.": [
+    1,
+    958560,
+    12480,
+    28741,
+    "1e03f6e5ea8625fa66"
+   ],
+   "They’ve moved away.": [
+    1,
+    971040,
+    10320,
+    23289,
+    "8d0efd666535d49426"
+   ],
+   "Was there anyone with you? A name, if you please.": [
+    1,
+    981360,
+    25920,
+    60765,
+    "684b06ddc19a9ea207"
+   ],
+   "Did you see them yourself?": [
+    1,
+    1007280,
+    12960,
+    29841,
+    "3feff60b6d9288397f"
+   ],
+   "Which room were you in when the lights failed?": [
+    1,
+    1020240,
+    19440,
+    44983,
+    "3f9c0f23241ad70afd"
+   ],
+   "Then we haven’t an agreement.": [
+    1,
+    1039680,
+    15120,
+    34564,
+    "c6f9fb8b93af8e53df"
+   ],
+   "You gave me two rooms for the same minute.": [
+    1,
+    1054800,
+    20160,
+    47022,
+    "7a58af58f89de6b27e"
+   ],
+   "But I could see you when the light failed.": [
+    1,
+    1074960,
+    18960,
+    43949,
+    "f89c2f702e66eea973"
+   ],
+   "Yes. I remember seeing you.": [
+    1,
+    1093920,
+    15360,
+    35678,
+    "d6bd7cc5f5a0d56ad1"
+   ],
+   "I’ll put that down.": [
+    1,
+    1109280,
+    10560,
+    23918,
+    "bd1081b476b75bc239"
+   ],
+   "Let me read both sides before I say anything else.": [
+    1,
+    1119840,
+    26400,
+    61644,
+    "49cef74e6ba85995c2"
+   ],
+   "Then keep it safe. I’ll put in a word for you.": [
+    1,
+    1146240,
+    23760,
+    55479,
+    "5aeb0659c61fbbdb63"
+   ],
+   "Thank you. I’ll tell them what you said.": [
+    1,
+    1170000,
+    17760,
+    41342,
+    "bce1e8546a1a473ba4"
+   ],
+   "They can answer for themselves.": [
+    1,
+    1187760,
+    15600,
+    35840,
+    "20ac8e5757a4e51d36"
+   ],
+   "That is my account. You can ask the others.": [
+    1,
+    1203360,
+    23040,
+    53577,
+    "20ad5f63505d89d1a6"
+   ],
+   "Because I’m going to have to answer the same question.": [
+    1,
+    1226400,
+    27840,
+    65116,
+    "9ac2787ec42e4ffe3a"
+   ],
+   "Then I’ll put both accounts before the table.": [
+    1,
+    1254240,
+    23520,
+    55146,
+    "c7637ffc50501e3bf1"
+   ],
+   "No. I was somewhere else.": [
+    1,
+    1277760,
+    13440,
+    30805,
+    "2942da1eb77efa5736"
+   ],
+   "I couldn’t swear to it.": [
+    1,
+    1291200,
+    11280,
+    25482,
+    "2a69fbd3cef17dd159"
+   ],
+   "It’s Gideon. He’s dead. They found him in the library.": [
+    1,
+    1302480,
+    29520,
+    69268,
+    "360617abbc2679804c"
+   ],
+   "Vera… would you like me to stay?": [
+    1,
+    1332000,
+    17040,
+    39602,
+    "9f4dae9b1a5063582d"
+   ],
+   "I know them. Don’t turn that into a charge.": [
+    1,
+    1349040,
+    23280,
+    54419,
+    "1c864973ea6b34d3c8"
+   ],
+   "When did they tell you that?": [
+    1,
+    1372320,
+    13200,
+    30322,
+    "740fc25daa54b9f258"
+   ],
+   "Give me a minute. I want to see the back.": [
+    1,
+    1385520,
+    19920,
+    46593,
+    "304c799ab3db75e7d6"
+   ],
+   "Where did the bell find you?": [
+    1,
+    1405440,
+    12240,
+    28157,
+    "3785821dcd8015364c"
+   ],
+   "Gideon is dead. In the library.": [
+    1,
+    1417680,
+    20640,
+    48055,
+    "d13ffd70d2bff2276a"
+   ],
+   "They’re already speaking with someone.": [
+    1,
+    1438320,
+    14880,
+    34216,
+    "fee7d96e194412802b"
+   ],
+   "What did you hear?": [
+    1,
+    1453200,
+    8640,
+    19490,
+    "4525dcd4ccf9ae33e8"
+   ],
+   "I can speak for myself.": [
+    1,
+    1461840,
+    12960,
+    29816,
+    "7d4f10dea9d6e36ed0"
+   ],
+   "Whose account is that?": [
+    1,
+    1474800,
+    12720,
+    28879,
+    "3831c1123a8502d37e"
+   ],
+   "Then go on. I’m listening.": [
+    1,
+    1487520,
+    15600,
+    36150,
+    "d89bf665df8d81a8b2"
+   ],
+   "It’s Gideon. He’s dead. In the library.": [
+    1,
+    1503120,
+    24000,
+    56209,
+    "eb9e9542fea48e5928"
+   ],
+   "Do you need a moment? I can stay.": [
+    1,
+    1527120,
+    18240,
+    42468,
+    "fcf9edefe0287d006a"
+   ],
+   "About this room. What have you noticed?": [
+    1,
+    1545360,
+    19440,
+    45176,
+    "3b29a363e4deb63610"
+   ],
+   "Could you go over that again?": [
+    1,
+    1564800,
+    13680,
+    31574,
+    "bd1485056caf2237be"
+   ],
+   "I think you’re holding something back.": [
+    1,
+    1578480,
+    15840,
+    36608,
+    "40c141cc453c188343"
+   ],
+   "Where were you when the lamps went out?": [
+    1,
+    1594320,
+    16080,
+    36936,
+    "fb39ddbbc15b843db7"
+   ],
+   "What are you leaving out?": [
+    1,
+    1610400,
+    10800,
+    24442,
+    "e5698257fceaf21810"
+   ],
+   "What would you trade?": [
+    1,
+    1621200,
+    9840,
+    22284,
+    "aec23c74b5c6f6bc7a"
+   ],
+   "Can you show me something?": [
+    1,
+    1631040,
+    12000,
+    27181,
+    "c5aa3711142f58146b"
+   ],
+   "Will you sign it?": [
+    1,
+    1643040,
+    8880,
+    19995,
+    "1b4d435f38c5456025"
+   ],
+   "Let me see what you intend to print first.": [
+    1,
+    1651920,
+    18720,
+    43508,
+    "214eb387cc8071ed64"
+   ],
+   "The light was poor. I wrote it down from memory.": [
+    1,
+    1670640,
+    25440,
+    59482,
+    "076b131241bfc55f50"
+   ],
+   "Yes. That’s the one I saw.": [
+    1,
+    1696080,
+    15360,
+    35382,
+    "8dc52dc0d27f7f4812"
+   ],
+   "That belongs to someone else. You’ll have to ask them.": [
+    1,
+    1711440,
+    25440,
+    59766,
+    "a33ce29f1f387e8b64"
+   ],
+   "You have everything I can show you.": [
+    1,
+    1736880,
+    17040,
+    39303,
+    "5cd2773857a97749c1"
+   ],
+   "Read it quickly. I may need to deny this conversation.": [
+    1,
+    1753920,
+    30000,
+    70742,
+    "42e4cd77fea9060606"
+   ],
+   "Show me a document in good faith first.": [
+    2,
+    0,
+    21360,
+    50021,
+    "7ba8ff137caf3eaacf"
+   ],
+   "Agreed. There’s my signature. Remember your end of the bargain.": [
+    2,
+    21360,
+    35280,
+    83119,
+    "0d32a68e257be8f54b"
+   ],
+   "That's strange. I could have sworn this drawer was locked earlier.": [
+    2,
+    56640,
+    32640,
+    76792,
+    "435d51649d40dda8c9"
+   ],
+   "They ran my story on the front page!": [
+    2,
+    89280,
+    19200,
+    44769,
+    "53691947605bd32a07"
+   ],
+   "A locked room. How original.": [
+    2,
+    108480,
+    17280,
+    39781,
+    "3096ee62bbb275a662"
+   ],
+   "Interesting. That's almost exactly what you told me the first time.": [
+    2,
+    125760,
+    35760,
+    84248,
+    "803da4d27136bac21c"
+   ],
+   "Wait... Did you hear that? Someone's in here.": [
+    2,
+    161520,
+    22800,
+    53144,
+    "5526111ac3e8faa3b8"
+   ],
+   "My pen... I just had it.": [
+    2,
+    184320,
+    15360,
+    35570,
+    "e48b99bcf28b425766"
+   ],
+   "Open it! He is still inside!": [
+    2,
+    199680,
+    16320,
+    37671,
+    "6d8445e072dc270e40"
+   ],
+   "You sold it? For a shilling?": [
+    2,
+    216000,
+    14880,
+    34208,
+    "14a5daad9ec59fb027"
+   ],
+   "Oh, thank goodness. The plate survived.": [
+    2,
+    230880,
+    22080,
+    51360,
+    "5bb17b2524a5996810"
+   ],
+   "One more question, then I am done.": [
+    2,
+    252960,
+    18960,
+    44233,
+    "9eb93978f57ff44580"
+   ],
+   "I had hoped you might ask me to stay.": [
+    2,
+    271920,
+    16800,
+    38960,
+    "6a0e4f01f8d18c13c9"
+   ],
+   "That part stays off the record.": [
+    2,
+    288720,
+    16080,
+    37130,
+    "eac357a5f3232ef153"
+   ],
+   "I’ll leave a space beside that. What is it this time?": [
+    2,
+    304800,
+    25920,
+    60581,
+    "edecd6354651909a8c"
+   ],
+   "I’ll leave a space beside that. You have my answer.": [
+    2,
+    330720,
+    26160,
+    61538,
+    "be602990ee98c534d8"
+   ],
+   "What would you like me to change? I have nothing to add.": [
+    2,
+    356880,
+    25920,
+    60792,
+    "27e2f928a098ecbbc0"
+   ],
+   "What would you like me to change? Both hands were full. I can show you the page.": [
+    2,
+    382800,
+    41040,
+    96780,
+    "98bfc92af42d14b351"
+   ],
+   "I have questions about the interval between the bells.": [
+    2,
+    423840,
+    26880,
+    63186,
+    "2b8992eec46cecb95b"
+   ],
+   "You wouldn’t give me a straight answer.": [
+    2,
+    450720,
+    15120,
+    35080,
+    "c699fe27857e1a6b2e"
+   ],
+   "Who told you to come?": [
+    2,
+    465840,
+    10800,
+    24721,
+    "e4b9e744463eb3a232"
+   ],
+   "Do you read the Gazette?": [
+    2,
+    476640,
+    12000,
+    27387,
+    "7a86c2845a703e6f77"
+   ],
+   "How often does a piano need tuning?": [
+    2,
+    488640,
+    20640,
+    48039,
+    "a5fcc3e58bf2e5e0cd"
+   ],
+   "What went on that ribbon?": [
+    2,
+    509280,
+    11760,
+    27028,
+    "cf6b07fe49697be775"
+   ],
+   "Can the piano play itself?": [
+    2,
+    521040,
+    15360,
+    35584,
+    "d6b9d04f1493a5544d"
+   ],
+   "Have you sent any mail lately?": [
+    2,
+    536400,
+    15600,
+    36125,
+    "bbec0186781423ba94"
+   ],
+   "“You can print her name,” Gideon said. “Or read it in the charge sheet.” Inez reached across the desk. The next edition went to press with a blank where her name should have been.": [
+    2,
+    552000,
+    94080,
+    224598,
+    "3561cbabdd5ab1b55a"
+   ],
+   "Come in.": [
+    2,
+    646080,
+    6480,
+    14109,
+    "09534a3b3ae489b9ca"
+   ],
+   "I could make out a moth on the carbon.": [
+    2,
+    652560,
+    18240,
+    42453,
+    "897f0b4e310eb32f39"
+   ],
+   "I could make out a rose on the carbon.": [
+    2,
+    670800,
+    18720,
+    43522,
+    "f4193f081d17113b88"
+   ],
+   "I could make out a key on the carbon.": [
+    2,
+    689520,
+    18000,
+    41890,
+    "cf408bb53bc4665aa8"
+   ],
+   "I read the paper at the piano. The last line said Gallery.": [
+    2,
+    707520,
+    33360,
+    78531,
+    "87908b468c68b741db"
+   ],
+   "I read the paper at the piano. The last line said Pantry.": [
+    2,
+    740880,
+    32880,
+    77760,
+    "12dfbaf648e359532f"
+   ],
+   "I remember a notch in the slip from the pantry.": [
+    2,
+    773760,
+    22800,
+    53027,
+    "3f50db59c79e40139b"
+   ],
+   "I remember a notch in the slip from the gallery.": [
+    2,
+    796560,
+    23040,
+    54009,
+    "537461499937f65b6e"
+   ],
+   "I remember a hole in the slip from the pantry.": [
+    2,
+    819600,
+    22320,
+    52130,
+    "83e88500a6c8783599"
+   ],
+   "I remember a hole in the slip from the gallery.": [
+    2,
+    841920,
+    24000,
+    56339,
+    "12fe6b376c07397261"
+   ],
+   "… here for someone called Conscience.": [
+    2,
+    865920,
+    17520,
+    40679,
+    "c803e5fe66227d90dd"
+   ],
+   "… hear the rain getting louder?": [
+    2,
+    883440,
+    14880,
+    34359,
+    "a59e7eec59e8006423"
+   ],
+   "… Wait. Nobody touch the desk.": [
+    2,
+    898320,
+    18720,
+    43423,
+    "1f6845ac5b07a87e35"
+   ],
+   "… bells. Who rang the second?": [
+    2,
+    917040,
+    15600,
+    35729,
+    "f5cca470683778a1a7"
+   ],
+   "I’m here in the dining room. Why do you ask?": [
+    2,
+    932640,
+    23040,
+    53904,
+    "5f8a9431f4cb0ef86e"
+   ],
+   "I’m here in the library. Why do you ask?": [
+    2,
+    955680,
+    21360,
+    50101,
+    "9f4d57ddb79ae10a38"
+   ],
+   "I was in the library.": [
+    2,
+    977040,
+    12000,
+    27554,
+    "b46b76df3c3a0affc8"
+   ],
+   "The library. Very well.": [
+    2,
+    989040,
+    15360,
+    35154,
+    "2e2b58cdf82d254d13"
+   ],
+   "The dining room. Very well.": [
+    2,
+    1004400,
+    16320,
+    37675,
+    "04ea63a9a38c2d0752"
+   ],
+   "I was in the dining room.": [
+    2,
+    1020720,
+    12960,
+    29921,
+    "3398ece28c4831bf9d"
+   ]
+  }
+ },
+ "1": {
+  "profile": {
+   "characterId": "vera_blackwood",
+   "characterName": "Vera Blackwood",
+   "voiceId": "bf_emma",
+   "speed": 0.98,
+   "locked": false,
+   "pronunciations": {},
+   "spacing": 110,
+   "intensity": 0.65,
+   "pitchSemitones": 0,
+   "volume": 1,
+   "warmth": 0,
+   "clarity": 0,
+   "projection": 0.7
+  },
+  "files": [
+   "dialogue-1-925f8dd1b79cd7.bin",
+   "dialogue-1-e0398eb26c822c.bin",
+   "dialogue-1-a55040e9c3129f.bin"
+  ],
+  "rows": {
+   "Do come in. We were just discussing discretion.": [
+    0,
+    0,
+    25440,
+    59575,
+    "49009c44d4ef46df50"
+   ],
+   "I told you to take the little stairs.": [
+    0,
+    25440,
+    20880,
+    48645,
+    "78fc178c26f15b9449"
+   ],
+   "He’s dead. Is that what you’re telling me?": [
+    0,
+    46320,
+    20880,
+    48876,
+    "23cee084965c0564d1"
+   ],
+   "You kept the letter, didn’t you?": [
+    0,
+    67200,
+    15840,
+    36741,
+    "c219a8aa2dd3c398dc"
+   ],
+   "If you’re here to sell me a scandal, at least spare me the family discount.": [
+    0,
+    83040,
+    37200,
+    88059,
+    "c2963cb8e386f2f42c"
+   ],
+   "The printer sent Father the bill. He paid for the first run himself. You thought that little hatchet job was your editor’s idea?": [
+    0,
+    120240,
+    71760,
+    170796,
+    "1a60eca5d53cf20c9b"
+   ],
+   "I was waiting for someone on the little stairs. I’d almost prefer you thought I was with Father.": [
+    0,
+    192000,
+    48720,
+    115499,
+    "9eb245c4088f0bec19"
+   ],
+   "Yes, I offered money. Eight cottages stand between Father and a very profitable sale. Count the children at breakfast.": [
+    0,
+    240720,
+    68880,
+    163631,
+    "fe2c4b0170d9119e94"
+   ],
+   "Show me the letter with my seal. I’ll put my inheritance on the table. You may find it amusing.": [
+    0,
+    309600,
+    53520,
+    126907,
+    "ed76833416b58d431e"
+   ],
+   "Back already? I thought a journalist preferred listening at doors.": [
+    0,
+    363120,
+    33600,
+    78994,
+    "deee87a7c409797fb0"
+   ],
+   "Father? … Father, please.": [
+    0,
+    396720,
+    16080,
+    37320,
+    "05e8aae01fac52407d"
+   ],
+   "I’m sorry. Whatever you wanted to ask me earlier… I can’t.": [
+    0,
+    412800,
+    30480,
+    71722,
+    "b02e3f74bff853a0cb"
+   ],
+   "They keep calling him the deceased. His name was Gideon.": [
+    0,
+    443280,
+    32160,
+    75965,
+    "9f5d9781824b950b3b"
+   ],
+   "Have you ever tried to keep anything from a printer?": [
+    0,
+    475440,
+    24720,
+    57612,
+    "9e57d38d8c81e4d23b"
+   ],
+   "Thank you. Everyone else wants something of him, even now.": [
+    0,
+    500160,
+    30000,
+    70303,
+    "b9574366898974b6cb"
+   ],
+   "You can quarrel with your father and still want him to come home.": [
+    0,
+    530160,
+    30000,
+    70579,
+    "a5af30fc1dee858097"
+   ],
+   "You’ll have to manage the accusation yourself.": [
+    0,
+    560160,
+    24240,
+    56785,
+    "549c99f6f3bbe3ae5c"
+   ],
+   "You expect confidence on credit?": [
+    0,
+    584400,
+    21120,
+    49012,
+    "f83835010e54a21867"
+   ],
+   "Was anyone there who can confirm that?": [
+    0,
+    605520,
+    22560,
+    52705,
+    "ceb5f22f605b5422cf"
+   ],
+   "The library. Very well.": [
+    0,
+    628080,
+    15600,
+    36007,
+    "8177ad606ac13c889f"
+   ],
+   "I’ll speak to them myself.": [
+    0,
+    643680,
+    17280,
+    39898,
+    "33708e7a664c177199"
+   ],
+   "Vera Blackwood. I’m afraid you’ve just met my father.": [
+    0,
+    660960,
+    29040,
+    68354,
+    "fd9640aa66bd186135"
+   ],
+   "Tea? The coffee has rather given up.": [
+    0,
+    690000,
+    20640,
+    48089,
+    "b5236bca2fabff6e24"
+   ],
+   "Who let you into his study?": [
+    0,
+    710640,
+    15840,
+    36571,
+    "ff0a2330dc32d3eda6"
+   ],
+   "No names. There are people in the hall.": [
+    0,
+    726480,
+    20880,
+    48390,
+    "2860e1d28a9b065b1a"
+   ],
+   "Don’t you dare speak for him!": [
+    0,
+    747360,
+    16320,
+    37765,
+    "a5d89bfdb5908e2c82"
+   ],
+   "Oh, good heavens. What was that?": [
+    0,
+    763680,
+    19200,
+    44817,
+    "0e8373f8f3200f08fa"
+   ],
+   "Help! Please, somebody help us!": [
+    0,
+    782880,
+    17040,
+    39651,
+    "b3e934d310d965683c"
+   ],
+   "Ha ha ha! How perfectly dreadful.": [
+    0,
+    799920,
+    22560,
+    52972,
+    "e1d65287bec4a88d39"
+   ],
+   "Father? Father, please. Open your eyes.": [
+    0,
+    822480,
+    23280,
+    54391,
+    "6559efd9144f43d138"
+   ],
+   "I thought I heard someone in the library. But when I opened the door, there was nobody there.": [
+    0,
+    845760,
+    47040,
+    111240,
+    "11320c97e1e330f164"
+   ],
+   "You were the last person to see him, weren’t—": [
+    0,
+    892800,
+    23520,
+    54722,
+    "8df7bbc92be3056745"
+   ],
+   "No! You don’t get to decide that!": [
+    0,
+    916320,
+    19920,
+    46088,
+    "20efcdd3986dd01cd5"
+   ],
+   "Whatever do you mean?": [
+    0,
+    936240,
+    13200,
+    30244,
+    "1843c87cad57b6eb70"
+   ],
+   "I wasn’t finished.": [
+    0,
+    949440,
+    12960,
+    29674,
+    "17b29d80812b49d071"
+   ],
+   "Where were you when the lights went out?": [
+    0,
+    962400,
+    19440,
+    45339,
+    "8fd9656db2f398ad5b"
+   ],
+   "I’d sooner hear that from you.": [
+    0,
+    981840,
+    16800,
+    39082,
+    "6fb84bbe9a84aec5ae"
+   ],
+   "Not here. They’ll hear us.": [
+    0,
+    998640,
+    14160,
+    32733,
+    "aae3e3c1206f1b767c"
+   ],
+   "How unusually optimistic of you, Father.": [
+    0,
+    1012800,
+    23520,
+    54906,
+    "33c51a9e9fcc6ef571"
+   ],
+   "I was in the drawing room when the lights went out.": [
+    0,
+    1036320,
+    24240,
+    56844,
+    "3c1686850c2463bdf2"
+   ],
+   "No. I rather hoped you wouldn't notice.": [
+    0,
+    1060560,
+    21600,
+    50624,
+    "87794277162aacc8f0"
+   ],
+   "Father? Please... Say something.": [
+    0,
+    1082160,
+    18960,
+    44152,
+    "f173c8dbc8aba3ff3c"
+   ],
+   "Give it to her, Ada.": [
+    0,
+    1101120,
+    14640,
+    33851,
+    "6a976d86d5b81fa351"
+   ],
+   "Gideon slid the notices of eviction beneath the fish knife. Vera picked up the bookend instead. At dawn eight envelopes lay unopened on the mat.": [
+    0,
+    1115760,
+    84000,
+    200165,
+    "3a49db3d4ae3216c1c"
+   ],
+   "Whoever used that exit must have wanted a witness. Think about that.": [
+    0,
+    1199760,
+    39360,
+    93218,
+    "d23aaab58e03ff9f44"
+   ],
+   "Was the door open? Then how can you be so certain?": [
+    0,
+    1239120,
+    28320,
+    66357,
+    "73d026f48ef2de64ca"
+   ],
+   "I couldn’t put you anywhere with certainty.": [
+    0,
+    1267440,
+    21360,
+    49785,
+    "357b585206e20002bb"
+   ],
+   "I saw him in the library. I didn’t see how it happened.": [
+    0,
+    1288800,
+    30960,
+    72714,
+    "d6ebdd266e4a83f4da"
+   ],
+   "I was told. I wasn’t there to see it.": [
+    0,
+    1319760,
+    21120,
+    49268,
+    "edb742f390cf4e6181"
+   ],
+   "I haven’t an account from you yet.": [
+    0,
+    1340880,
+    19920,
+    46279,
+    "491d3d83ede5157d4b"
+   ],
+   "What exactly are you suggesting?": [
+    0,
+    1360800,
+    18720,
+    43676,
+    "9238e2cc96db60d0d2"
+   ],
+   "I wasn’t with them. Try asking them directly.": [
+    0,
+    1379520,
+    27840,
+    65337,
+    "d4291f96298edb633d"
+   ],
+   "A bell, from the library. What’s happened?": [
+    0,
+    1407360,
+    21840,
+    50749,
+    "eedd0c09b72a6621cc"
+   ],
+   "There’s a gap beside the book. I didn’t see who took the other support.": [
+    0,
+    1429200,
+    36480,
+    85878,
+    "5f9b5afcd3036a9626"
+   ],
+   "I couldn’t swear to that. Did you see it yourself?": [
+    0,
+    1465680,
+    25200,
+    58874,
+    "38882b2ab55be5783b"
+   ],
+   "Good evening.": [
+    0,
+    1490880,
+    10560,
+    24099,
+    "b78478a0bc31f759ec"
+   ],
+   "Try a name, or tell me which moment you mean.": [
+    0,
+    1501440,
+    23280,
+    54637,
+    "ffb8afedf3dabb9372"
+   ],
+   "Must we go round again?": [
+    0,
+    1524720,
+    14880,
+    34539,
+    "2bd61c7496b5365db0"
+   ],
+   "Was there something else? I was about to find a chair.": [
+    0,
+    1539600,
+    30240,
+    71167,
+    "4d76c341c96e71ff2e"
+   ],
+   "You’re remarkably persistent. Does it pay?": [
+    0,
+    1569840,
+    23280,
+    54426,
+    "6f8b5e132423221751"
+   ],
+   "The last person to ask that many questions sent a bill.": [
+    0,
+    1593120,
+    30000,
+    70505,
+    "0bdb537e60ed88960f"
+   ],
+   "I heard you the first time. Give me a moment.": [
+    0,
+    1623120,
+    25200,
+    59285,
+    "0d844462692ae2a9af"
+   ],
+   "I thought it might be easier coming back. It isn’t.": [
+    0,
+    1648320,
+    27840,
+    65526,
+    "3e35b8b82370edd0a4"
+   ],
+   "You asked me that already.": [
+    0,
+    1676160,
+    15840,
+    36782,
+    "0f9dd55d66db245cf2"
+   ],
+   "What did your father mean to leave you?": [
+    0,
+    1692000,
+    19440,
+    44931,
+    "a9dfe0424d76b9d381"
+   ],
+   "The estate. At least, that’s what he told me.": [
+    0,
+    1711440,
+    23760,
+    55366,
+    "d70f3b44b690978c46"
+   ],
+   "There are people in the cottages to think about.": [
+    0,
+    1735200,
+    24240,
+    56682,
+    "45082bdbf4cf2bcb3d"
+   ],
+   "We never discussed money.": [
+    0,
+    1759440,
+    16080,
+    36944,
+    "2a68e9d09671915d9f"
+   ],
+   "How very convenient.": [
+    0,
+    1775520,
+    15600,
+    35791,
+    "9b6709ca2ecf4364eb"
+   ],
+   "I’d rather hear it from you than from them.": [
+    1,
+    0,
+    20880,
+    48428,
+    "2f84e389f7883f46c0"
+   ],
+   "You’ve got my account of the blackout. What else have you heard?": [
+    1,
+    20880,
+    31200,
+    73672,
+    "5d34b5e45f369119c0"
+   ],
+   "We keep meeting at the worst possible moments.": [
+    1,
+    52080,
+    24240,
+    56613,
+    "934592bd44f254ce56"
+   ],
+   "I’m glad it’s you. Sit with me a moment.": [
+    1,
+    76320,
+    22080,
+    51745,
+    "8792747d9b8242a2d5"
+   ],
+   "Did you hear someone calling from the library?": [
+    1,
+    98400,
+    23520,
+    55171,
+    "b64ae9858a1c102402"
+   ],
+   "You gave me your word. Now the whole table has seen it.": [
+    1,
+    121920,
+    30720,
+    72160,
+    "2a43037de3d4610e8d"
+   ],
+   "I read what you showed me. Keep your voice down.": [
+    1,
+    152640,
+    26160,
+    61192,
+    "626258c18745b0e2eb"
+   ],
+   "You wouldn’t answer me earlier. Why should I answer you now?": [
+    1,
+    178800,
+    29040,
+    68176,
+    "fbc3e0693012b64ad4"
+   ],
+   "Back already? I thought you wanted a moment alone.": [
+    1,
+    207840,
+    24720,
+    57742,
+    "94415a92b4754a4751"
+   ],
+   "Before we go on, what did you make of my last answer?": [
+    1,
+    232560,
+    27120,
+    63440,
+    "b583ea3137e78a4f2e"
+   ],
+   "If you’re looking for the accounts, mind the drawer.": [
+    1,
+    259680,
+    23040,
+    53800,
+    "089bb611e2cfa4b992"
+   ],
+   "Try counting the rests between the notes.": [
+    1,
+    282720,
+    21840,
+    50806,
+    "c0be916385228b4de7"
+   ],
+   "They’ve left the seventh place laid.": [
+    1,
+    304560,
+    19440,
+    45261,
+    "175c6d9cd948edc850"
+   ],
+   "I’d rather speak without someone at the door.": [
+    1,
+    324000,
+    23040,
+    53718,
+    "9e06ec86dcb45909a7"
+   ],
+   "I can’t put a time to it. Ask them yourself.": [
+    1,
+    347040,
+    26880,
+    63168,
+    "4d0d23ff203b912bc8"
+   ],
+   "Which part of my account did you mean?": [
+    1,
+    373920,
+    19680,
+    46076,
+    "9621db77b124183116"
+   ],
+   "An accusation? In my own house?": [
+    1,
+    393600,
+    20640,
+    48335,
+    "628ae62a1ea428832f"
+   ],
+   "With all of them listening? No.": [
+    1,
+    414240,
+    18960,
+    44068,
+    "026807fc4d72cf06c6"
+   ],
+   "There was a bell. What’s happened?": [
+    1,
+    433200,
+    16800,
+    38680,
+    "05f445ba9e96b70fb4"
+   ],
+   "I won’t name the person I was waiting for.": [
+    1,
+    450000,
+    23280,
+    54429,
+    "ea490a95527a7ddb40"
+   ],
+   "What’s happened? I heard a bell.": [
+    1,
+    473280,
+    18240,
+    42100,
+    "1424a6d8c2f4f47c2d"
+   ],
+   "That’s Blackwood’s private drawer. Did he ask you to open it?": [
+    1,
+    491520,
+    32640,
+    76917,
+    "235722c0de4f1afce5"
+   ],
+   "That watch in your hand. Where did you get it?": [
+    1,
+    524160,
+    23760,
+    55699,
+    "cfd11c89173070e8be"
+   ],
+   "I saw the paper come apart. What was on it?": [
+    1,
+    547920,
+    25920,
+    61013,
+    "e2c55307c106cf994c"
+   ],
+   "What did you just put in your pocket?": [
+    1,
+    573840,
+    18720,
+    43619,
+    "d7b8f13884b86e2549"
+   ],
+   "I saw you at the door. How much did you hear?": [
+    1,
+    592560,
+    23040,
+    54130,
+    "59acc9f779966a225b"
+   ],
+   "Why move that glass?": [
+    1,
+    615600,
+    14160,
+    32539,
+    "e7f949315fe8bd9583"
+   ],
+   "That’s two rooms now. Are you following me?": [
+    1,
+    629760,
+    21840,
+    50818,
+    "5525e08378644f79f3"
+   ],
+   "Keep my paper off the public board. I’ll tell you what I know. Agreed?": [
+    1,
+    651600,
+    39360,
+    93055,
+    "38e9d9118cdafaf402"
+   ],
+   "Could we speak in private?": [
+    1,
+    690960,
+    16800,
+    39015,
+    "7a056cdfdd69d7a947"
+   ],
+   "Can we agree to keep our private papers off the board?": [
+    1,
+    707760,
+    27600,
+    64873,
+    "3ac56855da2c10bcdf"
+   ],
+   "Have you anything you can show me?": [
+    1,
+    735360,
+    18720,
+    43433,
+    "05c5e27ae7dd93ed4e"
+   ],
+   "That’s the second time I’ve seen you together. What are you arranging?": [
+    1,
+    754080,
+    33840,
+    79583,
+    "d174802d208acf88fb"
+   ],
+   "Yes. You have my word.": [
+    1,
+    787920,
+    15360,
+    35626,
+    "968d54c66a94becf88"
+   ],
+   "I can’t promise you that.": [
+    1,
+    803280,
+    15360,
+    35415,
+    "d7c9a262dd3c158ebb"
+   ],
+   "Yes, I saw them there.": [
+    1,
+    818640,
+    14400,
+    33222,
+    "6a3a37ce974ae0cac5"
+   ],
+   "No, I didn’t see them.": [
+    1,
+    833040,
+    15120,
+    35132,
+    "2c9c530d533132e983"
+   ],
+   "I can’t be certain.": [
+    1,
+    848160,
+    13200,
+    30106,
+    "6cee3970f9795133ea"
+   ],
+   "Yes. Between us.": [
+    1,
+    861360,
+    12960,
+    29901,
+    "07cd3865300c204e90"
+   ],
+   "I’d rather have a witness.": [
+    1,
+    874320,
+    15840,
+    36616,
+    "936254a1a822d095af"
+   ],
+   "Leave it with me. I’ll keep it between us.": [
+    1,
+    890160,
+    21120,
+    49279,
+    "a0c4327b62748aea1d"
+   ],
+   "Tell me what you know first.": [
+    1,
+    911280,
+    16080,
+    37205,
+    "145aa97f721c672e88"
+   ],
+   "Yes. We were together.": [
+    1,
+    927360,
+    13440,
+    30647,
+    "07902c3df8234b5653"
+   ],
+   "No. I can’t place them there.": [
+    1,
+    940800,
+    18000,
+    41928,
+    "6577b6c0aea9e804cd"
+   ],
+   "I remember a voice. I couldn’t say whose.": [
+    1,
+    958800,
+    22800,
+    53246,
+    "547556076e6a03d752"
+   ],
+   "I stand by what I told you.": [
+    1,
+    981600,
+    18960,
+    43829,
+    "e8a6eba0954e74148b"
+   ],
+   "I was alone. I can’t prove it.": [
+    1,
+    1000560,
+    18480,
+    42982,
+    "c1c6a076d61b059d2c"
+   ],
+   "I was looking for a letter.": [
+    1,
+    1019040,
+    15600,
+    35923,
+    "3f3dd5d8f47e52e42f"
+   ],
+   "I was checking whether it was locked.": [
+    1,
+    1034640,
+    18960,
+    43977,
+    "e515d869803707b7fe"
+   ],
+   "He asked me to.": [
+    1,
+    1053600,
+    12480,
+    28649,
+    "d1818ec5d23a5a0f27"
+   ],
+   "I tore it. It wasn’t mine to read.": [
+    1,
+    1066080,
+    21120,
+    49034,
+    "a211780fb429efdf5d"
+   ],
+   "It came apart in my hands.": [
+    1,
+    1087200,
+    17040,
+    39456,
+    "cc3376990cfd4ea07a"
+   ],
+   "It was by the desk.": [
+    1,
+    1104240,
+    14160,
+    32431,
+    "f065aea90cf4cc5760"
+   ],
+   "I’m keeping it safe.": [
+    1,
+    1118400,
+    14640,
+    33742,
+    "5ea40e393b61f084b8"
+   ],
+   "He gave it to me.": [
+    1,
+    1133040,
+    12480,
+    28682,
+    "ab38e61b6d07f5125e"
+   ],
+   "A private letter.": [
+    1,
+    1145520,
+    12480,
+    28356,
+    "58fe48e640bd1bc5aa"
+   ],
+   "Just my own things.": [
+    1,
+    1158000,
+    14880,
+    34057,
+    "0090b4cdcd14332796"
+   ],
+   "Enough to have questions.": [
+    1,
+    1172880,
+    15600,
+    36065,
+    "87b5ca3f4eef8990a8"
+   ],
+   "I was waiting to knock.": [
+    1,
+    1188480,
+    15600,
+    35851,
+    "c8fd6b043f5415e579"
+   ],
+   "I wanted to see the rim.": [
+    1,
+    1204080,
+    15120,
+    34734,
+    "7f4c1f6b202a66c039"
+   ],
+   "Someone asked me for it.": [
+    1,
+    1219200,
+    15840,
+    36682,
+    "27360f89bf3c32f724"
+   ],
+   "We seem to be looking for the same thing.": [
+    1,
+    1235040,
+    20160,
+    47129,
+    "2a75214a14cbce8879"
+   ],
+   "I wanted a word with you alone.": [
+    1,
+    1255200,
+    18240,
+    42533,
+    "f03f48a47d632e6796"
+   ],
+   "We exchanged papers.": [
+    1,
+    1273440,
+    16320,
+    37952,
+    "5208b95e961eb9fea6"
+   ],
+   "It concerns neither you nor this inquiry.": [
+    1,
+    1289760,
+    24000,
+    56100,
+    "6e9145701a10676f37"
+   ],
+   "Show the table your proof.": [
+    1,
+    1313760,
+    15360,
+    35637,
+    "8a42d6255a279a1b1e"
+   ],
+   "Why do you want to know?": [
+    1,
+    1329120,
+    13680,
+    31296,
+    "667a5e7b4a83339e6e"
+   ],
+   "I’m not answering that.": [
+    1,
+    1342800,
+    16080,
+    37091,
+    "abb06e89f2e487d7de"
+   ],
+   "They’ve moved away.": [
+    1,
+    1358880,
+    12720,
+    29161,
+    "610f7bb4fbbd604de4"
+   ],
+   "Was there anyone with you? A name, if you please.": [
+    1,
+    1371600,
+    26400,
+    61947,
+    "3f88a6a9ab7e32f7ff"
+   ],
+   "Did you see them yourself?": [
+    1,
+    1398000,
+    15120,
+    35073,
+    "b222c445e238a27fd5"
+   ],
+   "Which room were you in when the lights failed?": [
+    1,
+    1413120,
+    21600,
+    50227,
+    "4ee7ed61bca9b6079a"
+   ],
+   "Then we haven’t an agreement.": [
+    1,
+    1434720,
+    16800,
+    38941,
+    "7ad26fb2424b6d2558"
+   ],
+   "You gave me two rooms for the same minute.": [
+    1,
+    1451520,
+    21840,
+    50875,
+    "7c1f7899ee1ef822d6"
+   ],
+   "But I could see you when the light failed.": [
+    1,
+    1473360,
+    20160,
+    46718,
+    "fcbab9ee3972fcd805"
+   ],
+   "Yes. I remember seeing you.": [
+    1,
+    1493520,
+    16320,
+    37952,
+    "8e0f223cc6e4e24a01"
+   ],
+   "Then it’s your word alone.": [
+    1,
+    1509840,
+    16320,
+    37621,
+    "3856da499a6fc41d69"
+   ],
+   "Let me read both sides before I say anything else.": [
+    1,
+    1526160,
+    27840,
+    65350,
+    "ac3ff2fa6cb6d4403b"
+   ],
+   "Then keep it safe. I’ll put in a word for you.": [
+    1,
+    1554000,
+    24240,
+    56485,
+    "49d445c8ed1d981bb9"
+   ],
+   "Thank you. I’ll tell them what you said.": [
+    1,
+    1578240,
+    19920,
+    46086,
+    "c49aabde8f67390fa0"
+   ],
+   "They can answer for themselves.": [
+    1,
+    1598160,
+    18000,
+    41602,
+    "8ff6b4d7bb61b9b283"
+   ],
+   "That is my account. You can ask the others.": [
+    1,
+    1616160,
+    23760,
+    55673,
+    "6514c2df783b105881"
+   ],
+   "Because I’m going to have to answer the same question.": [
+    1,
+    1639920,
+    26640,
+    62316,
+    "c07d417b514c6d1192"
+   ],
+   "Then I’ll put both accounts before the table.": [
+    1,
+    1666560,
+    23760,
+    55594,
+    "83b9d699eeb53b3a16"
+   ],
+   "No. I was somewhere else.": [
+    1,
+    1690320,
+    16080,
+    37126,
+    "a5314cf2f49d5e9b49"
+   ],
+   "I couldn’t swear to it.": [
+    1,
+    1706400,
+    14400,
+    33400,
+    "ddca3d83cee10585eb"
+   ],
+   "It’s Gideon. He’s dead. They found him in the library.": [
+    1,
+    1720800,
+    29040,
+    68181,
+    "f223031ff25555b396"
+   ],
+   "Please. Just until they stop talking about him.": [
+    1,
+    1749840,
+    25920,
+    60543,
+    "a02d08bbf6b97e56c9"
+   ],
+   "I know them. Don’t turn that into a charge.": [
+    1,
+    1775760,
+    23520,
+    55056,
+    "23f446c19d37e14b54"
+   ],
+   "When did they tell you that?": [
+    2,
+    0,
+    15600,
+    36006,
+    "0a9c045033df1374d6"
+   ],
+   "Give me a minute. I want to see the back.": [
+    2,
+    15600,
+    21360,
+    49653,
+    "e595c4172229a8325a"
+   ],
+   "When did you last see my father?": [
+    2,
+    36960,
+    18240,
+    42464,
+    "95b4646f95c0b5cc82"
+   ],
+   "Gideon is dead. In the library.": [
+    2,
+    55200,
+    19680,
+    46046,
+    "48b250cc79e1350c3f"
+   ],
+   "They’re already speaking with someone.": [
+    2,
+    74880,
+    17760,
+    41449,
+    "f3a5219871777924ed"
+   ],
+   "What did you hear?": [
+    2,
+    92640,
+    11760,
+    26778,
+    "4f1f85896a4d31d1ff"
+   ],
+   "I can speak for myself.": [
+    2,
+    104400,
+    16320,
+    37644,
+    "b1c602cb3d8102ca24"
+   ],
+   "Whose account is that?": [
+    2,
+    120720,
+    15600,
+    36101,
+    "b9d83ebbe635d05d05"
+   ],
+   "Then go on. I’m listening.": [
+    2,
+    136320,
+    16800,
+    39155,
+    "18bbe01b6cff0dda60"
+   ],
+   "It’s Gideon. He’s dead. In the library.": [
+    2,
+    153120,
+    22560,
+    52533,
+    "ce02fd95a8f030e0fc"
+   ],
+   "Do you need a moment? I can stay.": [
+    2,
+    175680,
+    18480,
+    42840,
+    "95abe90d3d890c1e54"
+   ],
+   "About this room. What have you noticed?": [
+    2,
+    194160,
+    19920,
+    46634,
+    "c6b59590d8d32d9dda"
+   ],
+   "Could you go over that again?": [
+    2,
+    214080,
+    16800,
+    38668,
+    "e4b5e8c561fb099739"
+   ],
+   "I think you’re holding something back.": [
+    2,
+    230880,
+    18240,
+    42623,
+    "a59226c308735aeef7"
+   ],
+   "Where were you when the lamps went out?": [
+    2,
+    249120,
+    19680,
+    45862,
+    "e5acb023dcc73c3b36"
+   ],
+   "What are you leaving out?": [
+    2,
+    268800,
+    13920,
+    31899,
+    "044cf24220290f77e6"
+   ],
+   "What would you trade?": [
+    2,
+    282720,
+    12480,
+    28243,
+    "a50cc6321a399352d5"
+   ],
+   "Can you show me something?": [
+    2,
+    295200,
+    14640,
+    33751,
+    "edc6af407baab92508"
+   ],
+   "Will you sign it?": [
+    2,
+    309840,
+    12000,
+    27090,
+    "864e4102ecf4284a15"
+   ],
+   "I only had it for a second. Give me that.": [
+    2,
+    321840,
+    25200,
+    59217,
+    "bc6483325130360db8"
+   ],
+   "Yes. That’s the one I saw.": [
+    2,
+    347040,
+    16560,
+    38255,
+    "cceec91be5bdc8f234"
+   ],
+   "That belongs to someone else. You’ll have to ask them.": [
+    2,
+    363600,
+    27120,
+    63850,
+    "ee37acc334d5972711"
+   ],
+   "You have everything I can show you.": [
+    2,
+    390720,
+    18960,
+    43901,
+    "65fdf64aed381ec13c"
+   ],
+   "Read it quickly. I may need to deny this conversation.": [
+    2,
+    409680,
+    32640,
+    76778,
+    "b0154e59cec2845d27"
+   ],
+   "Show me a document in good faith first.": [
+    2,
+    442320,
+    22320,
+    52073,
+    "c77aa783e8d004170f"
+   ],
+   "Agreed. There’s my signature. Remember your end of the bargain.": [
+    2,
+    464640,
+    35280,
+    82980,
+    "98ad8b2ae28629c6e8"
+   ],
+   "Miss Rios, has anyone ever told you that curiosity can be terribly inconvenient?": [
+    2,
+    499920,
+    47040,
+    111727,
+    "86b9b7ef93922d60fa"
+   ],
+   "He remembered the roses. How lovely.": [
+    2,
+    546960,
+    21600,
+    50425,
+    "f6bf888acbf580081f"
+   ],
+   "How very public spirited of you.": [
+    2,
+    568560,
+    19200,
+    44789,
+    "809d12ed6f8fdc59b0"
+   ],
+   "Surely he cannot have read it all?": [
+    2,
+    587760,
+    17760,
+    41455,
+    "053f739642610a5478"
+   ],
+   "How dare you suggest that I had anything to do with this!": [
+    2,
+    605520,
+    28800,
+    67866,
+    "fe2a4ac3be92251d14"
+   ],
+   "Father! Somebody do something!": [
+    2,
+    634320,
+    18240,
+    42586,
+    "ca234dc04a4f00e104"
+   ],
+   "You told my father?": [
+    2,
+    652560,
+    14160,
+    32462,
+    "9e8be0e00c245baef1"
+   ],
+   "You came back after all.": [
+    2,
+    666720,
+    16080,
+    36960,
+    "1563b53ba3887e7ed0"
+   ],
+   "It has been a very long night.": [
+    2,
+    682800,
+    17520,
+    40536,
+    "95e991e3e6c22a309b"
+   ],
+   "I kept the last dance for you.": [
+    2,
+    700320,
+    17520,
+    40605,
+    "e29ede3f9b1fdb13f7"
+   ],
+   "It changes nothing. Pass the salt.": [
+    2,
+    717840,
+    21600,
+    50546,
+    "e4c75c2b42229db962"
+   ],
+   "How very convenient. What is it this time?": [
+    2,
+    739440,
+    25200,
+    58862,
+    "9e18a8d50168851f07"
+   ],
+   "How very convenient. You have my answer.": [
+    2,
+    764640,
+    24240,
+    56952,
+    "215e65cd9393c790a2"
+   ],
+   "You asked me that already. I have nothing to add.": [
+    2,
+    788880,
+    27600,
+    65058,
+    "20313c5046d6a5d9d4"
+   ],
+   "You asked me that already. I won’t name the person I was waiting for.": [
+    2,
+    816480,
+    39600,
+    93844,
+    "f34e2707cd412e6ce1"
+   ],
+   "I have questions about the interval between the bells.": [
+    2,
+    856080,
+    27120,
+    63404,
+    "f3ee12ae21b9537603"
+   ],
+   "You wouldn’t give me a straight answer.": [
+    2,
+    883200,
+    18480,
+    43145,
+    "a1a65c760de2d7ab96"
+   ],
+   "Who told you to come?": [
+    2,
+    901680,
+    13440,
+    30733,
+    "7c75a06e9830738c26"
+   ],
+   "Do you read the Gazette?": [
+    2,
+    915120,
+    13920,
+    32253,
+    "d62f6eabe14333974e"
+   ],
+   "How often does a piano need tuning?": [
+    2,
+    929040,
+    21840,
+    50997,
+    "f0910454b6ea9f38ea"
+   ],
+   "What went on that ribbon?": [
+    2,
+    950880,
+    15600,
+    35976,
+    "081823f0fe5d7e9583"
+   ],
+   "Can the piano play itself?": [
+    2,
+    966480,
+    17520,
+    40646,
+    "009efcf6fc040aff88"
+   ],
+   "Have you sent any mail lately?": [
+    2,
+    984000,
+    17280,
+    40005,
+    "f4aa2abd5cd3839891"
+   ],
+   "Come in.": [
+    2,
+    1001280,
+    8400,
+    18928,
+    "7a43a4656c1d97150a"
+   ],
+   "I could make out a moth on the carbon.": [
+    2,
+    1009680,
+    20640,
+    48092,
+    "4620305779520c3c67"
+   ],
+   "I could make out a rose on the carbon.": [
+    2,
+    1030320,
+    20880,
+    48533,
+    "85ef42004d80efbdd3"
+   ],
+   "I could make out a key on the carbon.": [
+    2,
+    1051200,
+    19920,
+    46254,
+    "045caf7498c31c308e"
+   ],
+   "I read the paper at the piano. The last line said Gallery.": [
+    2,
+    1071120,
+    35040,
+    82866,
+    "ff28f05af92e1ec99f"
+   ],
+   "I read the paper at the piano. The last line said Pantry.": [
+    2,
+    1106160,
+    35280,
+    83326,
+    "8b64ad16b63b480e84"
+   ],
+   "I remember a notch in the slip from the pantry.": [
+    2,
+    1141440,
+    24480,
+    57529,
+    "43aaa9c3fd76a55a11"
+   ],
+   "I remember a notch in the slip from the gallery.": [
+    2,
+    1165920,
+    24480,
+    57228,
+    "c266a627e4f82f9c60"
+   ],
+   "I remember a hole in the slip from the pantry.": [
+    2,
+    1190400,
+    24000,
+    56233,
+    "e41e90fc4f5ddf08fd"
+   ],
+   "I remember a hole in the slip from the gallery.": [
+    2,
+    1214400,
+    23520,
+    54820,
+    "fbdaded2137a5f5ef0"
+   ],
+   "… We were just discussing discretion.": [
+    2,
+    1237920,
+    20400,
+    47457,
+    "95d559fd7e6619b032"
+   ],
+   "… to take the little stairs.": [
+    2,
+    1258320,
+    16560,
+    38163,
+    "a5bf73af7c047dfad7"
+   ],
+   "… that what you’re telling me?": [
+    2,
+    1274880,
+    16080,
+    37228,
+    "24477a6c061cd8776c"
+   ],
+   "… kept the letter, didn’t you?": [
+    2,
+    1290960,
+    15600,
+    35807,
+    "8ae7d43904c06e02b1"
+   ],
+   "I’m here in the dining room. Why do you ask?": [
+    2,
+    1306560,
+    25200,
+    59254,
+    "d560986b560a0256c0"
+   ],
+   "I’m here in the library. Why do you ask?": [
+    2,
+    1331760,
+    22800,
+    53256,
+    "f5932f23de59083812"
+   ],
+   "I was in the library.": [
+    2,
+    1354560,
+    14640,
+    33808,
+    "db5ba2997ca21cac90"
+   ],
+   "The dining room. Very well.": [
+    2,
+    1369200,
+    16320,
+    37789,
+    "c83ce71bf35f44ca62"
+   ],
+   "I was in the dining room.": [
+    2,
+    1385520,
+    16080,
+    37185,
+    "52d163975d24b35b00"
+   ]
+  }
+ },
+ "2": {
+  "profile": {
+   "characterId": "ada_finch",
+   "characterName": "Ada Finch",
+   "voiceId": "bf_lily",
+   "speed": 1.1,
+   "locked": false,
+   "pronunciations": {},
+   "spacing": 110,
+   "intensity": 0.65,
+   "pitchSemitones": 0,
+   "volume": 1,
+   "warmth": 0,
+   "clarity": 0,
+   "projection": 0.7
+  },
+  "files": [
+   "dialogue-2-9829114227f093.bin",
+   "dialogue-2-5bf9114dac8a3a.bin",
+   "dialogue-2-a7905bb5caffa8.bin"
+  ],
+  "rows": {
+   "These figures don’t add up, Nell.": [
+    0,
+    0,
+    19680,
+    45936,
+    "86e2be8e668b6a8a48"
+   ],
+   "Six pounds a month. How long do you expect me to hide it?": [
+    0,
+    19680,
+    29760,
+    70155,
+    "2ad86457a366132b3c"
+   ],
+   "Somebody has been through the accounts.": [
+    0,
+    49440,
+    20880,
+    48902,
+    "271ec04c70b2f9ee2e"
+   ],
+   "I counted three seconds between the bells.": [
+    0,
+    70320,
+    24720,
+    57609,
+    "4e005b28c3566141ba"
+   ],
+   "If he offers to show you the figures, ask for the ones in pencil.": [
+    0,
+    95040,
+    34080,
+    80353,
+    "d610218cf0581f9823"
+   ],
+   "This one? Every month. Even before it arrived. I did suggest we call it flowers.": [
+    0,
+    129120,
+    44160,
+    104556,
+    "69dc025341048eae73"
+   ],
+   "I was counting between the sounds. I got to three. Then I started counting again.": [
+    0,
+    173280,
+    42960,
+    101737,
+    "8bcfd083bf40c2e76c"
+   ],
+   "Six pounds. I entered it once a month so a woman who officially drowned could afford to live.": [
+    0,
+    216240,
+    48000,
+    113918,
+    "fbe279ff94ecb95870"
+   ],
+   "Bring me Nell’s private ledger. I can tell you where every shilling went.": [
+    0,
+    264240,
+    37920,
+    89592,
+    "5e74373feec9b332c8"
+   ],
+   "The gentleman bills by the visit. I file the receipts.": [
+    0,
+    302160,
+    30960,
+    72728,
+    "b8e6c58b9427fb032f"
+   ],
+   "Would you mind staying until my hands stop?": [
+    0,
+    333120,
+    25680,
+    60431,
+    "f96e40453ba386f2be"
+   ],
+   "One can’t balance a family the way one balances a book.": [
+    0,
+    358800,
+    31920,
+    75220,
+    "e5705a50a6c68caf97"
+   ],
+   "I can account for money. People are rather more difficult.": [
+    0,
+    390720,
+    29760,
+    70034,
+    "91b97598f7252da03b"
+   ],
+   "I’ve already signed quite enough for one evening.": [
+    0,
+    420480,
+    25200,
+    59263,
+    "20a0c3e52adba06b59"
+   ],
+   "Where were you when the lights went out?": [
+    0,
+    445680,
+    20880,
+    48453,
+    "4b6596d95b8086242a"
+   ],
+   "Was anyone there who can confirm that?": [
+    0,
+    466560,
+    24240,
+    56969,
+    "28448938fcfc08fb02"
+   ],
+   "The library. Very well.": [
+    0,
+    490800,
+    16080,
+    36993,
+    "47048c6e5d40688cf6"
+   ],
+   "I’ll speak to them myself.": [
+    0,
+    506880,
+    18720,
+    43289,
+    "7e73d3f59de0dc5d79"
+   ],
+   "Ada Finch. I keep Mr Blackwood’s books.": [
+    0,
+    525600,
+    24720,
+    57978,
+    "cdef0691aec7ee4aae"
+   ],
+   "Two sugars. No, one. Thank you.": [
+    0,
+    550320,
+    18240,
+    42454,
+    "6ef4981996647f9b9b"
+   ],
+   "Who put that figure there?": [
+    0,
+    568560,
+    16560,
+    38120,
+    "b32afc7758d013438a"
+   ],
+   "Those are copies. I’ve kept the originals.": [
+    0,
+    585120,
+    23280,
+    54510,
+    "1787754a70eda8a1d2"
+   ],
+   "I said I’d counted them!": [
+    0,
+    608400,
+    18000,
+    42039,
+    "6ab7e88a77348c10d9"
+   ],
+   "That was someone screaming, wasn’t it?": [
+    0,
+    626400,
+    21360,
+    49729,
+    "93962e60cddfbcc7bb"
+   ],
+   "Help! Please! We need a doctor!": [
+    0,
+    647760,
+    18960,
+    43871,
+    "21b91ec63ffe44157b"
+   ],
+   "Oh, dear.": [
+    0,
+    666720,
+    11280,
+    25368,
+    "4ccd8a40f0215f6826"
+   ],
+   "We were just speaking to him.": [
+    0,
+    678000,
+    17280,
+    40312,
+    "20824bf3323c1357b2"
+   ],
+   "I thought I heard someone in the library. But when I opened the door, there was nobody there.": [
+    0,
+    695280,
+    44640,
+    105655,
+    "a304269912749404d3"
+   ],
+   "I checked the figures twice.": [
+    0,
+    739920,
+    18240,
+    42437,
+    "31552c49efe28a34da"
+   ],
+   "Three times, perhaps. Why do you ask?": [
+    0,
+    758160,
+    22080,
+    51398,
+    "25e10c322ae55c6464"
+   ],
+   "I can’t quite follow. Which entry?": [
+    0,
+    780240,
+    20640,
+    48020,
+    "2d53c3988a4658a808"
+   ],
+   "Please stop.": [
+    0,
+    800880,
+    11280,
+    25694,
+    "9d7a700f8d47d739b8"
+   ],
+   "Did anyone see you when the lights failed?": [
+    0,
+    812160,
+    23040,
+    53631,
+    "08f838baa07ad22494"
+   ],
+   "No, wait. I can’t do sums with you staring at me.": [
+    0,
+    835200,
+    27600,
+    64607,
+    "2ca32b650b47224014"
+   ],
+   "I’ve lost my place again.": [
+    0,
+    862800,
+    18480,
+    42905,
+    "bca03e50b149f0b7ac"
+   ],
+   "Are we certain this is the appropriate time?": [
+    0,
+    881280,
+    24720,
+    57638,
+    "3e8c30398c87864d9d"
+   ],
+   "But he was just here. We were talking.": [
+    0,
+    906000,
+    20880,
+    48691,
+    "83f3aa47ca58f77308"
+   ],
+   "I was there. You never came in.": [
+    0,
+    926880,
+    19440,
+    45353,
+    "7007a0d80434baf7f8"
+   ],
+   "A key, yes. To the little cash box.": [
+    0,
+    946320,
+    22080,
+    51414,
+    "a19a5e0b46c7207b23"
+   ],
+   "He had typed her confession in triplicate. He asked her to sign the bottom copy first. When Ada took the bookend down the papers flew in every direction.": [
+    0,
+    968400,
+    83280,
+    198693,
+    "c3c57211185bd47831"
+   ],
+   "A sum can be right and the account still false. Which tray did you trust?": [
+    0,
+    1051680,
+    36960,
+    87147,
+    "6c58dd40752e53244d"
+   ],
+   "My voice? What did I say, exactly?": [
+    0,
+    1088640,
+    22080,
+    51330,
+    "bf28e247ca5361cb16"
+   ],
+   "I couldn’t put you anywhere with certainty.": [
+    0,
+    1110720,
+    23280,
+    54531,
+    "ba447cf6c1e11b3384"
+   ],
+   "I saw him in the library. I didn’t see how it happened.": [
+    0,
+    1134000,
+    30000,
+    70719,
+    "a453f48677b439b140"
+   ],
+   "I was told. I wasn’t there to see it.": [
+    0,
+    1164000,
+    23040,
+    53966,
+    "cba8b72454592d6e85"
+   ],
+   "I haven’t an account from you yet.": [
+    0,
+    1187040,
+    20400,
+    47758,
+    "0b002f4f9d573e4b2c"
+   ],
+   "What exactly are you suggesting?": [
+    0,
+    1207440,
+    21120,
+    49480,
+    "7c62d700ad5aba60c9"
+   ],
+   "I wasn’t with them. Try asking them directly.": [
+    0,
+    1228560,
+    27120,
+    63450,
+    "12eb75b6711264a4a5"
+   ],
+   "A bell, from the library. What’s happened?": [
+    0,
+    1255680,
+    22080,
+    51494,
+    "ace8935637de43517b"
+   ],
+   "There’s a gap beside the book. I didn’t see who took the other support.": [
+    0,
+    1277760,
+    35040,
+    82582,
+    "b8ecceee09b49b85e2"
+   ],
+   "I couldn’t swear to that. Did you see it yourself?": [
+    0,
+    1312800,
+    26400,
+    62206,
+    "bd76d01f9930814208"
+   ],
+   "Oh. Yes. Quite.": [
+    0,
+    1339200,
+    13200,
+    30309,
+    "dc71cdb6f7c8cc27fa"
+   ],
+   "Try a name, or tell me which moment you mean.": [
+    0,
+    1352400,
+    25680,
+    60381,
+    "2ed32a761b14e7abec"
+   ],
+   "I’ve checked it twice.": [
+    0,
+    1378080,
+    15360,
+    35665,
+    "75407de9cf7b5c508b"
+   ],
+   "Just a moment. You’ve made me lose my place.": [
+    0,
+    1393440,
+    25200,
+    58841,
+    "5f85d8be91edc134b2"
+   ],
+   "You again. Let me put a finger on this figure.": [
+    0,
+    1418640,
+    24000,
+    56052,
+    "accb7ac2108f0c0ab9"
+   ],
+   "I’ve counted it twice since we spoke.": [
+    0,
+    1442640,
+    22800,
+    53185,
+    "6d6141585e5a51dea7"
+   ],
+   "I can add up or I can talk. Pick one.": [
+    0,
+    1465440,
+    24000,
+    55911,
+    "b9bacd2a60aa9b831c"
+   ],
+   "He was just… we were just speaking to him.": [
+    0,
+    1489440,
+    23520,
+    54905,
+    "ecd6304b8c7d1c4d9d"
+   ],
+   "I’ve folded this corner until it came away.": [
+    0,
+    1512960,
+    26160,
+    61172,
+    "5c18904e8b4d79b114"
+   ],
+   "If I give you a number, will you write it down?": [
+    0,
+    1539120,
+    25200,
+    58941,
+    "efd33c622809736eef"
+   ],
+   "I can’t stand by that desk again.": [
+    0,
+    1564320,
+    21600,
+    50518,
+    "99caa7dac7e59b6f84"
+   ],
+   "You have my answer.": [
+    0,
+    1585920,
+    15120,
+    34955,
+    "9564a13501dfc0620c"
+   ],
+   "Why did he need the household accounts tonight?": [
+    0,
+    1601040,
+    26640,
+    62345,
+    "5740bc7f5ce2541897"
+   ],
+   "I keep his books. He expected an explanation.": [
+    0,
+    1627680,
+    27360,
+    64198,
+    "2c604a3a79c3adc943"
+   ],
+   "Some payments aren’t mine to explain.": [
+    0,
+    1655040,
+    22800,
+    53363,
+    "5d262978949aedfd04"
+   ],
+   "The accounts were perfectly in order.": [
+    0,
+    1677840,
+    21360,
+    50056,
+    "ec72ac7bd49a343fac"
+   ],
+   "That’s a different figure entirely.": [
+    0,
+    1699200,
+    21120,
+    49520,
+    "15d8dc6a236d72265b"
+   ],
+   "That gives me something I can check.": [
+    0,
+    1720320,
+    21600,
+    50446,
+    "ee465f987cad650487"
+   ],
+   "You’ve got my account of the blackout. What else have you heard?": [
+    0,
+    1741920,
+    30240,
+    71399,
+    "2fd7f5acf765a6c7b8"
+   ],
+   "We keep meeting at the worst possible moments.": [
+    0,
+    1772160,
+    25440,
+    59518,
+    "1d697cc430fe542a27"
+   ],
+   "Thank you for waiting for me.": [
+    1,
+    0,
+    19200,
+    44377,
+    "f6ab6122b48e8989b0"
+   ],
+   "Did you hear someone calling from the library?": [
+    1,
+    19200,
+    25680,
+    60144,
+    "52272436e50509f7c6"
+   ],
+   "You gave me your word. Now the whole table has seen it.": [
+    1,
+    44880,
+    29040,
+    67982,
+    "6a610ce0017a613a4e"
+   ],
+   "I read what you showed me. Keep your voice down.": [
+    1,
+    73920,
+    24960,
+    58256,
+    "8d30e113936fafc1f9"
+   ],
+   "You wouldn’t answer me earlier. Why should I answer you now?": [
+    1,
+    98880,
+    27840,
+    65482,
+    "dfc94dac9146e831e5"
+   ],
+   "Back already? I thought you wanted a moment alone.": [
+    1,
+    126720,
+    25920,
+    60679,
+    "aa617cde9b5afd2d1d"
+   ],
+   "Before we go on, what did you make of my last answer?": [
+    1,
+    152640,
+    29040,
+    68474,
+    "0ee42e2e56a3c0396e"
+   ],
+   "He’s dead. Is that what you’re telling me?": [
+    1,
+    181680,
+    21360,
+    49790,
+    "ada4c72f3c2c70acd2"
+   ],
+   "If you’re looking for the accounts, mind the drawer.": [
+    1,
+    203040,
+    24240,
+    56786,
+    "b260d837e0e0c0ab79"
+   ],
+   "Try counting the rests between the notes.": [
+    1,
+    227280,
+    23280,
+    54481,
+    "1b165934347a2fc7f2"
+   ],
+   "They’ve left the seventh place laid.": [
+    1,
+    250560,
+    20640,
+    48180,
+    "f2bc476ecd7466e2af"
+   ],
+   "I’d rather speak without someone at the door.": [
+    1,
+    271200,
+    25440,
+    59484,
+    "234cfe0cd9b5ca7bab"
+   ],
+   "I can’t put a time to it. Ask them yourself.": [
+    1,
+    296640,
+    26160,
+    61569,
+    "09e507f8d818427e35"
+   ],
+   "Which part of my account did you mean?": [
+    1,
+    322800,
+    21360,
+    49840,
+    "236099dcb7431c745a"
+   ],
+   "I can show you the books. Don’t shout.": [
+    1,
+    344160,
+    21120,
+    49219,
+    "7969205e9471af00e8"
+   ],
+   "Those are private accounts.": [
+    1,
+    365280,
+    18000,
+    41570,
+    "e5c6ae9fc3a49c0a84"
+   ],
+   "There was a bell. What’s happened?": [
+    1,
+    383280,
+    18480,
+    42817,
+    "8e2fe2f8f139d02052"
+   ],
+   "Three seconds. I counted them.": [
+    1,
+    401760,
+    20640,
+    48250,
+    "c35c6d0c008c45b8cb"
+   ],
+   "What’s happened? I heard a bell.": [
+    1,
+    422400,
+    18240,
+    42199,
+    "e30883e92edb80421a"
+   ],
+   "That’s Blackwood’s private drawer. Did he ask you to open it?": [
+    1,
+    440640,
+    30240,
+    71181,
+    "de2491452b63c90e2a"
+   ],
+   "That watch in your hand. Where did you get it?": [
+    1,
+    470880,
+    24960,
+    58565,
+    "d2658ddfd389e43a07"
+   ],
+   "I saw the paper come apart. What was on it?": [
+    1,
+    495840,
+    25680,
+    59978,
+    "9dd1c6171ae9cb997a"
+   ],
+   "What did you just put in your pocket?": [
+    1,
+    521520,
+    20640,
+    48064,
+    "57b22cff57881b5fc2"
+   ],
+   "I saw you at the door. How much did you hear?": [
+    1,
+    542160,
+    23040,
+    53764,
+    "1aa69ccb0b360fc78f"
+   ],
+   "Why move that glass?": [
+    1,
+    565200,
+    15120,
+    34901,
+    "0c88606d2a77dd2098"
+   ],
+   "That’s two rooms now. Are you following me?": [
+    1,
+    580320,
+    23040,
+    53772,
+    "af46c2972cde7c8642"
+   ],
+   "Keep my paper off the public board. I’ll tell you what I know. Agreed?": [
+    1,
+    603360,
+    36720,
+    86826,
+    "abb91b304d62a7547c"
+   ],
+   "Could we speak in private?": [
+    1,
+    640080,
+    17520,
+    40665,
+    "7e944e9bcdcf71d6ae"
+   ],
+   "Can we agree to keep our private papers off the board?": [
+    1,
+    657600,
+    29520,
+    69245,
+    "f508fbff4272d40889"
+   ],
+   "Have you anything you can show me?": [
+    1,
+    687120,
+    21120,
+    49531,
+    "20d4050ddc01492baf"
+   ],
+   "That’s the second time I’ve seen you together. What are you arranging?": [
+    1,
+    708240,
+    33840,
+    79769,
+    "37ae754ed802ea0815"
+   ],
+   "Yes. You have my word.": [
+    1,
+    742080,
+    16320,
+    37672,
+    "06e1304d1ffb15bf52"
+   ],
+   "I can’t promise you that.": [
+    1,
+    758400,
+    17280,
+    40076,
+    "3017e6a4fd0bf78ff9"
+   ],
+   "Yes, I saw them there.": [
+    1,
+    775680,
+    16560,
+    38474,
+    "1ac03d1d1088e7fcc9"
+   ],
+   "No, I didn’t see them.": [
+    1,
+    792240,
+    16320,
+    37467,
+    "40b57fac4a2bc0e464"
+   ],
+   "I can’t be certain.": [
+    1,
+    808560,
+    13920,
+    31884,
+    "9be9ef0f5f9b8b0d33"
+   ],
+   "Yes. Between us.": [
+    1,
+    822480,
+    14160,
+    32464,
+    "1b5a8359a02ea83ddb"
+   ],
+   "I’d rather have a witness.": [
+    1,
+    836640,
+    16080,
+    37264,
+    "0d8b126a36821c371d"
+   ],
+   "Leave it with me. I’ll keep it between us.": [
+    1,
+    852720,
+    21360,
+    49660,
+    "d8d7a30698b99a5cbc"
+   ],
+   "Tell me what you know first.": [
+    1,
+    874080,
+    17280,
+    39828,
+    "bafe93bc85ca1da916"
+   ],
+   "Yes. We were together.": [
+    1,
+    891360,
+    14400,
+    33169,
+    "13ca6482954be0c43d"
+   ],
+   "No. I can’t place them there.": [
+    1,
+    905760,
+    18240,
+    42302,
+    "2d7a569ced8af982f4"
+   ],
+   "I remember a voice. I couldn’t say whose.": [
+    1,
+    924000,
+    23520,
+    54871,
+    "3c7c6eeaad2bf6c506"
+   ],
+   "I stand by what I told you.": [
+    1,
+    947520,
+    19680,
+    45988,
+    "0f6e21923eee53cfd1"
+   ],
+   "I was alone. I can’t prove it.": [
+    1,
+    967200,
+    19680,
+    45938,
+    "6e3a26a6c58221a11c"
+   ],
+   "I was looking for a letter.": [
+    1,
+    986880,
+    16560,
+    38430,
+    "30b7352bdf2cd30277"
+   ],
+   "I was checking whether it was locked.": [
+    1,
+    1003440,
+    21360,
+    49813,
+    "1f5df3aa40cd79c840"
+   ],
+   "He asked me to.": [
+    1,
+    1024800,
+    13920,
+    32083,
+    "2c4982454de0cd20ba"
+   ],
+   "I tore it. It wasn’t mine to read.": [
+    1,
+    1038720,
+    22080,
+    51402,
+    "ad827fdbf0f2599d80"
+   ],
+   "It came apart in my hands.": [
+    1,
+    1060800,
+    18960,
+    44340,
+    "66a38ecc874448a027"
+   ],
+   "It was by the desk.": [
+    1,
+    1079760,
+    14880,
+    34456,
+    "da1fcdc7d7239147a7"
+   ],
+   "I’m keeping it safe.": [
+    1,
+    1094640,
+    15120,
+    35056,
+    "aa2f03dca878ea753f"
+   ],
+   "He gave it to me.": [
+    1,
+    1109760,
+    14160,
+    32641,
+    "b49e1cbc7a88424f51"
+   ],
+   "A private letter.": [
+    1,
+    1123920,
+    13440,
+    30936,
+    "83696cf9cf5c710d51"
+   ],
+   "Just my own things.": [
+    1,
+    1137360,
+    15840,
+    36495,
+    "de4474b9aa3e8f8bf6"
+   ],
+   "Enough to have questions.": [
+    1,
+    1153200,
+    16560,
+    38430,
+    "6833b9b3b98591c8ad"
+   ],
+   "I was waiting to knock.": [
+    1,
+    1169760,
+    16320,
+    37444,
+    "1ded42cab7087b0bbb"
+   ],
+   "I wanted to see the rim.": [
+    1,
+    1186080,
+    17280,
+    39968,
+    "c465e32768355ce3b9"
+   ],
+   "Someone asked me for it.": [
+    1,
+    1203360,
+    17760,
+    41386,
+    "f90b07e986655cfaa6"
+   ],
+   "We seem to be looking for the same thing.": [
+    1,
+    1221120,
+    21840,
+    50938,
+    "aa00ebca712f9b0e5d"
+   ],
+   "I wanted a word with you alone.": [
+    1,
+    1242960,
+    19680,
+    45738,
+    "54511983ebc5260ff5"
+   ],
+   "We exchanged papers.": [
+    1,
+    1262640,
+    17760,
+    41304,
+    "ec5c75a24516988ba6"
+   ],
+   "It concerns neither you nor this inquiry.": [
+    1,
+    1280400,
+    25440,
+    59503,
+    "6c66115d7fe35277c3"
+   ],
+   "Show the table your proof.": [
+    1,
+    1305840,
+    17040,
+    39649,
+    "38fbc3782924a4b4b1"
+   ],
+   "Why do you want to know?": [
+    1,
+    1322880,
+    14160,
+    32734,
+    "d0358c8497da1b23a2"
+   ],
+   "I’m not answering that.": [
+    1,
+    1337040,
+    17280,
+    39944,
+    "d38e45f416790109e5"
+   ],
+   "They’ve moved away.": [
+    1,
+    1354320,
+    14160,
+    32591,
+    "338893f9487d5b1ba8"
+   ],
+   "Was there anyone with you? A name, if you please.": [
+    1,
+    1368480,
+    27600,
+    64925,
+    "b5f30535b60ddab47a"
+   ],
+   "Did you see them yourself?": [
+    1,
+    1396080,
+    16800,
+    38629,
+    "2e4c35e95e0453fe6d"
+   ],
+   "Which room were you in when the lights failed?": [
+    1,
+    1412880,
+    22800,
+    53368,
+    "352b1c72f415219252"
+   ],
+   "Then we haven’t an agreement.": [
+    1,
+    1435680,
+    18240,
+    42499,
+    "15858f8da05a539cde"
+   ],
+   "You gave me two rooms for the same minute.": [
+    1,
+    1453920,
+    23280,
+    54396,
+    "eca417a68bf5808451"
+   ],
+   "But I could see you when the light failed.": [
+    1,
+    1477200,
+    22080,
+    51379,
+    "7f0485142548f96afa"
+   ],
+   "Yes. I remember seeing you.": [
+    1,
+    1499280,
+    17520,
+    40483,
+    "f6cd1977f3b42e3c6f"
+   ],
+   "One person, then.": [
+    1,
+    1516800,
+    14880,
+    34531,
+    "05fe8c2f5b76ffb121"
+   ],
+   "Let me read both sides before I say anything else.": [
+    1,
+    1531680,
+    29040,
+    68075,
+    "e03f4dddd73e0ae04b"
+   ],
+   "Then keep it safe. I’ll put in a word for you.": [
+    1,
+    1560720,
+    24000,
+    55900,
+    "0807bbf082085d1cd9"
+   ],
+   "Thank you. I’ll tell them what you said.": [
+    1,
+    1584720,
+    21120,
+    48967,
+    "c4d0843a702d3ed5db"
+   ],
+   "They can answer for themselves.": [
+    1,
+    1605840,
+    19920,
+    46157,
+    "e46e0a1db46681e9ec"
+   ],
+   "That is my account. You can ask the others.": [
+    1,
+    1625760,
+    25200,
+    58759,
+    "7ed835cdf4b8d93c76"
+   ],
+   "Because I’m going to have to answer the same question.": [
+    1,
+    1650960,
+    29520,
+    69337,
+    "ccc4a8d7a30c92abab"
+   ],
+   "Then I’ll put both accounts before the table.": [
+    1,
+    1680480,
+    25680,
+    60015,
+    "a887797d5acc3f49b5"
+   ],
+   "No. I was somewhere else.": [
+    1,
+    1706160,
+    17520,
+    40521,
+    "c62b9ecef559fc47de"
+   ],
+   "I couldn’t swear to it.": [
+    1,
+    1723680,
+    16560,
+    38039,
+    "486358dc8a8bfcbf0e"
+   ],
+   "It’s Gideon. He’s dead. They found him in the library.": [
+    1,
+    1740240,
+    28320,
+    66281,
+    "15e4c80102f2c113fc"
+   ],
+   "Vera… would you like me to stay?": [
+    1,
+    1768560,
+    19200,
+    44388,
+    "a4bccf502900b72862"
+   ],
+   "I know them. Don’t turn that into a charge.": [
+    2,
+    0,
+    23520,
+    55256,
+    "559246872b775e7a18"
+   ],
+   "When did they tell you that?": [
+    2,
+    23520,
+    18240,
+    42293,
+    "65ee11d57f07dd2029"
+   ],
+   "Give me a minute. I want to see the back.": [
+    2,
+    41760,
+    21120,
+    49369,
+    "ba270435e852d98fa2"
+   ],
+   "How many seconds between the two bells?": [
+    2,
+    62880,
+    23280,
+    54364,
+    "98f82de132dc7862a1"
+   ],
+   "Gideon is dead. In the library.": [
+    2,
+    86160,
+    21120,
+    49478,
+    "27254fe427b829d1e9"
+   ],
+   "They’re already speaking with someone.": [
+    2,
+    107280,
+    20640,
+    48339,
+    "3bd1ef9687a83f4d51"
+   ],
+   "What did you hear?": [
+    2,
+    127920,
+    12960,
+    29897,
+    "07ae1835c3be32a19e"
+   ],
+   "I can speak for myself.": [
+    2,
+    140880,
+    17760,
+    41430,
+    "a26ae963dbdd1b0671"
+   ],
+   "Whose account is that?": [
+    2,
+    158640,
+    16800,
+    38762,
+    "9e493ed7b8725318f2"
+   ],
+   "Then go on. I’m listening.": [
+    2,
+    175440,
+    17520,
+    40603,
+    "e6b38eea9cbc5473e7"
+   ],
+   "It’s Gideon. He’s dead. In the library.": [
+    2,
+    192960,
+    22560,
+    52708,
+    "c67f6af6dd91d1e357"
+   ],
+   "Do you need a moment? I can stay.": [
+    2,
+    215520,
+    19920,
+    46559,
+    "c6095b152d7dda472f"
+   ],
+   "About this room. What have you noticed?": [
+    2,
+    235440,
+    20880,
+    48758,
+    "fbb973ed3c3f92c3d5"
+   ],
+   "Could you go over that again?": [
+    2,
+    256320,
+    18720,
+    43669,
+    "bba03fd5cec561ff69"
+   ],
+   "I think you’re holding something back.": [
+    2,
+    275040,
+    20880,
+    48854,
+    "6d4a25f1ea8efeb7cb"
+   ],
+   "Where were you when the lamps went out?": [
+    2,
+    295920,
+    21120,
+    49189,
+    "302b5e7707377e51fc"
+   ],
+   "What are you leaving out?": [
+    2,
+    317040,
+    13920,
+    31854,
+    "cd63691bad3f2066f0"
+   ],
+   "What would you trade?": [
+    2,
+    330960,
+    15120,
+    34579,
+    "535dad02a1d690c3ac"
+   ],
+   "Can you show me something?": [
+    2,
+    346080,
+    16080,
+    37029,
+    "0ba3f7d2abc0f7a308"
+   ],
+   "Will you sign it?": [
+    2,
+    362160,
+    13200,
+    30154,
+    "791a356a32cf818539"
+   ],
+   "I read it over a shoulder. Whose? I couldn’t say.": [
+    2,
+    375360,
+    25920,
+    60595,
+    "44282b26259350c06b"
+   ],
+   "Yes. That’s the one I saw.": [
+    2,
+    401280,
+    17280,
+    39964,
+    "fc4f8f8cf90c30267a"
+   ],
+   "That belongs to someone else. You’ll have to ask them.": [
+    2,
+    418560,
+    27600,
+    64651,
+    "ae65e6b68b03504c91"
+   ],
+   "You have everything I can show you.": [
+    2,
+    446160,
+    21360,
+    49887,
+    "a4b0fbc7eb5fdb2b8a"
+   ],
+   "Read it quickly. I may need to deny this conversation.": [
+    2,
+    467520,
+    30480,
+    71737,
+    "d8b12134da9f7a0a35"
+   ],
+   "Show me a document in good faith first.": [
+    2,
+    498000,
+    24000,
+    56256,
+    "db3589837766d7f5a3"
+   ],
+   "Agreed. There’s my signature. Remember your end of the bargain.": [
+    2,
+    522000,
+    35040,
+    82686,
+    "67d857012abb51aa2c"
+   ],
+   "It balances! To the very penny.": [
+    2,
+    557040,
+    19200,
+    44467,
+    "173aff20bed26d5a94"
+   ],
+   "By all means, let us misplace another thousand.": [
+    2,
+    576240,
+    27600,
+    64966,
+    "1bc799fa0b3cf01a68"
+   ],
+   "I was only checking the accounts. I didn't think anyone would mind.": [
+    2,
+    603840,
+    34800,
+    81810,
+    "7d8c5106769e6eafa5"
+   ],
+   "No, no, no... Those figures were different yesterday. I'm certain of it!": [
+    2,
+    638640,
+    36480,
+    86082,
+    "7cb2f5271447638f87"
+   ],
+   "A second set of books?": [
+    2,
+    675120,
+    16320,
+    37803,
+    "097b80f64d5003d94e"
+   ],
+   "There it is. On the other side.": [
+    2,
+    691440,
+    19440,
+    44963,
+    "fc0579ea534ba878c6"
+   ],
+   "I cannot read another column.": [
+    2,
+    710880,
+    19440,
+    45262,
+    "87fa7e053fa61bd4fb"
+   ],
+   "Was that note meant for me?": [
+    2,
+    730320,
+    18240,
+    42555,
+    "f931a99f1b7a51cc3a"
+   ],
+   "Everything is quite in order.": [
+    2,
+    748560,
+    18480,
+    42946,
+    "a77eb8206a199e45bb"
+   ],
+   "That’s a different figure entirely. What is it this time?": [
+    2,
+    767040,
+    29040,
+    68349,
+    "50fd0711cf6efc59bc"
+   ],
+   "That’s a different figure entirely. You have my answer.": [
+    2,
+    796080,
+    28800,
+    67682,
+    "88596e6e16245f7014"
+   ],
+   "You have my answer. I have nothing to add.": [
+    2,
+    824880,
+    24960,
+    58614,
+    "a154d42c9c7305afcb"
+   ],
+   "You have my answer. Three seconds. I counted them.": [
+    2,
+    849840,
+    27840,
+    65420,
+    "4b1fdef2dc9318f714"
+   ],
+   "I have questions about the interval between the bells.": [
+    2,
+    877680,
+    28560,
+    67351,
+    "f1514d7c2e337c017b"
+   ],
+   "You wouldn’t give me a straight answer.": [
+    2,
+    906240,
+    20640,
+    47973,
+    "0dd00fdca70cd6a860"
+   ],
+   "Who told you to come?": [
+    2,
+    926880,
+    15840,
+    36580,
+    "f44f30b522015bcb0a"
+   ],
+   "Do you read the Gazette?": [
+    2,
+    942720,
+    15360,
+    35303,
+    "3487a4c87d02caacc8"
+   ],
+   "How often does a piano need tuning?": [
+    2,
+    958080,
+    24000,
+    56072,
+    "7664358106fc8095e6"
+   ],
+   "What went on that ribbon?": [
+    2,
+    982080,
+    16560,
+    38141,
+    "4c7a62341daa810f3d"
+   ],
+   "Can the piano play itself?": [
+    2,
+    998640,
+    19200,
+    44748,
+    "8f1bdd8da875d3e2f0"
+   ],
+   "Have you sent any mail lately?": [
+    2,
+    1017840,
+    20160,
+    47018,
+    "c58128edc960934c6e"
+   ],
+   "Come in.": [
+    2,
+    1038000,
+    8640,
+    19391,
+    "78d00a928fec3fe43d"
+   ],
+   "I could make out a moth on the carbon.": [
+    2,
+    1046640,
+    22320,
+    52210,
+    "09d71c2c722e902382"
+   ],
+   "I could make out a rose on the carbon.": [
+    2,
+    1068960,
+    22320,
+    52008,
+    "e91282eb1b42c33044"
+   ],
+   "I could make out a key on the carbon.": [
+    2,
+    1091280,
+    21840,
+    50925,
+    "941e35e8cbf2202aac"
+   ],
+   "I read the paper at the piano. The last line said Gallery.": [
+    2,
+    1113120,
+    33120,
+    78212,
+    "7d3f37d3cfa457ef3d"
+   ],
+   "I read the paper at the piano. The last line said Pantry.": [
+    2,
+    1146240,
+    33360,
+    78812,
+    "04f303670898079efc"
+   ],
+   "I remember a notch in the slip from the pantry.": [
+    2,
+    1179600,
+    26400,
+    62008,
+    "f326811863ad681778"
+   ],
+   "I remember a notch in the slip from the gallery.": [
+    2,
+    1206000,
+    26640,
+    62321,
+    "c6d371dad98f02cbe8"
+   ],
+   "I remember a hole in the slip from the pantry.": [
+    2,
+    1232640,
+    26880,
+    62926,
+    "2066e44fdf0da7d968"
+   ],
+   "I remember a hole in the slip from the gallery.": [
+    2,
+    1259520,
+    26160,
+    61599,
+    "07da81047c0a147e4e"
+   ],
+   "… figures don’t add up, Nell.": [
+    2,
+    1285680,
+    19200,
+    44688,
+    "dfb8103dc835ee7328"
+   ],
+   "… expect me to hide it?": [
+    2,
+    1304880,
+    16320,
+    37519,
+    "23e5b2359a4d0d351a"
+   ],
+   "… has been through the accounts.": [
+    2,
+    1321200,
+    19440,
+    45221,
+    "da879424f3592a26cf"
+   ],
+   "… three seconds between the bells.": [
+    2,
+    1340640,
+    21360,
+    49872,
+    "dadd8c00b8b4a48630"
+   ],
+   "I’m here in the dining room. Why do you ask?": [
+    2,
+    1362000,
+    24000,
+    55921,
+    "ff62db4f9f9fa7c310"
+   ],
+   "I’m here in the library. Why do you ask?": [
+    2,
+    1386000,
+    22800,
+    53063,
+    "5a83389203a11f9c12"
+   ],
+   "I was in the library.": [
+    2,
+    1408800,
+    15600,
+    36029,
+    "72c13fb0548dd4e5c5"
+   ],
+   "The dining room. Very well.": [
+    2,
+    1424400,
+    18000,
+    41900,
+    "f7f379724a1fbfc1b4"
+   ],
+   "I was in the dining room.": [
+    2,
+    1442400,
+    17280,
+    40011,
+    "97161efa0f4d6e3ff0"
+   ]
+  }
+ },
+ "3": {
+  "profile": {
+   "characterId": "bram_vale",
+   "characterName": "Bram Vale",
+   "voiceId": "bm_george",
+   "speed": 0.96,
+   "locked": false,
+   "pronunciations": {},
+   "spacing": 110,
+   "intensity": 0.65,
+   "pitchSemitones": 0,
+   "volume": 1,
+   "warmth": 0,
+   "clarity": 0,
+   "projection": 0.7
+  },
+  "files": [
+   "dialogue-3-92d578e4376c3e.bin",
+   "dialogue-3-17aa897ace0954.bin",
+   "dialogue-3-7cb141d48cf581.bin",
+   "dialogue-3-225dc5b62857e5.bin"
+  ],
+  "rows": {
+   "The bridge is gone. We’re here for the night.": [
+    0,
+    0,
+    28080,
+    65677,
+    "ba893e8236da074a5a"
+   ],
+   "In a glass box at the town hall. The one I pledged was a copy. Twice, if you’re being particular.": [
+    0,
+    28080,
+    65280,
+    155069,
+    "fe8e7a0ae4b5ed225f"
+   ],
+   "I went to find the pianist. The music continued without him. Damned clever instrument.": [
+    0,
+    93360,
+    55200,
+    130887,
+    "69d3d44d427607bb7b"
+   ],
+   "Stand back. Nobody touches anything. Who saw him last?": [
+    0,
+    148560,
+    37440,
+    88582,
+    "8ebfde588cb072151b"
+   ],
+   "Where were you when the lights went out?": [
+    0,
+    186000,
+    23520,
+    54997,
+    "2e693448d4ccb4ad66"
+   ],
+   "But I could see you when the light failed. Was anyone there who can confirm that?": [
+    0,
+    209520,
+    50400,
+    119615,
+    "01621bc66ca9b0bb14"
+   ],
+   "Was anyone there who can confirm that?": [
+    0,
+    259920,
+    27600,
+    64653,
+    "8ee8f1bbd4b5cb8d91"
+   ],
+   "Rios. I knew a reporter once. He got the date of my death precisely right and the year rather badly wrong.": [
+    0,
+    287520,
+    71520,
+    170471,
+    "5ec542c9a256274974"
+   ],
+   "Very kind. Give me something useful to do.": [
+    0,
+    359040,
+    30960,
+    73084,
+    "fb85c7d437f8832845"
+   ],
+   "General Vale. Retired. The habit persists.": [
+    0,
+    390000,
+    33840,
+    79514,
+    "4c41144342d2e8aa0b"
+   ],
+   "Bad night for the bridge.": [
+    0,
+    423840,
+    17520,
+    40756,
+    "39483896f7ab70f77d"
+   ],
+   "Who gave you leave to do that?": [
+    0,
+    441360,
+    20640,
+    47897,
+    "54f3954c0d0f7fb8a8"
+   ],
+   "Between ourselves, I know that voice.": [
+    0,
+    462000,
+    26400,
+    61913,
+    "1f3b1b61501b9286fd"
+   ],
+   "Quiet! Everyone stay where you are!": [
+    0,
+    488400,
+    23760,
+    55609,
+    "25094df608be7f6d23"
+   ],
+   "God almighty. Get back!": [
+    0,
+    512160,
+    19680,
+    45514,
+    "1bfa9e0c291a8e47d8"
+   ],
+   "Help! Get a doctor in here!": [
+    0,
+    531840,
+    18960,
+    43842,
+    "86e9aeab3de556f505"
+   ],
+   "Ha! Very good.": [
+    0,
+    550800,
+    14640,
+    33447,
+    "3a3a36d76f1f2ec2c7"
+   ],
+   "I’ve written too many letters like this.": [
+    0,
+    565440,
+    23040,
+    53699,
+    "32fff39e473ba141e5"
+   ],
+   "I thought I heard someone in the library. But when I opened the door, there was nobody there.": [
+    0,
+    588480,
+    54480,
+    129540,
+    "136638295458fd3bc5"
+   ],
+   "That’s quite enough!": [
+    0,
+    642960,
+    13440,
+    30684,
+    "c9d989204881558dbd"
+   ],
+   "Miss Rios! I’m speaking to you!": [
+    0,
+    656400,
+    24480,
+    57541,
+    "443dfc3003b017e7b0"
+   ],
+   "Be precise. What are you asking?": [
+    0,
+    680880,
+    22320,
+    52286,
+    "e9ccbfd3efba2458d5"
+   ],
+   "I’ll hear you out.": [
+    0,
+    703200,
+    13920,
+    31692,
+    "f85634fd7cb7c095f2"
+   ],
+   "Who can vouch for you?": [
+    0,
+    717120,
+    14880,
+    34511,
+    "cc0ac73d21d3c79119"
+   ],
+   "One thing at a time.": [
+    0,
+    732000,
+    18000,
+    41752,
+    "bc91baf3c800620a7d"
+   ],
+   "Keep clear of the desk.": [
+    0,
+    750000,
+    17040,
+    39500,
+    "e7f4c0aca99910508a"
+   ],
+   "Perhaps we should hear what he has to say.": [
+    0,
+    767040,
+    26640,
+    62489,
+    "6aa4752ff6dd9d99df"
+   ],
+   "Stand back. Nell, give me the lamp.": [
+    0,
+    793680,
+    24960,
+    58607,
+    "ab58b4a5577da955ba"
+   ],
+   "You have made a rather serious mistake, Miss Rios.": [
+    0,
+    818640,
+    34560,
+    81268,
+    "6e32dbc801f55e7734"
+   ],
+   "Find the galley proof. I’ll show you what I owe. Leave my regiment out of it.": [
+    0,
+    853200,
+    48480,
+    115195,
+    "6d53f2075ac5f66c8a"
+   ],
+   "I signed the manifest. I saw the men boarding. No, I didn’t count the women coming back off.": [
+    0,
+    901680,
+    61440,
+    146276,
+    "5af849278daaa819f2"
+   ],
+   "Gideon began to read the 1916 statement in Bram’s own clipped voice. Bram struck once, then stood to attention in the dark until the return bell told him to move.": [
+    0,
+    963120,
+    118320,
+    282458,
+    "98ea8fb4b7c46514fb"
+   ],
+   "The serving staff test these things. An old clipping can lead you anywhere.": [
+    0,
+    1081440,
+    47280,
+    111976,
+    "514772d1dee04cda85"
+   ],
+   "I should prefer to hear this in front of witnesses.": [
+    0,
+    1128720,
+    32400,
+    76170,
+    "046d66914a2534212f"
+   ],
+   "Stand back. Give the girl some room.": [
+    0,
+    1161120,
+    24480,
+    57178,
+    "558458a47201196e27"
+   ],
+   "Listen. The music hasn’t stopped.": [
+    0,
+    1185600,
+    21840,
+    51205,
+    "2aa093e51d1a24a85d"
+   ],
+   "I will not discuss the inquiry on the record.": [
+    0,
+    1207440,
+    32160,
+    75605,
+    "d080a9193c921d12ad"
+   ],
+   "I wanted a correction in the newspaper. I still do.": [
+    0,
+    1239600,
+    36000,
+    85140,
+    "ecfefb5fb07bdeeb01"
+   ],
+   "Bring me a witness, not a theory.": [
+    0,
+    1275600,
+    23280,
+    54265,
+    "d73c6e651d7eaf58d3"
+   ],
+   "Repeat the words, if you please.": [
+    0,
+    1298880,
+    24000,
+    56273,
+    "493c559e0e91302dde"
+   ],
+   "I couldn’t put you anywhere with certainty.": [
+    0,
+    1322880,
+    26400,
+    61830,
+    "145ffeb51f2f3f5ca6"
+   ],
+   "I saw him in the library. I didn’t see how it happened.": [
+    0,
+    1349280,
+    35760,
+    84303,
+    "e0aec3b49722aee3d4"
+   ],
+   "I was told. I wasn’t there to see it.": [
+    0,
+    1385040,
+    26160,
+    61524,
+    "56e7599974eab4c1d4"
+   ],
+   "I haven’t an account from you yet.": [
+    0,
+    1411200,
+    21840,
+    50715,
+    "50f3289ad85e7054cd"
+   ],
+   "What exactly are you suggesting?": [
+    0,
+    1433040,
+    25200,
+    58997,
+    "9a4b3ecb03d3eced02"
+   ],
+   "I wasn’t with them. Try asking them directly.": [
+    0,
+    1458240,
+    32400,
+    76341,
+    "c3274928ba3bf7cd8f"
+   ],
+   "A bell, from the library. What’s happened?": [
+    0,
+    1490640,
+    26880,
+    62961,
+    "ba0fd3ab315e4c97c9"
+   ],
+   "There’s a gap beside the book. I didn’t see who took the other support.": [
+    0,
+    1517520,
+    41520,
+    97967,
+    "6a59cf06e499886ec8"
+   ],
+   "I couldn’t swear to that. Did you see it yourself?": [
+    0,
+    1559040,
+    31920,
+    74989,
+    "8a12caf7be59c8e5e6"
+   ],
+   "Very good.": [
+    0,
+    1590960,
+    10320,
+    23071,
+    "c05d7e5bf8a54241a8"
+   ],
+   "Try a name, or tell me which moment you mean.": [
+    0,
+    1601280,
+    29760,
+    69933,
+    "7cd84ee37f420a75f8"
+   ],
+   "I’ve answered that.": [
+    0,
+    1631040,
+    15360,
+    35299,
+    "3bc95f4a16b7760d06"
+   ],
+   "You have a supplementary question?": [
+    0,
+    1646400,
+    21600,
+    50308,
+    "c62e6d592f4052e718"
+   ],
+   "You’ve had my account. What’s missing?": [
+    0,
+    1668000,
+    25200,
+    59266,
+    "f8e02acc79cf822197"
+   ],
+   "There’s a difference between persistence and discipline.": [
+    0,
+    1693200,
+    35280,
+    83131,
+    "edf74ab6439dd1f101"
+   ],
+   "I do hope you kept notes the first time.": [
+    0,
+    1728480,
+    26160,
+    61547,
+    "632530ebfd2c028547"
+   ],
+   "Keep the doorway clear. I’ll take names.": [
+    0,
+    1754640,
+    28320,
+    66712,
+    "e37cf5c42b755154cb"
+   ],
+   "One person at a time. I need the sequence.": [
+    1,
+    0,
+    31200,
+    73483,
+    "84992ca331f7193a7f"
+   ],
+   "I have no wish to go back in there. I will if I must.": [
+    1,
+    31200,
+    36000,
+    84707,
+    "f7a5d8f86630ca2eb4"
+   ],
+   "Don’t disturb the carpet.": [
+    1,
+    67200,
+    20400,
+    47421,
+    "7d09ee1649b343d585"
+   ],
+   "Am I being cross-examined?": [
+    1,
+    87600,
+    19440,
+    45361,
+    "cf6c1f4aa570f65c01"
+   ],
+   "When did you last see Blackwood alone?": [
+    1,
+    107040,
+    24480,
+    57245,
+    "973cad3a8f37321ac2"
+   ],
+   "He called me an old comrade in front of everyone.": [
+    1,
+    131520,
+    31440,
+    74090,
+    "16b2e898edfc0fa588"
+   ],
+   "The inquiry is a matter of record.": [
+    1,
+    162960,
+    28800,
+    67685,
+    "1e7eccde6355ba2e7b"
+   ],
+   "We had no business together.": [
+    1,
+    191760,
+    18960,
+    43895,
+    "2ba49535b0b14f150b"
+   ],
+   "I shall need corroboration.": [
+    1,
+    210720,
+    22080,
+    51653,
+    "4bd5ec69d7c6aabaa0"
+   ],
+   "Thank you. That will do for now.": [
+    1,
+    232800,
+    23760,
+    55336,
+    "911a7983fe564d6621"
+   ],
+   "You’ve got my account of the blackout. What else have you heard?": [
+    1,
+    256560,
+    38160,
+    90036,
+    "dabbd4e0d9f375b16e"
+   ],
+   "We keep meeting at the worst possible moments.": [
+    1,
+    294720,
+    31200,
+    73444,
+    "15708cd8ac535feaad"
+   ],
+   "I appreciated your discretion earlier.": [
+    1,
+    325920,
+    31440,
+    73848,
+    "76bebb4e4bd40eb4f1"
+   ],
+   "Did you hear someone calling from the library?": [
+    1,
+    357360,
+    30720,
+    72049,
+    "6cd9b9d59f4aef745f"
+   ],
+   "You gave me your word. Now the whole table has seen it.": [
+    1,
+    388080,
+    34560,
+    81266,
+    "a1b13b8fb81b256154"
+   ],
+   "I read what you showed me. Keep your voice down.": [
+    1,
+    422640,
+    31920,
+    75221,
+    "7c40005c44402b494e"
+   ],
+   "You wouldn’t answer me earlier. Why should I answer you now?": [
+    1,
+    454560,
+    34800,
+    82272,
+    "f340d291f39689b90d"
+   ],
+   "Back already? I thought you wanted a moment alone.": [
+    1,
+    489360,
+    30480,
+    71964,
+    "a149a1bdbad5b37f9b"
+   ],
+   "Before we go on, what did you make of my last answer?": [
+    1,
+    519840,
+    34080,
+    80522,
+    "0c1618bc3362dac9ff"
+   ],
+   "He’s dead. Is that what you’re telling me?": [
+    1,
+    553920,
+    25200,
+    58813,
+    "193123b947903795e7"
+   ],
+   "If you’re looking for the accounts, mind the drawer.": [
+    1,
+    579120,
+    29280,
+    68667,
+    "0b4eb8df01cb3cc4fd"
+   ],
+   "Try counting the rests between the notes.": [
+    1,
+    608400,
+    26640,
+    62211,
+    "1cabcbf00ea87aac9f"
+   ],
+   "They’ve left the seventh place laid.": [
+    1,
+    635040,
+    22320,
+    52346,
+    "7fbd0751bcd32b0d9f"
+   ],
+   "I’d rather speak without someone at the door.": [
+    1,
+    657360,
+    28800,
+    67860,
+    "43b56424b4167f746d"
+   ],
+   "I can’t put a time to it. Ask them yourself.": [
+    1,
+    686160,
+    30960,
+    73019,
+    "81d8719e22e36ceb4a"
+   ],
+   "Which part of my account did you mean?": [
+    1,
+    717120,
+    24240,
+    56936,
+    "a91caa0ea348eb564f"
+   ],
+   "I’ll answer that in front of witnesses.": [
+    1,
+    741360,
+    27600,
+    64542,
+    "2180373c3f9690cc40"
+   ],
+   "You may take that down as a refusal.": [
+    1,
+    768960,
+    26880,
+    62953,
+    "3039f42ce39baf096c"
+   ],
+   "There was a bell. What’s happened?": [
+    1,
+    795840,
+    21120,
+    49204,
+    "6b89cca02c87523cdc"
+   ],
+   "I heard the piano. That is all I can swear to.": [
+    1,
+    816960,
+    33600,
+    79411,
+    "483c87fe89972b34c7"
+   ],
+   "What’s happened? I heard a bell.": [
+    1,
+    850560,
+    21120,
+    49035,
+    "85c8f8f8817ec7192b"
+   ],
+   "That’s Blackwood’s private drawer. Did he ask you to open it?": [
+    1,
+    871680,
+    36000,
+    84853,
+    "5fd3ff592d8bdb865d"
+   ],
+   "That watch in your hand. Where did you get it?": [
+    1,
+    907680,
+    30000,
+    70409,
+    "c08a8f60b78662f955"
+   ],
+   "I saw the paper come apart. What was on it?": [
+    1,
+    937680,
+    29760,
+    70238,
+    "7bf06294dc582fd036"
+   ],
+   "What did you just put in your pocket?": [
+    1,
+    967440,
+    22320,
+    52306,
+    "b291bb34c6bc530ee7"
+   ],
+   "I saw you at the door. How much did you hear?": [
+    1,
+    989760,
+    29520,
+    69598,
+    "422b5161567cca7c28"
+   ],
+   "Why move that glass?": [
+    1,
+    1019280,
+    15600,
+    36178,
+    "dd31c3a805b1dbc6e0"
+   ],
+   "That’s two rooms now. Are you following me?": [
+    1,
+    1034880,
+    27840,
+    65479,
+    "8d7ea6163a8bf35ca8"
+   ],
+   "Keep my paper off the public board. I’ll tell you what I know. Agreed?": [
+    1,
+    1062720,
+    47280,
+    111843,
+    "a6df79b3778d8a61c5"
+   ],
+   "Could we speak in private?": [
+    1,
+    1110000,
+    19920,
+    46292,
+    "9b2be0cd73042cb6b9"
+   ],
+   "Can we agree to keep our private papers off the board?": [
+    1,
+    1129920,
+    33600,
+    79272,
+    "2e1c3f13a73ad48aa7"
+   ],
+   "Have you anything you can show me?": [
+    1,
+    1163520,
+    24960,
+    58552,
+    "f82a9a117c410376cc"
+   ],
+   "That’s the second time I’ve seen you together. What are you arranging?": [
+    1,
+    1188480,
+    40320,
+    95129,
+    "d8c3d9cc94ac35bbd8"
+   ],
+   "Yes. You have my word.": [
+    1,
+    1228800,
+    17760,
+    41287,
+    "82ac4c3cd871b012c5"
+   ],
+   "I can’t promise you that.": [
+    1,
+    1246560,
+    16560,
+    38381,
+    "73f75ec43f2efa0cbe"
+   ],
+   "Yes, I saw them there.": [
+    1,
+    1263120,
+    18240,
+    42256,
+    "2fd4d742b099f0930e"
+   ],
+   "No, I didn’t see them.": [
+    1,
+    1281360,
+    17280,
+    39887,
+    "5cf14aa00f62c4793c"
+   ],
+   "I can’t be certain.": [
+    1,
+    1298640,
+    13920,
+    31784,
+    "270a399a99ec6e40c0"
+   ],
+   "Yes. Between us.": [
+    1,
+    1312560,
+    15360,
+    35278,
+    "e91a20a1338d192c93"
+   ],
+   "I’d rather have a witness.": [
+    1,
+    1327920,
+    19920,
+    46163,
+    "12cf1752739370ec5c"
+   ],
+   "Leave it with me. I’ll keep it between us.": [
+    1,
+    1347840,
+    27120,
+    63691,
+    "2bd93afe6233457fc6"
+   ],
+   "Tell me what you know first.": [
+    1,
+    1374960,
+    17760,
+    41117,
+    "d06751588aa2f360f0"
+   ],
+   "Yes. We were together.": [
+    1,
+    1392720,
+    15840,
+    36674,
+    "195f74335208dcdba3"
+   ],
+   "No. I can’t place them there.": [
+    1,
+    1408560,
+    19680,
+    45515,
+    "eeb273d4b2902a3d5b"
+   ],
+   "I remember a voice. I couldn’t say whose.": [
+    1,
+    1428240,
+    29040,
+    68032,
+    "e0bc05bb638aefe738"
+   ],
+   "I stand by what I told you.": [
+    1,
+    1457280,
+    22080,
+    51592,
+    "0cfc955c61e22fd45a"
+   ],
+   "I was alone. I can’t prove it.": [
+    1,
+    1479360,
+    22560,
+    52966,
+    "05eb6c1f886670dedd"
+   ],
+   "I was looking for a letter.": [
+    1,
+    1501920,
+    16560,
+    38110,
+    "ce542569107d422690"
+   ],
+   "I was checking whether it was locked.": [
+    1,
+    1518480,
+    24720,
+    57766,
+    "541ecef2060a236d03"
+   ],
+   "He asked me to.": [
+    1,
+    1543200,
+    13920,
+    31765,
+    "bbac864e58d87fdc9d"
+   ],
+   "I tore it. It wasn’t mine to read.": [
+    1,
+    1557120,
+    25680,
+    60114,
+    "505843851415bde617"
+   ],
+   "It came apart in my hands.": [
+    1,
+    1582800,
+    22320,
+    52122,
+    "0906521ccf6868605f"
+   ],
+   "It was by the desk.": [
+    1,
+    1605120,
+    15840,
+    36566,
+    "4a74984ac4cab9dfc7"
+   ],
+   "I’m keeping it safe.": [
+    1,
+    1620960,
+    15120,
+    34766,
+    "0b8e9953cdb42eb63a"
+   ],
+   "He gave it to me.": [
+    1,
+    1636080,
+    13680,
+    31125,
+    "995bb06a15ee0ce695"
+   ],
+   "A private letter.": [
+    1,
+    1649760,
+    13680,
+    31170,
+    "120f41f6b6eda44638"
+   ],
+   "Just my own things.": [
+    1,
+    1663440,
+    16080,
+    37279,
+    "6b16cabad33dc8ea63"
+   ],
+   "Enough to have questions.": [
+    1,
+    1679520,
+    18240,
+    42469,
+    "6bc8e8f32cd46c6830"
+   ],
+   "I was waiting to knock.": [
+    1,
+    1697760,
+    18240,
+    42420,
+    "aa1223abf71c0dda75"
+   ],
+   "I wanted to see the rim.": [
+    1,
+    1716000,
+    17280,
+    39747,
+    "bbf93159c702b5372d"
+   ],
+   "Someone asked me for it.": [
+    1,
+    1733280,
+    18720,
+    43241,
+    "50f6df63a7428a2b98"
+   ],
+   "We seem to be looking for the same thing.": [
+    1,
+    1752000,
+    27840,
+    65316,
+    "a6d5fc1fa355dfeb06"
+   ],
+   "I wanted a word with you alone.": [
+    2,
+    0,
+    23520,
+    54906,
+    "e71aab9c6388376a52"
+   ],
+   "We exchanged papers.": [
+    2,
+    23520,
+    18720,
+    43340,
+    "ab995c9fdb93f487ab"
+   ],
+   "It concerns neither you nor this inquiry.": [
+    2,
+    42240,
+    32880,
+    77270,
+    "c4ef9dbfaae0ed2c66"
+   ],
+   "Show the table your proof.": [
+    2,
+    75120,
+    20880,
+    48470,
+    "15a0be9beaaafc20ca"
+   ],
+   "Why do you want to know?": [
+    2,
+    96000,
+    14400,
+    32986,
+    "64fb09dfee609a9f24"
+   ],
+   "I’m not answering that.": [
+    2,
+    110400,
+    17760,
+    40961,
+    "c534e4628311e21471"
+   ],
+   "They’ve moved away.": [
+    2,
+    128160,
+    13920,
+    32096,
+    "013f27d032d05c5639"
+   ],
+   "Was there anyone with you? A name, if you please.": [
+    2,
+    142080,
+    35040,
+    82816,
+    "66be9900fe837ae7a1"
+   ],
+   "Did you see them yourself?": [
+    2,
+    177120,
+    19680,
+    45912,
+    "30524cc773162dad51"
+   ],
+   "Which room were you in when the lights failed?": [
+    2,
+    196800,
+    29520,
+    69405,
+    "64844490e9267e52bf"
+   ],
+   "Then we haven’t an agreement.": [
+    2,
+    226320,
+    21600,
+    50537,
+    "1dbffecc5b5a8d57cd"
+   ],
+   "You gave me two rooms for the same minute.": [
+    2,
+    247920,
+    27840,
+    65503,
+    "3775890d483956aeef"
+   ],
+   "But I could see you when the light failed.": [
+    2,
+    275760,
+    27120,
+    63378,
+    "2c02a9c475f87061b9"
+   ],
+   "Yes. I remember seeing you.": [
+    2,
+    302880,
+    21360,
+    50082,
+    "173bc4cd77905ad39f"
+   ],
+   "Uncorroborated. Very well.": [
+    2,
+    324240,
+    22320,
+    52395,
+    "6e6313ebc1f6b243de"
+   ],
+   "Let me read both sides before I say anything else.": [
+    2,
+    346560,
+    34560,
+    81699,
+    "41e18a84c534cace7e"
+   ],
+   "Then keep it safe. I’ll put in a word for you.": [
+    2,
+    381120,
+    30720,
+    72061,
+    "481e5aeedef0c0eff9"
+   ],
+   "Thank you. I’ll tell them what you said.": [
+    2,
+    411840,
+    23040,
+    53695,
+    "0c9c6b8522a1a70a25"
+   ],
+   "They can answer for themselves.": [
+    2,
+    434880,
+    22560,
+    52965,
+    "d490627b642f4ae832"
+   ],
+   "That is my account. You can ask the others.": [
+    2,
+    457440,
+    29760,
+    69860,
+    "87cb325f54b7b23de3"
+   ],
+   "Because I’m going to have to answer the same question.": [
+    2,
+    487200,
+    33840,
+    79926,
+    "51ca76b9832f7c7f21"
+   ],
+   "Then I’ll put both accounts before the table.": [
+    2,
+    521040,
+    29280,
+    68731,
+    "e9fa468187f2afad95"
+   ],
+   "No. I was somewhere else.": [
+    2,
+    550320,
+    18240,
+    42108,
+    "a6b0e6c58a7c85367d"
+   ],
+   "I couldn’t swear to it.": [
+    2,
+    568560,
+    15840,
+    36611,
+    "3045085db85e717e68"
+   ],
+   "It’s Gideon. He’s dead. They found him in the library.": [
+    2,
+    584400,
+    35280,
+    83063,
+    "aa697e0fa4a881f221"
+   ],
+   "Vera… would you like me to stay?": [
+    2,
+    619680,
+    20640,
+    48336,
+    "f5ea6e7888face9462"
+   ],
+   "I know them. Don’t turn that into a charge.": [
+    2,
+    640320,
+    27840,
+    65539,
+    "d1a02159c6fc10b83e"
+   ],
+   "When did they tell you that?": [
+    2,
+    668160,
+    18240,
+    42445,
+    "192c0f14c705d1d14b"
+   ],
+   "Give me a minute. I want to see the back.": [
+    2,
+    686400,
+    25920,
+    60686,
+    "f92e807f0072a6aa2d"
+   ],
+   "Account for the blackout, please.": [
+    2,
+    712320,
+    23280,
+    54644,
+    "d2554733a3b8367cbc"
+   ],
+   "Gideon is dead. In the library.": [
+    2,
+    735600,
+    26400,
+    61671,
+    "7382cfe9e58078aac3"
+   ],
+   "They’re already speaking with someone.": [
+    2,
+    762000,
+    20400,
+    47419,
+    "0a91eff563e2b4af1b"
+   ],
+   "What did you hear?": [
+    2,
+    782400,
+    12720,
+    28877,
+    "66c8c4648839fe6a10"
+   ],
+   "I can speak for myself.": [
+    2,
+    795120,
+    19680,
+    45509,
+    "ae66b0c753162fae81"
+   ],
+   "Whose account is that?": [
+    2,
+    814800,
+    17760,
+    41175,
+    "af3da2368232d86802"
+   ],
+   "Then go on. I’m listening.": [
+    2,
+    832560,
+    20400,
+    47479,
+    "b2d74915e310a70fca"
+   ],
+   "It’s Gideon. He’s dead. In the library.": [
+    2,
+    852960,
+    29760,
+    69760,
+    "d371ec85050afbabc6"
+   ],
+   "Do you need a moment? I can stay.": [
+    2,
+    882720,
+    24000,
+    56392,
+    "ab3820aa1c3ac36df6"
+   ],
+   "About this room. What have you noticed?": [
+    2,
+    906720,
+    24960,
+    58480,
+    "2e84d878e7b4aa0658"
+   ],
+   "Could you go over that again?": [
+    2,
+    931680,
+    19440,
+    45106,
+    "a401f189fdf07fa770"
+   ],
+   "I think you’re holding something back.": [
+    2,
+    951120,
+    21360,
+    49693,
+    "d60124d8533d2112db"
+   ],
+   "Where were you when the lamps went out?": [
+    2,
+    972480,
+    23760,
+    55575,
+    "4fef3e602262ccd86c"
+   ],
+   "What are you leaving out?": [
+    2,
+    996240,
+    13440,
+    30934,
+    "d9f10e3d824258c102"
+   ],
+   "What would you trade?": [
+    2,
+    1009680,
+    14160,
+    32305,
+    "d2387a717280a0377d"
+   ],
+   "Can you show me something?": [
+    2,
+    1023840,
+    16080,
+    37426,
+    "80f448e638f5b0eff2"
+   ],
+   "Will you sign it?": [
+    2,
+    1039920,
+    12960,
+    29590,
+    "d56a981e634fca61f2"
+   ],
+   "I took it off for dinner. It catches on the linen.": [
+    2,
+    1052880,
+    32640,
+    76742,
+    "401ca43ab844603cf9"
+   ],
+   "I was repeating what a man told me.": [
+    2,
+    1085520,
+    27120,
+    63836,
+    "87ccbab5b2e6e5925a"
+   ],
+   "Yes. That’s the one I saw.": [
+    2,
+    1112640,
+    19200,
+    44859,
+    "456b6e0a5e17432732"
+   ],
+   "That belongs to someone else. You’ll have to ask them.": [
+    2,
+    1131840,
+    32640,
+    76923,
+    "9104b53aea62f01a21"
+   ],
+   "You have everything I can show you.": [
+    2,
+    1164480,
+    26160,
+    61234,
+    "3397910116af64caff"
+   ],
+   "Read it quickly. I may need to deny this conversation.": [
+    2,
+    1190640,
+    37440,
+    88486,
+    "a3931fe87dabcb6a28"
+   ],
+   "Show me a document in good faith first.": [
+    2,
+    1228080,
+    28560,
+    67301,
+    "22c08aeb3e90b2b3a0"
+   ],
+   "Agreed. There’s my signature. Remember your end of the bargain.": [
+    2,
+    1256640,
+    42240,
+    100074,
+    "920f1739e48a0b7278"
+   ],
+   "Nobody leaves this room until we've established what happened.": [
+    2,
+    1298880,
+    39840,
+    94327,
+    "1ed46def5ac1190310"
+   ],
+   "A fine shot. Splendid!": [
+    2,
+    1338720,
+    20160,
+    47177,
+    "602fd7f263365ff8c7"
+   ],
+   "Brilliant. Shall we invite the press as well?": [
+    2,
+    1358880,
+    25440,
+    59783,
+    "73ba30eb904f47dc62"
+   ],
+   "Has anyone secured the garden door?": [
+    2,
+    1384320,
+    29520,
+    69283,
+    "eee3569c37294bfb1d"
+   ],
+   "Back! Get back from that door!": [
+    2,
+    1413840,
+    18240,
+    42569,
+    "6e72fe532663742c44"
+   ],
+   "You expect me to believe that?": [
+    2,
+    1432080,
+    20640,
+    48233,
+    "8ba4e62f485e67185b"
+   ],
+   "All present. Good.": [
+    2,
+    1452720,
+    17040,
+    39189,
+    "3c135b3d581b463d2b"
+   ],
+   "I have been awake since dawn.": [
+    2,
+    1469760,
+    20160,
+    46677,
+    "78f148b7478829cc54"
+   ],
+   "I still have your letters. Every one.": [
+    2,
+    1489920,
+    26160,
+    61206,
+    "ad3cb162223ed949f9"
+   ],
+   "I shall make my report in the morning.": [
+    2,
+    1516080,
+    25680,
+    60171,
+    "d13d53ca6790f0492d"
+   ],
+   "I shall need corroboration. What is it this time?": [
+    2,
+    1541760,
+    33840,
+    79786,
+    "f3161dd30c4fe0039c"
+   ],
+   "I shall need corroboration. You have my answer.": [
+    2,
+    1575600,
+    33120,
+    77766,
+    "031968caaae3d4c5c4"
+   ],
+   "Am I being cross-examined? I have nothing to add.": [
+    2,
+    1608720,
+    34320,
+    81151,
+    "d6fa5bf7346ce07bb0"
+   ],
+   "Am I being cross-examined? I heard the piano. That is all I can swear to.": [
+    2,
+    1643040,
+    51360,
+    121648,
+    "e51c3e1ce5055374e7"
+   ],
+   "I have questions about the interval between the bells.": [
+    2,
+    1694400,
+    35280,
+    83044,
+    "6d1061e622e122b899"
+   ],
+   "You wouldn’t give me a straight answer.": [
+    2,
+    1729680,
+    23760,
+    55800,
+    "739b63b9da4be29b03"
+   ],
+   "Who told you to come?": [
+    2,
+    1753440,
+    15360,
+    35554,
+    "6d0829ab6833d1de2c"
+   ],
+   "Do you read the Gazette?": [
+    2,
+    1768800,
+    16800,
+    38840,
+    "c3bb21b002f98cf603"
+   ],
+   "How often does a piano need tuning?": [
+    3,
+    0,
+    27360,
+    64292,
+    "2a7733da59bcf2407f"
+   ],
+   "What went on that ribbon?": [
+    3,
+    27360,
+    17040,
+    39571,
+    "c4f31662f78c69ca35"
+   ],
+   "Can the piano play itself?": [
+    3,
+    44400,
+    19680,
+    45824,
+    "42083bc8e9f6a960e1"
+   ],
+   "Have you sent any mail lately?": [
+    3,
+    64080,
+    24000,
+    56373,
+    "010ef2e657d4b46ac1"
+   ],
+   "Come in.": [
+    3,
+    88080,
+    8640,
+    19209,
+    "bf271886cfd1e7b9f3"
+   ],
+   "I could make out a moth on the carbon.": [
+    3,
+    96720,
+    26400,
+    62155,
+    "f7e6e9dda9949f0710"
+   ],
+   "I could make out a rose on the carbon.": [
+    3,
+    123120,
+    26880,
+    62988,
+    "ed320d3a40c5524562"
+   ],
+   "I could make out a key on the carbon.": [
+    3,
+    150000,
+    26640,
+    62484,
+    "78e0f088fb53bcd7c8"
+   ],
+   "I read the paper at the piano. The last line said Gallery.": [
+    3,
+    176640,
+    39600,
+    93762,
+    "30f9d4ea399f088f0a"
+   ],
+   "I read the paper at the piano. The last line said Pantry.": [
+    3,
+    216240,
+    40080,
+    94468,
+    "2c90cbd7934534ab35"
+   ],
+   "I remember a notch in the slip from the pantry.": [
+    3,
+    256320,
+    33120,
+    78322,
+    "a98e58db3d9ba0bc44"
+   ],
+   "I remember a notch in the slip from the gallery.": [
+    3,
+    289440,
+    32400,
+    76577,
+    "659f1a338031457f6c"
+   ],
+   "I remember a hole in the slip from the pantry.": [
+    3,
+    321840,
+    32400,
+    76101,
+    "e4171d2d01c1d78725"
+   ],
+   "I remember a hole in the slip from the gallery.": [
+    3,
+    354240,
+    31920,
+    75225,
+    "7d398f4914f8c77c7f"
+   ],
+   "… this in front of witnesses.": [
+    3,
+    386160,
+    23040,
+    54068,
+    "a192c2ab21ef8575ec"
+   ],
+   "… We’re here for the night.": [
+    3,
+    409200,
+    18480,
+    42920,
+    "871e15d8172de3df8b"
+   ],
+   "… Give the girl some room.": [
+    3,
+    427680,
+    18720,
+    43626,
+    "f02da91ca67125e87e"
+   ],
+   "… Listen. The music hasn’t stopped.": [
+    3,
+    446400,
+    22800,
+    53053,
+    "045aecfc4839bda90a"
+   ],
+   "I’m here in the dining room. Why do you ask?": [
+    3,
+    469200,
+    30000,
+    70353,
+    "c8dafb8eb6b8f4bd2e"
+   ],
+   "I’m here in the library. Why do you ask?": [
+    3,
+    499200,
+    27360,
+    64454,
+    "6b6312066cbb7ec2d1"
+   ],
+   "I was in the library.": [
+    3,
+    526560,
+    15840,
+    36489,
+    "d3e878922f0f99fdfe"
+   ],
+   "The library. Very well.": [
+    3,
+    542400,
+    19200,
+    44391,
+    "ff057ccc922f73de93"
+   ],
+   "The dining room. Very well.": [
+    3,
+    561600,
+    21840,
+    51061,
+    "262bf4405464a37ff7"
+   ],
+   "I was in the dining room.": [
+    3,
+    583440,
+    17760,
+    41129,
+    "d99c47d5b29d18aec7"
+   ]
+  }
+ },
+ "4": {
+  "profile": {
+   "characterId": "luc_march",
+   "characterName": "Luc March",
+   "voiceId": "am_fenrir",
+   "speed": 1.02,
+   "locked": false,
+   "pronunciations": {},
+   "spacing": 110,
+   "intensity": 0.65,
+   "pitchSemitones": 0,
+   "volume": 1,
+   "warmth": 0,
+   "clarity": 0,
+   "projection": 0.7
+  },
+  "files": [
+   "dialogue-4-d81e07d5409c24.bin",
+   "dialogue-4-59a6c924fa982c.bin",
+   "dialogue-4-daa88c9479734d.bin"
+  ],
+  "rows": {
+   "Let me see the register. In return I’ll admit who I meant to meet.": [
+    0,
+    0,
+    37440,
+    88549,
+    "98008a74ba8cd28d40"
+   ],
+   "The letter is hers. The music is a machine. That leaves my whereabouts entirely up to your imagination.": [
+    0,
+    37440,
+    62880,
+    149519,
+    "333b389ed60d8b1907"
+   ],
+   "Would you like me to take my hands off the keys and see?": [
+    0,
+    100320,
+    28080,
+    65911,
+    "f48358907b172593e6"
+   ],
+   "I’d forgotten what a kind voice sounds like.": [
+    0,
+    128400,
+    22080,
+    51390,
+    "15ce2ac9346aca74f9"
+   ],
+   "I was engaged to play. The rest is a private matter.": [
+    0,
+    150480,
+    28080,
+    66108,
+    "1767efea9eb00ba0d9"
+   ],
+   "I can give you a name. It wouldn’t make it true.": [
+    0,
+    178560,
+    22320,
+    51852,
+    "244106777d09ae0dcc"
+   ],
+   "You first. What have you got in your pocket?": [
+    0,
+    200880,
+    20400,
+    47772,
+    "6efcb96a05e7dd8fb7"
+   ],
+   "Luc March. I’m playing for my supper.": [
+    0,
+    221280,
+    20640,
+    48068,
+    "b6f4363ab6e9812ea3"
+   ],
+   "The piano’s in better tune than the company.": [
+    0,
+    241920,
+    21600,
+    50173,
+    "102ce7e2c3ad21073e"
+   ],
+   "Who told you the music stopped?": [
+    0,
+    263520,
+    15840,
+    36635,
+    "97777b957862f9e7f0"
+   ],
+   "I kept the tickets. Both of them.": [
+    0,
+    279360,
+    17040,
+    39475,
+    "0b35c9f4ab838f10ef"
+   ],
+   "Stop putting words in my mouth!": [
+    0,
+    296400,
+    16560,
+    38065,
+    "901bef116d5d6f0a0c"
+   ],
+   "Something’s wrong. Listen.": [
+    0,
+    312960,
+    13680,
+    31182,
+    "ccd6185b8f427d3df8"
+   ],
+   "Help! For heaven’s sake, somebody help!": [
+    0,
+    326640,
+    19200,
+    44463,
+    "c6b36f0f114fa54472"
+   ],
+   "Oh, splendid.": [
+    0,
+    345840,
+    9360,
+    20808,
+    "22f1c216673b977eab"
+   ],
+   "I can’t play a note. Not tonight.": [
+    0,
+    355200,
+    17760,
+    41212,
+    "bbef3c7e4ef9deeb35"
+   ],
+   "I thought I heard someone in the library. But when I opened the door, there was nobody there.": [
+    0,
+    372960,
+    49680,
+    117728,
+    "e89b9d29143915a3ad"
+   ],
+   "I’ve been asked for something light. In this house even the waltzes come with conditions.": [
+    0,
+    422640,
+    47520,
+    112324,
+    "0e7e6e731d98ec6b49"
+   ],
+   "I was on the stairs long enough to discover that a promise isn’t an appointment.": [
+    0,
+    470160,
+    42960,
+    101629,
+    "69df7b71929c460f8e"
+   ],
+   "Which part would you like me to play again?": [
+    0,
+    513120,
+    19920,
+    46404,
+    "e894c630ccba831e11"
+   ],
+   "Charming.": [
+    0,
+    533040,
+    7200,
+    15713,
+    "172a500e733fedec36"
+   ],
+   "Where were you when the lights went out?": [
+    0,
+    540240,
+    16320,
+    37488,
+    "db731dda7042a38aa8"
+   ],
+   "Beautifully. It even accepts criticism better than I do. A second roll records the house bells.": [
+    0,
+    556560,
+    57840,
+    137376,
+    "7c9592572d7b4c599d"
+   ],
+   "No. Tonight was supposed to be…": [
+    0,
+    614400,
+    15840,
+    36612,
+    "5d98468ee90081eb7d"
+   ],
+   "Oh, I've been looking forward to this.": [
+    0,
+    630240,
+    18000,
+    42001,
+    "60b1bec96c93e3b589"
+   ],
+   "She was with me. Ask anyone.": [
+    0,
+    648240,
+    16800,
+    39059,
+    "af332552218423807e"
+   ],
+   "The envelope was already addressed to the evening papers. Gideon asked Luc to play something cheerful while he opened it. For once Luc did not take a request.": [
+    0,
+    665040,
+    91440,
+    217746,
+    "cedcf9b3b5798a08a2"
+   ],
+   "A loud sound in the music room can come from a very long way off.": [
+    0,
+    756480,
+    38400,
+    90623,
+    "34302088e25de84a88"
+   ],
+   "Then why did you leave the door locked?": [
+    0,
+    794880,
+    18000,
+    41978,
+    "0e886eb8df8c6b1735"
+   ],
+   "I was nowhere near that bell.": [
+    0,
+    812880,
+    13920,
+    31955,
+    "99bbcddbf5754baaca"
+   ],
+   "The piano can play without me.": [
+    0,
+    826800,
+    15840,
+    36322,
+    "fe2843f87803c71048"
+   ],
+   "A good ear. What did you hear?": [
+    0,
+    842640,
+    14400,
+    32880,
+    "ab19862726631a2ba1"
+   ],
+   "I couldn’t put you anywhere with certainty.": [
+    0,
+    857040,
+    19680,
+    46004,
+    "4fbebf78a4d4148a50"
+   ],
+   "I saw him in the library. I didn’t see how it happened.": [
+    0,
+    876720,
+    29520,
+    69407,
+    "9c8165d5dc106254e9"
+   ],
+   "I was told. I wasn’t there to see it.": [
+    0,
+    906240,
+    18000,
+    41481,
+    "9d612f9b77febabd57"
+   ],
+   "I haven’t an account from you yet.": [
+    0,
+    924240,
+    16080,
+    37404,
+    "46a4869786414aa82e"
+   ],
+   "What exactly are you suggesting?": [
+    0,
+    940320,
+    15840,
+    36811,
+    "38186e0d27ab8db4df"
+   ],
+   "I wasn’t with them. Try asking them directly.": [
+    0,
+    956160,
+    24000,
+    55933,
+    "59b6aa148772a03763"
+   ],
+   "A bell, from the library. What’s happened?": [
+    0,
+    980160,
+    20400,
+    47262,
+    "307f22d6abf3135f2e"
+   ],
+   "There’s a gap beside the book. I didn’t see who took the other support.": [
+    0,
+    1000560,
+    35040,
+    82854,
+    "5a9089abc85d57b856"
+   ],
+   "I couldn’t swear to that. Did you see it yourself?": [
+    0,
+    1035600,
+    23280,
+    54693,
+    "961457667ad0ccc1e9"
+   ],
+   "Until the next performance.": [
+    0,
+    1058880,
+    13440,
+    30784,
+    "f899a3eeb198a39354"
+   ],
+   "Try a name, or tell me which moment you mean.": [
+    0,
+    1072320,
+    23280,
+    54493,
+    "a96c5c94f8f20dda51"
+   ],
+   "We’ve played that tune.": [
+    0,
+    1095600,
+    11280,
+    25357,
+    "e01994b8b916bfa0c3"
+   ],
+   "An encore? That was quick.": [
+    0,
+    1106880,
+    14160,
+    32362,
+    "0a40501412fc370a4d"
+   ],
+   "I thought we’d come to the end of that movement.": [
+    0,
+    1121040,
+    20640,
+    47914,
+    "3cb54a8a78029432ff"
+   ],
+   "You have a peculiar idea of a rest.": [
+    0,
+    1141680,
+    18720,
+    43705,
+    "52e607d55ae470ead0"
+   ],
+   "Shall I put your question to music?": [
+    0,
+    1160400,
+    17520,
+    40349,
+    "d73885fcc883965d93"
+   ],
+   "I can still hear the last bar. How absurd.": [
+    0,
+    1177920,
+    23040,
+    54118,
+    "65c8a2c7925de8e9ca"
+   ],
+   "Please don’t ask me to play.": [
+    0,
+    1200960,
+    14400,
+    33353,
+    "39d6186b43a68b9efd"
+   ],
+   "I can’t remember what I was about to say.": [
+    0,
+    1215360,
+    21840,
+    50788,
+    "44b2117c577029d87f"
+   ],
+   "Do we have to stand here?": [
+    0,
+    1237200,
+    12000,
+    27436,
+    "e3efc817bc1d990043"
+   ],
+   "Are you listening for a different ending?": [
+    0,
+    1249200,
+    16800,
+    38782,
+    "5b1a2bdf274a42f384"
+   ],
+   "Who chose the music for tonight?": [
+    0,
+    1266000,
+    16560,
+    38238,
+    "0892248ec76f96bfc9"
+   ],
+   "He hired me. I chose the programme.": [
+    0,
+    1282560,
+    18720,
+    43523,
+    "991afbfd0cf5a7afbd"
+   ],
+   "There was a request. I can’t tell you whose.": [
+    0,
+    1301280,
+    21360,
+    49911,
+    "260444524ea4526076"
+   ],
+   "I never left the keyboard.": [
+    0,
+    1322640,
+    13200,
+    30180,
+    "0e8bd6b39f534b66b4"
+   ],
+   "That’s a variation I haven’t heard.": [
+    0,
+    1335840,
+    18240,
+    42468,
+    "c622ae179044c4c6b7"
+   ],
+   "I can work with that.": [
+    0,
+    1354080,
+    10800,
+    24765,
+    "cb55d5d0266b11e77e"
+   ],
+   "You’ve got my account of the blackout. What else have you heard?": [
+    0,
+    1364880,
+    29760,
+    70000,
+    "3c17dcb0ac2403f0ec"
+   ],
+   "We keep meeting at the worst possible moments.": [
+    0,
+    1394640,
+    24480,
+    57365,
+    "3e88d24a4885331a83"
+   ],
+   "Will you stay a moment?": [
+    0,
+    1419120,
+    11520,
+    25930,
+    "c11532374e0a447e3c"
+   ],
+   "Did you hear someone calling from the library?": [
+    0,
+    1430640,
+    22560,
+    52717,
+    "e0b7604f56aba7f13b"
+   ],
+   "You gave me your word. Now the whole table has seen it.": [
+    0,
+    1453200,
+    27600,
+    64869,
+    "396690f0637e379c9f"
+   ],
+   "I read what you showed me. Keep your voice down.": [
+    0,
+    1480800,
+    25200,
+    58942,
+    "65c74a1e417c2c4b14"
+   ],
+   "You wouldn’t answer me earlier. Why should I answer you now?": [
+    0,
+    1506000,
+    29520,
+    69151,
+    "6988b5880a01466c38"
+   ],
+   "Back already? I thought you wanted a moment alone.": [
+    0,
+    1535520,
+    24720,
+    57677,
+    "03d9e2c4841cde1970"
+   ],
+   "Before we go on, what did you make of my last answer?": [
+    0,
+    1560240,
+    28320,
+    66558,
+    "a979b81a3911b125c6"
+   ],
+   "He’s dead. Is that what you’re telling me?": [
+    0,
+    1588560,
+    17760,
+    41343,
+    "f0b89b86428fed1df1"
+   ],
+   "If you’re looking for the accounts, mind the drawer.": [
+    0,
+    1606320,
+    22080,
+    51775,
+    "f546edb992baeb7df4"
+   ],
+   "Try counting the rests between the notes.": [
+    0,
+    1628400,
+    20160,
+    47029,
+    "d263c532e2ceb0a6ed"
+   ],
+   "They’ve left the seventh place laid.": [
+    0,
+    1648560,
+    17040,
+    39259,
+    "7b0eb082205090375d"
+   ],
+   "I’d rather speak without someone at the door.": [
+    0,
+    1665600,
+    20880,
+    48838,
+    "d7b38c2b9a37663afd"
+   ],
+   "I can’t put a time to it. Ask them yourself.": [
+    0,
+    1686480,
+    23040,
+    54073,
+    "176fecc4bebb2780b3"
+   ],
+   "Which part of my account did you mean?": [
+    0,
+    1709520,
+    18240,
+    42103,
+    "1bb4a72fc6ded0ecf5"
+   ],
+   "Now we’re getting to the refrain.": [
+    0,
+    1727760,
+    14160,
+    32525,
+    "01dd0ad1507d229dbd"
+   ],
+   "We can talk after the others go.": [
+    0,
+    1741920,
+    17280,
+    39890,
+    "0d83e345121962fd4c"
+   ],
+   "There was a bell. What’s happened?": [
+    0,
+    1759200,
+    13680,
+    31341,
+    "6539d0e6996b0f1a39"
+   ],
+   "The stairs. You can ask who came looking.": [
+    0,
+    1772880,
+    19200,
+    44913,
+    "d2e81b00d19e684249"
+   ],
+   "What’s happened? I heard a bell.": [
+    1,
+    0,
+    14640,
+    33704,
+    "13f7fcfc7bb0f7872c"
+   ],
+   "That’s Blackwood’s private drawer. Did he ask you to open it?": [
+    1,
+    14640,
+    30240,
+    71045,
+    "d1a1f7bcf660479f77"
+   ],
+   "That watch in your hand. Where did you get it?": [
+    1,
+    44880,
+    21360,
+    49809,
+    "cae838d9431ff0099b"
+   ],
+   "I saw the paper come apart. What was on it?": [
+    1,
+    66240,
+    23520,
+    55098,
+    "9d1c4b20a3ea78f57b"
+   ],
+   "What did you just put in your pocket?": [
+    1,
+    89760,
+    15840,
+    36446,
+    "2f35ebfbfdaecc7f74"
+   ],
+   "I saw you at the door. How much did you hear?": [
+    1,
+    105600,
+    21360,
+    50000,
+    "00891f336353e5aa1f"
+   ],
+   "Why move that glass?": [
+    1,
+    126960,
+    11040,
+    25311,
+    "082cee821dc119c54f"
+   ],
+   "That’s two rooms now. Are you following me?": [
+    1,
+    138000,
+    22080,
+    51599,
+    "bf815aba37e929025f"
+   ],
+   "Was anyone there who can confirm that?": [
+    1,
+    160080,
+    19680,
+    45636,
+    "fbc10234c4dde99752"
+   ],
+   "Keep my paper off the public board. I’ll tell you what I know. Agreed?": [
+    1,
+    179760,
+    39840,
+    94136,
+    "d6287672248a21ba25"
+   ],
+   "Could we speak in private?": [
+    1,
+    219600,
+    12480,
+    28434,
+    "048f080417190624b8"
+   ],
+   "Can we agree to keep our private papers off the board?": [
+    1,
+    232080,
+    29040,
+    68047,
+    "232d33331a8fb7d6bc"
+   ],
+   "Have you anything you can show me?": [
+    1,
+    261120,
+    15600,
+    35815,
+    "9e7da58d77d82a7796"
+   ],
+   "That’s the second time I’ve seen you together. What are you arranging?": [
+    1,
+    276720,
+    34080,
+    80422,
+    "7d0b3496d1244b7af2"
+   ],
+   "Yes. You have my word.": [
+    1,
+    310800,
+    11520,
+    26352,
+    "ad7fbb20500dd198d0"
+   ],
+   "I can’t promise you that.": [
+    1,
+    322320,
+    12480,
+    28428,
+    "b5126883d6d6a2fcfe"
+   ],
+   "Yes, I saw them there.": [
+    1,
+    334800,
+    11280,
+    25450,
+    "5bef580abc0d7a04a6"
+   ],
+   "No, I didn’t see them.": [
+    1,
+    346080,
+    11280,
+    25576,
+    "68cd2255ff0b9e6a71"
+   ],
+   "I can’t be certain.": [
+    1,
+    357360,
+    10320,
+    23252,
+    "f7a6d543e3f717dfb0"
+   ],
+   "Yes. Between us.": [
+    1,
+    367680,
+    10560,
+    24064,
+    "5f2c1a0e5c338c2dfe"
+   ],
+   "I’d rather have a witness.": [
+    1,
+    378240,
+    11760,
+    26842,
+    "67cb7dd4dd6dc83078"
+   ],
+   "Leave it with me. I’ll keep it between us.": [
+    1,
+    390000,
+    20640,
+    48125,
+    "e8379a03ae5761a96c"
+   ],
+   "Tell me what you know first.": [
+    1,
+    410640,
+    12720,
+    29264,
+    "20e12f452d60c5b0ff"
+   ],
+   "Yes. We were together.": [
+    1,
+    423360,
+    11280,
+    25528,
+    "11ccc80d5c6e09181b"
+   ],
+   "No. I can’t place them there.": [
+    1,
+    434640,
+    13680,
+    31454,
+    "663c3419b75b706984"
+   ],
+   "I remember a voice. I couldn’t say whose.": [
+    1,
+    448320,
+    21360,
+    49947,
+    "42e7d837bc6f423b57"
+   ],
+   "I stand by what I told you.": [
+    1,
+    469680,
+    15120,
+    34578,
+    "e5af50c4c581c3fd70"
+   ],
+   "I was alone. I can’t prove it.": [
+    1,
+    484800,
+    15600,
+    36131,
+    "c9e8a1d57e6fd03337"
+   ],
+   "I was looking for a letter.": [
+    1,
+    500400,
+    12960,
+    29434,
+    "69ff57f87252ce0bc9"
+   ],
+   "I was checking whether it was locked.": [
+    1,
+    513360,
+    16560,
+    38217,
+    "8c18103fa30f541b77"
+   ],
+   "He asked me to.": [
+    1,
+    529920,
+    9840,
+    22334,
+    "a505c081ce878a1334"
+   ],
+   "I tore it. It wasn’t mine to read.": [
+    1,
+    539760,
+    18000,
+    41588,
+    "7f4ee13af307dbbdba"
+   ],
+   "It came apart in my hands.": [
+    1,
+    557760,
+    14400,
+    32857,
+    "b8d1efe91afab4b0c6"
+   ],
+   "It was by the desk.": [
+    1,
+    572160,
+    10560,
+    23910,
+    "90068666db499f7187"
+   ],
+   "I’m keeping it safe.": [
+    1,
+    582720,
+    11040,
+    24921,
+    "dd11d790d3edcc7a4e"
+   ],
+   "He gave it to me.": [
+    1,
+    593760,
+    10560,
+    23695,
+    "c752d8496b699a5348"
+   ],
+   "A private letter.": [
+    1,
+    604320,
+    9840,
+    22031,
+    "921eaf777fb79c759a"
+   ],
+   "Just my own things.": [
+    1,
+    614160,
+    11280,
+    25880,
+    "8e993e8ca74e9703d2"
+   ],
+   "Enough to have questions.": [
+    1,
+    625440,
+    13440,
+    30533,
+    "0ef5f373b60c0fc4ae"
+   ],
+   "I was waiting to knock.": [
+    1,
+    638880,
+    12240,
+    27996,
+    "49415ebaed54140862"
+   ],
+   "I wanted to see the rim.": [
+    1,
+    651120,
+    12000,
+    27115,
+    "fc2cdffe75b4504769"
+   ],
+   "Someone asked me for it.": [
+    1,
+    663120,
+    12960,
+    29502,
+    "520f805f3aff333df0"
+   ],
+   "We seem to be looking for the same thing.": [
+    1,
+    676080,
+    18240,
+    42574,
+    "b1a327d250549f3555"
+   ],
+   "I wanted a word with you alone.": [
+    1,
+    694320,
+    15120,
+    34774,
+    "3c6bfa3f58fd28eed3"
+   ],
+   "We exchanged papers.": [
+    1,
+    709440,
+    13440,
+    30867,
+    "cf9dd6f544ddcf22ae"
+   ],
+   "It concerns neither you nor this inquiry.": [
+    1,
+    722880,
+    20640,
+    47821,
+    "5c26a57614fd884f8c"
+   ],
+   "Show the table your proof.": [
+    1,
+    743520,
+    12720,
+    29271,
+    "b4d37a7a50ad144b75"
+   ],
+   "Why do you want to know?": [
+    1,
+    756240,
+    11040,
+    24945,
+    "35e5da8c0e61a8458c"
+   ],
+   "I’m not answering that.": [
+    1,
+    767280,
+    11760,
+    27070,
+    "e095cec138ec55683f"
+   ],
+   "They’ve moved away.": [
+    1,
+    779040,
+    9840,
+    22133,
+    "8f604f046138f82648"
+   ],
+   "Was there anyone with you? A name, if you please.": [
+    1,
+    788880,
+    25680,
+    60441,
+    "2fc3e7b740c3d71953"
+   ],
+   "Did you see them yourself?": [
+    1,
+    814560,
+    12480,
+    28403,
+    "8783902f0452256993"
+   ],
+   "Which room were you in when the lights failed?": [
+    1,
+    827040,
+    19680,
+    45630,
+    "9ca2a0d55fb0bb0ad2"
+   ],
+   "Then we haven’t an agreement.": [
+    1,
+    846720,
+    13680,
+    31680,
+    "d14b90a0377a994642"
+   ],
+   "You gave me two rooms for the same minute.": [
+    1,
+    860400,
+    20160,
+    46905,
+    "13aa7a92a986b8c733"
+   ],
+   "But I could see you when the light failed.": [
+    1,
+    880560,
+    18960,
+    43805,
+    "59495e4213aa5ea900"
+   ],
+   "Yes. I remember seeing you.": [
+    1,
+    899520,
+    14640,
+    33564,
+    "c1ee6832a5fe945c94"
+   ],
+   "A solo, then.": [
+    1,
+    914160,
+    9120,
+    20429,
+    "3b99e2b507793849b4"
+   ],
+   "Let me read both sides before I say anything else.": [
+    1,
+    923280,
+    27600,
+    64644,
+    "68d067ed0d03850451"
+   ],
+   "Then keep it safe. I’ll put in a word for you.": [
+    1,
+    950880,
+    23280,
+    54690,
+    "fa3002bf08f39c7106"
+   ],
+   "Thank you. I’ll tell them what you said.": [
+    1,
+    974160,
+    17760,
+    41429,
+    "f3f2147f9f499900a9"
+   ],
+   "They can answer for themselves.": [
+    1,
+    991920,
+    14640,
+    33535,
+    "de281ec21929ee6f61"
+   ],
+   "That is my account. You can ask the others.": [
+    1,
+    1006560,
+    22080,
+    51474,
+    "56801cc44ae1201271"
+   ],
+   "Because I’m going to have to answer the same question.": [
+    1,
+    1028640,
+    27120,
+    63689,
+    "703056207df1aba784"
+   ],
+   "Then I’ll put both accounts before the table.": [
+    1,
+    1055760,
+    22320,
+    52211,
+    "03f933cb89b81f305b"
+   ],
+   "No. I was somewhere else.": [
+    1,
+    1078080,
+    12000,
+    27110,
+    "2f33947c2a4ee481c3"
+   ],
+   "I couldn’t swear to it.": [
+    1,
+    1090080,
+    11280,
+    25614,
+    "af499e421528cb8c1b"
+   ],
+   "It’s Gideon. He’s dead. They found him in the library.": [
+    1,
+    1101360,
+    28800,
+    67400,
+    "c84acfdd96b19fa5ea"
+   ],
+   "Vera… would you like me to stay?": [
+    1,
+    1130160,
+    15120,
+    35016,
+    "04148538e2991c6117"
+   ],
+   "I know them. Don’t turn that into a charge.": [
+    1,
+    1145280,
+    21360,
+    50038,
+    "5726e8920ae1ffc40d"
+   ],
+   "When did they tell you that?": [
+    1,
+    1166640,
+    12480,
+    28541,
+    "d01146c5ecde620e89"
+   ],
+   "Give me a minute. I want to see the back.": [
+    1,
+    1179120,
+    19440,
+    45032,
+    "2985df7862cf33a4ba"
+   ],
+   "Did the music stop before the lights went?": [
+    1,
+    1198560,
+    21120,
+    49266,
+    "899d25c8618c19ec54"
+   ],
+   "Gideon is dead. In the library.": [
+    1,
+    1219680,
+    18480,
+    43027,
+    "b742dcb2d3820a755b"
+   ],
+   "They’re already speaking with someone.": [
+    1,
+    1238160,
+    15360,
+    35657,
+    "b15fcbce528dd037e5"
+   ],
+   "What did you hear?": [
+    1,
+    1253520,
+    8400,
+    18834,
+    "6a8aaa15673d9149e2"
+   ],
+   "I can speak for myself.": [
+    1,
+    1261920,
+    12480,
+    28665,
+    "ac45806c3b15375546"
+   ],
+   "Whose account is that?": [
+    1,
+    1274400,
+    11520,
+    26278,
+    "5abe9c5c2d0a3982bc"
+   ],
+   "Then go on. I’m listening.": [
+    1,
+    1285920,
+    14640,
+    33479,
+    "a7e4b61d08a5ea38f6"
+   ],
+   "It’s Gideon. He’s dead. In the library.": [
+    1,
+    1300560,
+    21840,
+    51202,
+    "e0670e8a0e1bf41f15"
+   ],
+   "Do you need a moment? I can stay.": [
+    1,
+    1322400,
+    16800,
+    39152,
+    "d02e837f06f1474f99"
+   ],
+   "About this room. What have you noticed?": [
+    1,
+    1339200,
+    17520,
+    40636,
+    "0ff69c153c5bf2854b"
+   ],
+   "Could you go over that again?": [
+    1,
+    1356720,
+    13200,
+    30270,
+    "68420216a3cfe41295"
+   ],
+   "I think you’re holding something back.": [
+    1,
+    1369920,
+    15840,
+    36808,
+    "79de0244e788f8b5ca"
+   ],
+   "Where were you when the lamps went out?": [
+    1,
+    1385760,
+    15840,
+    36747,
+    "baf535a13efcde5f75"
+   ],
+   "What are you leaving out?": [
+    1,
+    1401600,
+    10800,
+    24651,
+    "4a64c583aeece08951"
+   ],
+   "What would you trade?": [
+    1,
+    1412400,
+    9360,
+    21243,
+    "e48e104fa27da4025c"
+   ],
+   "Can you show me something?": [
+    1,
+    1421760,
+    12000,
+    27135,
+    "d7f7620d4f97f1b39c"
+   ],
+   "Will you sign it?": [
+    1,
+    1433760,
+    8880,
+    20148,
+    "0f07f904e058090f1f"
+   ],
+   "I may have read the line above it.": [
+    1,
+    1442640,
+    14400,
+    33394,
+    "771718eada1d4fb078"
+   ],
+   "Yes. That’s the one I saw.": [
+    1,
+    1457040,
+    13920,
+    32207,
+    "837af9fa72003b9350"
+   ],
+   "That belongs to someone else. You’ll have to ask them.": [
+    1,
+    1470960,
+    25440,
+    59517,
+    "3ac14539a3980611a4"
+   ],
+   "You have everything I can show you.": [
+    1,
+    1496400,
+    17040,
+    39239,
+    "a354c806727310d59a"
+   ],
+   "Read it quickly. I may need to deny this conversation.": [
+    1,
+    1513440,
+    29760,
+    69720,
+    "f80b395eed2291e742"
+   ],
+   "Show me a document in good faith first.": [
+    1,
+    1543200,
+    21360,
+    49656,
+    "ffcef37b0f6e524e87"
+   ],
+   "Agreed. There’s my signature. Remember your end of the bargain.": [
+    1,
+    1564560,
+    34560,
+    81449,
+    "22df353210c5e934c2"
+   ],
+   "A beautiful evening, wouldn't you say? Well, apart from the murder.": [
+    1,
+    1599120,
+    34800,
+    82024,
+    "a00db053184f6d4ac2"
+   ],
+   "They want an encore!": [
+    1,
+    1633920,
+    11040,
+    24960,
+    "5a3fc1a539935eb165"
+   ],
+   "How kind. A piano with only six dead keys.": [
+    1,
+    1644960,
+    25680,
+    60453,
+    "3dc83640d2210c999e"
+   ],
+   "I usually know the next note.": [
+    1,
+    1670640,
+    15600,
+    36161,
+    "6252f5f3f0d98f77e3"
+   ],
+   "The curtains! They are catching fire!": [
+    1,
+    1686240,
+    17760,
+    41081,
+    "12d4dd0d346a574586"
+   ],
+   "You never heard the piano?": [
+    1,
+    1704000,
+    13200,
+    30108,
+    "3ee9048dcb1778505f"
+   ],
+   "Only the wind. Thank heaven.": [
+    1,
+    1717200,
+    15600,
+    36166,
+    "98c39f8c07d738a991"
+   ],
+   "My hands have given up.": [
+    1,
+    1732800,
+    12240,
+    28201,
+    "7cffcdfc2afaed7e75"
+   ],
+   "I wrote this one for you.": [
+    1,
+    1745040,
+    12000,
+    27170,
+    "c4f47c0f8845c47ff5"
+   ],
+   "I was at the piano. Ask anyone. They could all hear me playing.": [
+    1,
+    1757040,
+    33360,
+    78562,
+    "3f4ad7ff2e16ecb219"
+   ],
+   "That’s a variation I haven’t heard. What is it this time?": [
+    2,
+    0,
+    30240,
+    71273,
+    "2623495b64101a6deb"
+   ],
+   "That’s a variation I haven’t heard. You have my answer.": [
+    2,
+    30240,
+    29280,
+    68564,
+    "71e240cc1148430a22"
+   ],
+   "Are you listening for a different ending? I have nothing to add.": [
+    2,
+    59520,
+    32160,
+    75666,
+    "f451baf869ab404947"
+   ],
+   "Are you listening for a different ending? The stairs. You can ask who came looking.": [
+    2,
+    91680,
+    42000,
+    99624,
+    "79164cac1586083a33"
+   ],
+   "I have questions about the interval between the bells.": [
+    2,
+    133680,
+    27360,
+    64188,
+    "8c030f92f3440b0178"
+   ],
+   "You wouldn’t give me a straight answer.": [
+    2,
+    161040,
+    16320,
+    37946,
+    "6d818ae2a76ab535dc"
+   ],
+   "Who told you to come?": [
+    2,
+    177360,
+    11040,
+    24880,
+    "7d9f06e9bf40f80127"
+   ],
+   "Do you read the Gazette?": [
+    2,
+    188400,
+    11520,
+    25939,
+    "ea2d6fb911e04e19db"
+   ],
+   "How often does a piano need tuning?": [
+    2,
+    199920,
+    19200,
+    44670,
+    "5ff66485f114edc176"
+   ],
+   "What went on that ribbon?": [
+    2,
+    219120,
+    11520,
+    26452,
+    "91fcedc403a4ddf794"
+   ],
+   "Can the piano play itself?": [
+    2,
+    230640,
+    14640,
+    33682,
+    "5cd00d113e644be52b"
+   ],
+   "Have you sent any mail lately?": [
+    2,
+    245280,
+    15600,
+    35876,
+    "693ab7f9e8503381e4"
+   ],
+   "Come in.": [
+    2,
+    260880,
+    6480,
+    13915,
+    "cca8510e32572176f4"
+   ],
+   "I could make out a moth on the carbon.": [
+    2,
+    267360,
+    18000,
+    41866,
+    "2d0187027ea8f74e70"
+   ],
+   "I could make out a rose on the carbon.": [
+    2,
+    285360,
+    18480,
+    42931,
+    "133264a04f59e2a7a5"
+   ],
+   "I could make out a key on the carbon.": [
+    2,
+    303840,
+    17280,
+    40063,
+    "406dee0a3bc2470602"
+   ],
+   "I read the paper at the piano. The last line said Gallery.": [
+    2,
+    321120,
+    35280,
+    83082,
+    "87b6ff67bffe9fc1c8"
+   ],
+   "I read the paper at the piano. The last line said Pantry.": [
+    2,
+    356400,
+    34560,
+    81264,
+    "efdfd8aefc7c339a77"
+   ],
+   "I remember a notch in the slip from the pantry.": [
+    2,
+    390960,
+    22560,
+    52956,
+    "abb6073105870ce8fe"
+   ],
+   "I remember a notch in the slip from the gallery.": [
+    2,
+    413520,
+    23040,
+    53626,
+    "9e48a44900ad4696b8"
+   ],
+   "I remember a hole in the slip from the pantry.": [
+    2,
+    436560,
+    22560,
+    52925,
+    "4d8a278388794d8acb"
+   ],
+   "I remember a hole in the slip from the gallery.": [
+    2,
+    459120,
+    22080,
+    51347,
+    "0758f8510c485664a9"
+   ],
+   "… you leave the door locked?": [
+    2,
+    481200,
+    13200,
+    29991,
+    "ad45ab7f30f606dfc8"
+   ],
+   "… the tickets. Both of them.": [
+    2,
+    494400,
+    13440,
+    30710,
+    "be10747a6f86c6e05c"
+   ],
+   "… was nowhere near that bell.": [
+    2,
+    507840,
+    14160,
+    32296,
+    "22401418428ae438ee"
+   ],
+   "… piano can play without me.": [
+    2,
+    522000,
+    14880,
+    34550,
+    "008d5ac70938a259c7"
+   ],
+   "I’m here in the dining room. Why do you ask?": [
+    2,
+    536880,
+    22320,
+    51958,
+    "50c16f7371af0c750f"
+   ],
+   "I’m here in the library. Why do you ask?": [
+    2,
+    559200,
+    20160,
+    47153,
+    "6e2b2230dea2851aff"
+   ],
+   "I was in the library.": [
+    2,
+    579360,
+    11040,
+    25320,
+    "f250c7b8011bb85321"
+   ],
+   "The library. Very well.": [
+    2,
+    590400,
+    13440,
+    30634,
+    "30e6f21936710d2e76"
+   ],
+   "The dining room. Very well.": [
+    2,
+    603840,
+    14880,
+    34529,
+    "86938377568762549f"
+   ],
+   "I was in the dining room.": [
+    2,
+    618720,
+    12480,
+    28586,
+    "0f208ec15b7ef35e29"
+   ]
+  }
+ },
+ "5": {
+  "profile": {
+   "characterId": "nell_pike",
+   "characterName": "Nell Pike",
+   "voiceId": "bf_alice",
+   "speed": 1.01,
+   "locked": false,
+   "pronunciations": {},
+   "spacing": 110,
+   "intensity": 0.65,
+   "pitchSemitones": 0,
+   "volume": 1,
+   "warmth": 0,
+   "clarity": 0,
+   "projection": 0.7
+  },
+  "files": [
+   "dialogue-5-a87665d18e4845.bin",
+   "dialogue-5-570707dd2a7df5.bin",
+   "dialogue-5-d37c6fdf3d898f.bin"
+  ],
+  "rows": {
+   "Mind the step into the pantry. It comes as a surprise even when you know it’s there.": [
+    0,
+    0,
+    47760,
+    113193,
+    "a4663e17aaa38ff169"
+   ],
+   "Bring me Ada’s tuning book. You may read my private ledger here. The address stays inside this house.": [
+    0,
+    47760,
+    58080,
+    137666,
+    "2d0f07f3ed6f231c4c"
+   ],
+   "The memorial says she drowned. We wrote it that way because the man who hurt her knew how to read.": [
+    0,
+    105840,
+    53280,
+    126193,
+    "cab8b04bff78a642aa"
+   ],
+   "Because a dead woman came for her money on Monday. She brought her daughter. I had six pounds and nowhere safe to put their names.": [
+    0,
+    159120,
+    73680,
+    175294,
+    "70bd2cfc956f2f2c26"
+   ],
+   "I was at the linen press. I know what brass sounds like. The second sound came from a return.": [
+    0,
+    232800,
+    50640,
+    119919,
+    "3cf44e4ab488f77876"
+   ],
+   "Have you tried the post office? I run a kitchen.": [
+    0,
+    283440,
+    26160,
+    61125,
+    "d55f570dea9e05cb40"
+   ],
+   "That’s the first time anybody’s asked.": [
+    0,
+    309600,
+    24000,
+    55958,
+    "96f2ca55e2a86b21c8"
+   ],
+   "Twenty years in his service. That’s longer than some marriages.": [
+    0,
+    333600,
+    36960,
+    87123,
+    "a9d9a7953c49ef2116"
+   ],
+   "I won’t put a rope round anybody’s neck on a guess.": [
+    0,
+    370560,
+    29280,
+    69102,
+    "56963dd5b11d7ffcd6"
+   ],
+   "There are people upstairs who can hear every word.": [
+    0,
+    399840,
+    29280,
+    69005,
+    "ac3663681894cef69b"
+   ],
+   "Was anyone there who can confirm that?": [
+    0,
+    429120,
+    24000,
+    56245,
+    "a8462825aac34861ff"
+   ],
+   "The library. Very well.": [
+    0,
+    453120,
+    17760,
+    41303,
+    "2f428c05f8f752a8c7"
+   ],
+   "I’ll speak to them myself.": [
+    0,
+    470880,
+    18720,
+    43736,
+    "e0e40798f3079dd722"
+   ],
+   "Nell Pike. I run the house. Most days.": [
+    0,
+    489600,
+    24480,
+    57179,
+    "92e1baaf3199e52675"
+   ],
+   "Mind the step, love. It sticks.": [
+    0,
+    514080,
+    19920,
+    46165,
+    "efbd7bd07e20793206"
+   ],
+   "Who’s been at my keys?": [
+    0,
+    534000,
+    16080,
+    36875,
+    "51def6a5ec043ad986"
+   ],
+   "Keep your voice down. The door’s ajar.": [
+    0,
+    550080,
+    23520,
+    54904,
+    "776abf38d80e9e83b9"
+   ],
+   "You leave that girl alone!": [
+    0,
+    573600,
+    17760,
+    41225,
+    "89eaf293a4666e5bd8"
+   ],
+   "Mr Blackwood? Sir? Sir!": [
+    0,
+    591360,
+    18000,
+    41805,
+    "d9447e14679d354987"
+   ],
+   "Help! Somebody! Please, help!": [
+    0,
+    609360,
+    18720,
+    43652,
+    "9fdde0cbc0c63a9cf4"
+   ],
+   "Oh, go on.": [
+    0,
+    628080,
+    12480,
+    28555,
+    "afd8d1d530b37e41bf"
+   ],
+   "I laid his place myself this morning.": [
+    0,
+    640560,
+    24000,
+    56141,
+    "4bee2efa523d42b576"
+   ],
+   "I thought I heard someone in the library. But when I opened the door, there was nobody there.": [
+    0,
+    664560,
+    48720,
+    115536,
+    "19fb537b8d29506891"
+   ],
+   "Mind what you say. We have a journalist.": [
+    0,
+    713280,
+    23040,
+    54061,
+    "91332f88d71825f71a"
+   ],
+   "He was alive when I brought the tea.": [
+    0,
+    736320,
+    20640,
+    47821,
+    "dde7678b3795875ceb"
+   ],
+   "What’s that you’re after, love?": [
+    0,
+    756960,
+    18960,
+    44166,
+    "f03a4305a16fd2faf6"
+   ],
+   "Not a word of this downstairs.": [
+    0,
+    775920,
+    20880,
+    48673,
+    "f79bc3b112ab7b97e0"
+   ],
+   "Where were you when the lights went out?": [
+    0,
+    796800,
+    20400,
+    47660,
+    "42f265a05e4188595b"
+   ],
+   "Hold on. You’ve left something.": [
+    0,
+    817200,
+    18480,
+    42934,
+    "43957506302adeb641"
+   ],
+   "I’ll stay with him.": [
+    0,
+    835680,
+    14160,
+    32481,
+    "6dd71b36dcf17a0919"
+   ],
+   "Shall I bring another bottle, sir?": [
+    0,
+    849840,
+    19200,
+    44867,
+    "6e792852fca4d49038"
+   ],
+   "Help! Somebody, please! Mr. Blackwood isn't breathing!": [
+    0,
+    869040,
+    28320,
+    66803,
+    "2540121c5c4e8dc557"
+   ],
+   "If that's a cash box key, I'm the Queen of Spain.": [
+    0,
+    897360,
+    28560,
+    67060,
+    "3c056cf8bb4bfbd79b"
+   ],
+   "Gideon had written the family’s new address on his cuff. Nell knew he would sell it. She put down the tea tray carefully. Only then did she pick up the brass.": [
+    0,
+    925920,
+    85920,
+    204535,
+    "727d5f6c184b921e30"
+   ],
+   "Have you checked what was in those trays before supper?": [
+    0,
+    1011840,
+    27840,
+    65457,
+    "df77fa244882bae631"
+   ],
+   "Until she’s safe. Write it down as piano tuning.": [
+    0,
+    1039680,
+    30960,
+    72795,
+    "aefebda20d6617d916"
+   ],
+   "The second sound came from a return.": [
+    0,
+    1070640,
+    21120,
+    49332,
+    "d2ea7c0fef934823b5"
+   ],
+   "Half this house carries sound up the stairs. Which door?": [
+    0,
+    1091760,
+    31920,
+    74950,
+    "de553bc8885407c711"
+   ],
+   "I couldn’t put you anywhere with certainty.": [
+    0,
+    1123680,
+    22800,
+    53463,
+    "21d327ba8416162bb1"
+   ],
+   "I saw him in the library. I didn’t see how it happened.": [
+    0,
+    1146480,
+    30480,
+    71558,
+    "85067db6a4ec45d3a6"
+   ],
+   "I was told. I wasn’t there to see it.": [
+    0,
+    1176960,
+    23040,
+    53607,
+    "bb4f50f3e8b1b22c8a"
+   ],
+   "I haven’t an account from you yet.": [
+    0,
+    1200000,
+    20160,
+    47157,
+    "04511195b28f7326f1"
+   ],
+   "What exactly are you suggesting?": [
+    0,
+    1220160,
+    21120,
+    49487,
+    "420246831cba3ee4fe"
+   ],
+   "I wasn’t with them. Try asking them directly.": [
+    0,
+    1241280,
+    28320,
+    66620,
+    "7c1ef881bf581f1348"
+   ],
+   "A bell, from the library. What’s happened?": [
+    0,
+    1269600,
+    23040,
+    54084,
+    "3dc064c8f8ff69eae4"
+   ],
+   "There’s a gap beside the book. I didn’t see who took the other support.": [
+    0,
+    1292640,
+    37440,
+    88186,
+    "eb65911a0bc7c03251"
+   ],
+   "I couldn’t swear to that. Did you see it yourself?": [
+    0,
+    1330080,
+    26640,
+    62627,
+    "00ba1dce34b3f430db"
+   ],
+   "Mind the step.": [
+    0,
+    1356720,
+    12480,
+    28278,
+    "dbc71190ccb41a4ed5"
+   ],
+   "Try a name, or tell me which moment you mean.": [
+    0,
+    1369200,
+    25920,
+    60613,
+    "1380e69d832fd34361"
+   ],
+   "You heard me the first time.": [
+    0,
+    1395120,
+    17280,
+    40029,
+    "61828e9131030e3741"
+   ],
+   "One moment. I’ve still got the silver to see to.": [
+    0,
+    1412400,
+    27840,
+    65129,
+    "8d8e9277cb70c2653d"
+   ],
+   "Did you leave something behind?": [
+    0,
+    1440240,
+    19440,
+    44969,
+    "da3b1d9698cdc85d94"
+   ],
+   "You’ve been looking for me again. What is it?": [
+    0,
+    1459680,
+    24000,
+    56226,
+    "a5e245bcab7b49dfdd"
+   ],
+   "At least stand where I can get past.": [
+    0,
+    1483680,
+    21600,
+    50400,
+    "f138a3c80a57d30b47"
+   ],
+   "I called him twice. He didn’t answer.": [
+    0,
+    1505280,
+    22320,
+    51931,
+    "3a41fab0c655f3e700"
+   ],
+   "Someone should sit with his daughter.": [
+    0,
+    1527600,
+    19680,
+    45886,
+    "cd8072d85a92c795d9"
+   ],
+   "I’ve gone and laid a place for him again.": [
+    0,
+    1547280,
+    24000,
+    55903,
+    "b612385d76638d62d1"
+   ],
+   "I ought to have shut his eyes.": [
+    0,
+    1571280,
+    17760,
+    40923,
+    "670197ef9f2bbd116e"
+   ],
+   "I haven’t forgotten what I told you.": [
+    0,
+    1589040,
+    21600,
+    50619,
+    "a19ff7023ec0bb010a"
+   ],
+   "Who else had the run of the house?": [
+    0,
+    1610640,
+    18960,
+    43874,
+    "5c4e897870e9aa7e7a"
+   ],
+   "I know which doors stick and which ones don’t.": [
+    0,
+    1629600,
+    26400,
+    61948,
+    "8fa478de19d9e755b9"
+   ],
+   "I won’t give you a list of the staff.": [
+    0,
+    1656000,
+    20640,
+    48253,
+    "7408752b81c58f415c"
+   ],
+   "No one ever borrowed my keys.": [
+    0,
+    1676640,
+    22080,
+    51657,
+    "3c752ce752d3417fdd"
+   ],
+   "I’ll remember you said so.": [
+    0,
+    1698720,
+    17280,
+    40071,
+    "a4e599a3950cea0c80"
+   ],
+   "Between ourselves, then.": [
+    0,
+    1716000,
+    17520,
+    40616,
+    "e491bda64a5a1bea29"
+   ],
+   "You’ve got my account of the blackout. What else have you heard?": [
+    0,
+    1733520,
+    31200,
+    73415,
+    "cd7d4dba75f8d6add4"
+   ],
+   "We keep meeting at the worst possible moments.": [
+    0,
+    1764720,
+    25680,
+    59992,
+    "7afcbf1ea9c64e6f34"
+   ],
+   "I’ve made tea. There’s enough for two.": [
+    1,
+    0,
+    21600,
+    50563,
+    "afb26f552825460e6a"
+   ],
+   "Did you hear someone calling from the library?": [
+    1,
+    21600,
+    25680,
+    60181,
+    "307bc1c35af03e6091"
+   ],
+   "You gave me your word. Now the whole table has seen it.": [
+    1,
+    47280,
+    30480,
+    71948,
+    "a8b36501d389a538ee"
+   ],
+   "I read what you showed me. Keep your voice down.": [
+    1,
+    77760,
+    26400,
+    62104,
+    "ebc8ef130714311cdd"
+   ],
+   "You wouldn’t answer me earlier. Why should I answer you now?": [
+    1,
+    104160,
+    29040,
+    68304,
+    "7ccf5c9da184e7d942"
+   ],
+   "Back already? I thought you wanted a moment alone.": [
+    1,
+    133200,
+    26160,
+    61440,
+    "963bfca8b74e9240e7"
+   ],
+   "Before we go on, what did you make of my last answer?": [
+    1,
+    159360,
+    28320,
+    66680,
+    "bcf523f20ba8481337"
+   ],
+   "He’s dead. Is that what you’re telling me?": [
+    1,
+    187680,
+    22560,
+    52559,
+    "59bc8f9a22ed1429a9"
+   ],
+   "If you’re looking for the accounts, mind the drawer.": [
+    1,
+    210240,
+    24960,
+    58371,
+    "2232c4d74c665f4104"
+   ],
+   "Try counting the rests between the notes.": [
+    1,
+    235200,
+    24480,
+    57427,
+    "e47698a2d5c0068716"
+   ],
+   "They’ve left the seventh place laid.": [
+    1,
+    259680,
+    21120,
+    49516,
+    "676347c9b620a069b4"
+   ],
+   "I’d rather speak without someone at the door.": [
+    1,
+    280800,
+    24960,
+    58425,
+    "c8726437208155b14d"
+   ],
+   "I can’t put a time to it. Ask them yourself.": [
+    1,
+    305760,
+    27120,
+    63475,
+    "d589434b9f009338ba"
+   ],
+   "Which part of my account did you mean?": [
+    1,
+    332880,
+    21360,
+    49905,
+    "780bd1fbd70474602c"
+   ],
+   "You might ask who had the keys.": [
+    1,
+    354240,
+    18960,
+    44032,
+    "4f02eeb76b501462d6"
+   ],
+   "I won’t discuss the household at this table.": [
+    1,
+    373200,
+    24720,
+    58162,
+    "f67e78673c7a2f1e20"
+   ],
+   "There was a bell. What’s happened?": [
+    1,
+    397920,
+    18720,
+    43644,
+    "65cf86a00239e4c5f8"
+   ],
+   "I know that bell better than you do.": [
+    1,
+    416640,
+    22080,
+    51290,
+    "bab2eaae6253180728"
+   ],
+   "What’s happened? I heard a bell.": [
+    1,
+    438720,
+    19440,
+    44993,
+    "d180e89046203fd18c"
+   ],
+   "That’s Blackwood’s private drawer. Did he ask you to open it?": [
+    1,
+    458160,
+    31680,
+    74363,
+    "783fd44117650ce007"
+   ],
+   "That watch in your hand. Where did you get it?": [
+    1,
+    489840,
+    25920,
+    60542,
+    "8e71e9f13cf3e02db1"
+   ],
+   "I saw the paper come apart. What was on it?": [
+    1,
+    515760,
+    26880,
+    62878,
+    "e199f8f822828d5475"
+   ],
+   "What did you just put in your pocket?": [
+    1,
+    542640,
+    20640,
+    47954,
+    "e8cd74352768eac75e"
+   ],
+   "I saw you at the door. How much did you hear?": [
+    1,
+    563280,
+    24240,
+    57015,
+    "8a0b4659ed4ff2ac42"
+   ],
+   "Why move that glass?": [
+    1,
+    587520,
+    15360,
+    35671,
+    "40950845ad33c6cd25"
+   ],
+   "That’s two rooms now. Are you following me?": [
+    1,
+    602880,
+    24000,
+    55893,
+    "92f9486140df59b856"
+   ],
+   "Keep my paper off the public board. I’ll tell you what I know. Agreed?": [
+    1,
+    626880,
+    38880,
+    92058,
+    "1483bdfe61537c7022"
+   ],
+   "Could we speak in private?": [
+    1,
+    665760,
+    16800,
+    38949,
+    "9191440302104741e4"
+   ],
+   "Can we agree to keep our private papers off the board?": [
+    1,
+    682560,
+    30000,
+    70816,
+    "1b47857622cc464910"
+   ],
+   "Have you anything you can show me?": [
+    1,
+    712560,
+    20160,
+    46978,
+    "6d695d73d2bde1a3e4"
+   ],
+   "That’s the second time I’ve seen you together. What are you arranging?": [
+    1,
+    732720,
+    34320,
+    81004,
+    "5c621206400f2a4cad"
+   ],
+   "Yes. You have my word.": [
+    1,
+    767040,
+    16560,
+    38539,
+    "095c6f3a38a9df7029"
+   ],
+   "I can’t promise you that.": [
+    1,
+    783600,
+    16320,
+    37645,
+    "471bb3589add1387ae"
+   ],
+   "Yes, I saw them there.": [
+    1,
+    799920,
+    16560,
+    38047,
+    "23abef64418a32dd25"
+   ],
+   "No, I didn’t see them.": [
+    1,
+    816480,
+    16080,
+    37344,
+    "3d603d1bc5295dc52a"
+   ],
+   "I can’t be certain.": [
+    1,
+    832560,
+    14640,
+    33715,
+    "0b43f2198e3ff3d55b"
+   ],
+   "Yes. Between us.": [
+    1,
+    847200,
+    14400,
+    33223,
+    "8d9015a83a3ccf584c"
+   ],
+   "I’d rather have a witness.": [
+    1,
+    861600,
+    16560,
+    38582,
+    "77ecdda262f73e41d0"
+   ],
+   "Leave it with me. I’ll keep it between us.": [
+    1,
+    878160,
+    22320,
+    51853,
+    "1ca8c3e829fa8391de"
+   ],
+   "Tell me what you know first.": [
+    1,
+    900480,
+    16800,
+    39084,
+    "162fb0aa745a2595df"
+   ],
+   "Yes. We were together.": [
+    1,
+    917280,
+    14400,
+    32967,
+    "f44fe4fbad8e37c690"
+   ],
+   "No. I can’t place them there.": [
+    1,
+    931680,
+    18720,
+    43553,
+    "e87fdb971811d721e8"
+   ],
+   "I remember a voice. I couldn’t say whose.": [
+    1,
+    950400,
+    24000,
+    56055,
+    "829d57c872945cf5d1"
+   ],
+   "I stand by what I told you.": [
+    1,
+    974400,
+    18720,
+    43644,
+    "acbd46f05ec47bce17"
+   ],
+   "I was alone. I can’t prove it.": [
+    1,
+    993120,
+    19680,
+    46064,
+    "0c78b06cc576d861ac"
+   ],
+   "I was looking for a letter.": [
+    1,
+    1012800,
+    16560,
+    38173,
+    "5292411a17eb673cd8"
+   ],
+   "I was checking whether it was locked.": [
+    1,
+    1029360,
+    20640,
+    47862,
+    "b578b8b4b054ada2c8"
+   ],
+   "He asked me to.": [
+    1,
+    1050000,
+    14400,
+    33043,
+    "db8a90ae0bc96707bd"
+   ],
+   "I tore it. It wasn’t mine to read.": [
+    1,
+    1064400,
+    22560,
+    52429,
+    "eb17839032d95ba109"
+   ],
+   "It came apart in my hands.": [
+    1,
+    1086960,
+    18480,
+    43109,
+    "85347122af3d757e20"
+   ],
+   "It was by the desk.": [
+    1,
+    1105440,
+    15120,
+    34896,
+    "a051e70d046e037709"
+   ],
+   "I’m keeping it safe.": [
+    1,
+    1120560,
+    15360,
+    35287,
+    "6344601c1913c02de8"
+   ],
+   "He gave it to me.": [
+    1,
+    1135920,
+    15360,
+    35487,
+    "9457c6e056f0734ab3"
+   ],
+   "A private letter.": [
+    1,
+    1151280,
+    13680,
+    31268,
+    "74bbfbb8ecbe6f5523"
+   ],
+   "Just my own things.": [
+    1,
+    1164960,
+    15360,
+    35163,
+    "7ccd07494669fd2040"
+   ],
+   "Enough to have questions.": [
+    1,
+    1180320,
+    16560,
+    38337,
+    "caf7393f3625aaef62"
+   ],
+   "I was waiting to knock.": [
+    1,
+    1196880,
+    16560,
+    38407,
+    "e9e062161f40b3fd19"
+   ],
+   "I wanted to see the rim.": [
+    1,
+    1213440,
+    16080,
+    37324,
+    "4e983d0090498c5d85"
+   ],
+   "Someone asked me for it.": [
+    1,
+    1229520,
+    18000,
+    41963,
+    "2eb39b9d00046bb3ba"
+   ],
+   "We seem to be looking for the same thing.": [
+    1,
+    1247520,
+    22080,
+    51708,
+    "f9e27d53e032542d9c"
+   ],
+   "I wanted a word with you alone.": [
+    1,
+    1269600,
+    19920,
+    46089,
+    "0f60a816c1c35d3a68"
+   ],
+   "We exchanged papers.": [
+    1,
+    1289520,
+    18000,
+    41742,
+    "6659c57923a9cf2ba3"
+   ],
+   "It concerns neither you nor this inquiry.": [
+    1,
+    1307520,
+    26160,
+    61500,
+    "9a8b639ff694f28a8a"
+   ],
+   "Show the table your proof.": [
+    1,
+    1333680,
+    18000,
+    41751,
+    "2c4e116f24fcc1487b"
+   ],
+   "Why do you want to know?": [
+    1,
+    1351680,
+    14400,
+    33407,
+    "1291f3e00e10f672da"
+   ],
+   "I’m not answering that.": [
+    1,
+    1366080,
+    16800,
+    38838,
+    "20e7eab85bee28b9ac"
+   ],
+   "They’ve moved away.": [
+    1,
+    1382880,
+    14160,
+    32683,
+    "d3e912ac12a89ad6f0"
+   ],
+   "Was there anyone with you? A name, if you please.": [
+    1,
+    1397040,
+    30240,
+    70961,
+    "7d91fee574a08750e7"
+   ],
+   "Did you see them yourself?": [
+    1,
+    1427280,
+    17040,
+    39256,
+    "ab5b2c709631214355"
+   ],
+   "Which room were you in when the lights failed?": [
+    1,
+    1444320,
+    23040,
+    54120,
+    "d13924d286c4cded60"
+   ],
+   "Then we haven’t an agreement.": [
+    1,
+    1467360,
+    17520,
+    40889,
+    "19969c4149e0ba2436"
+   ],
+   "You gave me two rooms for the same minute.": [
+    1,
+    1484880,
+    23760,
+    55582,
+    "25c53902fcdccebeb6"
+   ],
+   "But I could see you when the light failed.": [
+    1,
+    1508640,
+    22080,
+    51339,
+    "944f3c9f408f33ed0f"
+   ],
+   "Yes. I remember seeing you.": [
+    1,
+    1530720,
+    18480,
+    42653,
+    "946da952cef099c2ba"
+   ],
+   "I see.": [
+    1,
+    1549200,
+    10320,
+    23138,
+    "6da86907298b3d86a4"
+   ],
+   "Let me read both sides before I say anything else.": [
+    1,
+    1559520,
+    30720,
+    72386,
+    "3c88127512136c8d9a"
+   ],
+   "Then keep it safe. I’ll put in a word for you.": [
+    1,
+    1590240,
+    25440,
+    59424,
+    "29981f82516b6c00f2"
+   ],
+   "Thank you. I’ll tell them what you said.": [
+    1,
+    1615680,
+    21360,
+    49823,
+    "3d66ec3e64b40d2ad5"
+   ],
+   "They can answer for themselves.": [
+    1,
+    1637040,
+    19440,
+    45299,
+    "e0c8fadefa28b74891"
+   ],
+   "That is my account. You can ask the others.": [
+    1,
+    1656480,
+    25200,
+    58990,
+    "3e0b1126d0e5fe61a2"
+   ],
+   "Because I’m going to have to answer the same question.": [
+    1,
+    1681680,
+    29280,
+    69027,
+    "cfdc33965a65d16a08"
+   ],
+   "Then I’ll put both accounts before the table.": [
+    1,
+    1710960,
+    26400,
+    61682,
+    "2431b8dc84d73db4bf"
+   ],
+   "No. I was somewhere else.": [
+    1,
+    1737360,
+    17520,
+    40462,
+    "ee00770df78ed7340b"
+   ],
+   "I couldn’t swear to it.": [
+    1,
+    1754880,
+    16560,
+    38426,
+    "32bd39098e46930010"
+   ],
+   "It’s Gideon. He’s dead. They found him in the library.": [
+    2,
+    0,
+    29280,
+    68750,
+    "f2b851a14305fadaf0"
+   ],
+   "Vera… would you like me to stay?": [
+    2,
+    29280,
+    19200,
+    44421,
+    "c64ef8e12e7751a8be"
+   ],
+   "I know them. Don’t turn that into a charge.": [
+    2,
+    48480,
+    24240,
+    57001,
+    "14b67b55565c85e221"
+   ],
+   "When did they tell you that?": [
+    2,
+    72720,
+    16320,
+    37604,
+    "974b9f90fd4d391590"
+   ],
+   "Give me a minute. I want to see the back.": [
+    2,
+    89040,
+    21600,
+    50413,
+    "7a7331a272756a836a"
+   ],
+   "Who else was in the passage?": [
+    2,
+    110640,
+    18240,
+    42381,
+    "c6ac4f2fe343a6d3db"
+   ],
+   "Gideon is dead. In the library.": [
+    2,
+    128880,
+    22080,
+    51629,
+    "8569acc2673f7d44d9"
+   ],
+   "They’re already speaking with someone.": [
+    2,
+    150960,
+    19680,
+    45908,
+    "84160884ff749c4a64"
+   ],
+   "What did you hear?": [
+    2,
+    170640,
+    12960,
+    29671,
+    "8c119a9f0eb535909f"
+   ],
+   "I can speak for myself.": [
+    2,
+    183600,
+    17760,
+    41077,
+    "1b46e3f1e66b08f9ed"
+   ],
+   "Whose account is that?": [
+    2,
+    201360,
+    16800,
+    39123,
+    "d5b69cca183e8d2791"
+   ],
+   "Then go on. I’m listening.": [
+    2,
+    218160,
+    18240,
+    42122,
+    "f9aab67545a07bcbfa"
+   ],
+   "It’s Gideon. He’s dead. In the library.": [
+    2,
+    236400,
+    24000,
+    56399,
+    "55f6f9f1a978590b42"
+   ],
+   "Do you need a moment? I can stay.": [
+    2,
+    260400,
+    20880,
+    48442,
+    "70c1609ea16c56338c"
+   ],
+   "About this room. What have you noticed?": [
+    2,
+    281280,
+    21120,
+    49142,
+    "362b958ac592e21c5c"
+   ],
+   "Could you go over that again?": [
+    2,
+    302400,
+    17520,
+    40671,
+    "b6f32d7b1e34ed4de7"
+   ],
+   "I think you’re holding something back.": [
+    2,
+    319920,
+    20160,
+    46854,
+    "935ff94e1969a72663"
+   ],
+   "Where were you when the lamps went out?": [
+    2,
+    340080,
+    20400,
+    47347,
+    "de1b4c7f2d8b3aa301"
+   ],
+   "What are you leaving out?": [
+    2,
+    360480,
+    13440,
+    31013,
+    "9f9ce36eb57010efdc"
+   ],
+   "What would you trade?": [
+    2,
+    373920,
+    14160,
+    32367,
+    "b05a6959d54c426ffd"
+   ],
+   "Can you show me something?": [
+    2,
+    388080,
+    15840,
+    36711,
+    "bdb0df778395817e7a"
+   ],
+   "Will you sign it?": [
+    2,
+    403920,
+    13440,
+    30908,
+    "3df08b59543b6f3192"
+   ],
+   "I had my glasses upstairs.": [
+    2,
+    417360,
+    20160,
+    46927,
+    "20570f51e7f502e937"
+   ],
+   "Yes. That’s the one I saw.": [
+    2,
+    437520,
+    16800,
+    39091,
+    "336a2e55dfd57a1ac3"
+   ],
+   "That belongs to someone else. You’ll have to ask them.": [
+    2,
+    454320,
+    28560,
+    67186,
+    "251ca5fbf0fff6607a"
+   ],
+   "You have everything I can show you.": [
+    2,
+    482880,
+    20880,
+    48685,
+    "204ca939997ada9c15"
+   ],
+   "Read it quickly. I may need to deny this conversation.": [
+    2,
+    503760,
+    32880,
+    77565,
+    "647cb2caf46e8656dd"
+   ],
+   "Show me a document in good faith first.": [
+    2,
+    536640,
+    24960,
+    58428,
+    "07e3b70e1ff58dc131"
+   ],
+   "Agreed. There’s my signature. Remember your end of the bargain.": [
+    2,
+    561600,
+    38640,
+    91037,
+    "a79be05db10f66c78a"
+   ],
+   "I've worked in this house long enough to know when something isn't right.": [
+    2,
+    600240,
+    35760,
+    84628,
+    "e358724bcd8a650c38"
+   ],
+   "There, a proper rise at last.": [
+    2,
+    636000,
+    20400,
+    47804,
+    "95f0832a0b3f98f513"
+   ],
+   "Shall I polish the rain too, sir?": [
+    2,
+    656400,
+    20400,
+    47351,
+    "1f7bf185c4be233a3c"
+   ],
+   "Where have I put that second key?": [
+    2,
+    676800,
+    20880,
+    48752,
+    "ab89fb565c58e43e83"
+   ],
+   "Quickly! Fetch the doctor!": [
+    2,
+    697680,
+    17520,
+    40505,
+    "45f340c091bac0c853"
+   ],
+   "You ate the lot?": [
+    2,
+    715200,
+    12960,
+    29819,
+    "702a9bb656bd4ee589"
+   ],
+   "There now. He is breathing.": [
+    2,
+    728160,
+    17040,
+    39686,
+    "c65e87c84312801f25"
+   ],
+   "Let the silver wait till morning.": [
+    2,
+    745200,
+    20400,
+    47644,
+    "4b14e3160a6b967e18"
+   ],
+   "I saved you a place by the fire.": [
+    2,
+    765600,
+    20400,
+    47800,
+    "e4d5a2cea237f0a609"
+   ],
+   "I will see to it, miss.": [
+    2,
+    786000,
+    16320,
+    37498,
+    "53f29727058b96e350"
+   ],
+   "I’ll remember you said so. What is it this time?": [
+    2,
+    802320,
+    27600,
+    64541,
+    "848c57f704a98e6767"
+   ],
+   "I’ll remember you said so. You have my answer.": [
+    2,
+    829920,
+    26160,
+    61490,
+    "aa50ffb25189290d13"
+   ],
+   "I haven’t forgotten what I told you. I have nothing to add.": [
+    2,
+    856080,
+    34320,
+    80748,
+    "abb18a6e922b2258a5"
+   ],
+   "I haven’t forgotten what I told you. I know that bell better than you do.": [
+    2,
+    890400,
+    41040,
+    97311,
+    "504e63f65301be1f76"
+   ],
+   "I have questions about the interval between the bells.": [
+    2,
+    931440,
+    30000,
+    70413,
+    "c92f733e69d9f4e820"
+   ],
+   "You wouldn’t give me a straight answer.": [
+    2,
+    961440,
+    20160,
+    46816,
+    "4b994feb213d3dd638"
+   ],
+   "Who told you to come?": [
+    2,
+    981600,
+    15360,
+    35256,
+    "cb0b139ad3a85e32cf"
+   ],
+   "Do you read the Gazette?": [
+    2,
+    996960,
+    15120,
+    35036,
+    "b66712ebc937aacc3e"
+   ],
+   "How often does a piano need tuning?": [
+    2,
+    1012080,
+    24480,
+    57357,
+    "7cc8c0741c9a32e889"
+   ],
+   "What went on that ribbon?": [
+    2,
+    1036560,
+    16080,
+    37318,
+    "e8b9bd9853d78f4a69"
+   ],
+   "Can the piano play itself?": [
+    2,
+    1052640,
+    18480,
+    43107,
+    "e96f8e9d415c9128b6"
+   ],
+   "Have you sent any mail lately?": [
+    2,
+    1071120,
+    19440,
+    44967,
+    "dc79b8b958503cf0c8"
+   ],
+   "Come in.": [
+    2,
+    1090560,
+    9120,
+    20731,
+    "82670728c9a377b026"
+   ],
+   "I could make out a moth on the carbon.": [
+    2,
+    1099680,
+    23280,
+    54358,
+    "e45f65e5f174c96b88"
+   ],
+   "I could make out a rose on the carbon.": [
+    2,
+    1122960,
+    22800,
+    53470,
+    "3b1863a31d3aee2642"
+   ],
+   "I could make out a key on the carbon.": [
+    2,
+    1145760,
+    22560,
+    52451,
+    "65405245203f223f67"
+   ],
+   "I read the paper at the piano. The last line said Gallery.": [
+    2,
+    1168320,
+    34800,
+    81985,
+    "ed2ab96d29191e7034"
+   ],
+   "I read the paper at the piano. The last line said Pantry.": [
+    2,
+    1203120,
+    35040,
+    82454,
+    "19732de52e8d81cf54"
+   ],
+   "I remember a notch in the slip from the pantry.": [
+    2,
+    1238160,
+    27600,
+    64630,
+    "7072690f946894170c"
+   ],
+   "I remember a notch in the slip from the gallery.": [
+    2,
+    1265760,
+    27360,
+    64106,
+    "d6ceb26a5902c06023"
+   ],
+   "I remember a hole in the slip from the pantry.": [
+    2,
+    1293120,
+    27120,
+    63476,
+    "79b4ca6813e802f507"
+   ],
+   "I remember a hole in the slip from the gallery.": [
+    2,
+    1320240,
+    26640,
+    62517,
+    "58ac7de9ed5b14c1c7"
+   ],
+   "… say. We have a journalist.": [
+    2,
+    1346880,
+    18240,
+    42267,
+    "ca6094b5d08fa96e5b"
+   ],
+   "… it down as piano tuning.": [
+    2,
+    1365120,
+    20160,
+    47181,
+    "480e22b84b8fe64e02"
+   ],
+   "… when I brought the tea.": [
+    2,
+    1385280,
+    16320,
+    37960,
+    "1fa40b8adc19221a05"
+   ],
+   "… sound came from a return.": [
+    2,
+    1401600,
+    18480,
+    43113,
+    "c9f5ff762103f3d758"
+   ],
+   "I’m here in the dining room. Why do you ask?": [
+    2,
+    1420080,
+    24240,
+    56477,
+    "aa8b70323755578fe9"
+   ],
+   "I’m here in the library. Why do you ask?": [
+    2,
+    1444320,
+    22320,
+    52165,
+    "8fcfe321709deba0e6"
+   ],
+   "I was in the library.": [
+    2,
+    1466640,
+    15600,
+    36190,
+    "0054dec8c20ebe57d0"
+   ],
+   "The dining room. Very well.": [
+    2,
+    1482240,
+    18240,
+    42364,
+    "a1914f8dc8ed2acab0"
+   ],
+   "I was in the dining room.": [
+    2,
+    1500480,
+    17280,
+    40014,
+    "2d5ec9c9f2241bbe4e"
+   ]
+  }
+ },
+ "6": {
+  "profile": {
+   "characterId": "gideon_blackwood",
+   "characterName": "Gideon Blackwood",
+   "voiceId": "bm_fable",
+   "speed": 0.92,
+   "locked": false,
+   "pronunciations": {},
+   "spacing": 110,
+   "intensity": 0.65,
+   "pitchSemitones": 0,
+   "volume": 1,
+   "warmth": 0,
+   "clarity": 0,
+   "projection": 0.7
+  },
+  "files": [
+   "dialogue-6-d7592fb6158a9e.bin"
+  ],
+  "rows": {
+   "Would somebody kindly explain what the devil is going on?": [
+    0,
+    0,
+    38880,
+    92139,
+    "a34fba1db37ea84532"
+   ],
+   "Gideon Blackwood. Welcome to my house.": [
+    0,
+    38880,
+    30240,
+    71078,
+    "499189d69116ff851f"
+   ],
+   "The port is older than the pianist.": [
+    0,
+    69120,
+    28080,
+    65768,
+    "493f037745e437761b"
+   ],
+   "How did you acquire that letter?": [
+    0,
+    97200,
+    23040,
+    53768,
+    "e6f183b076eb019fd2"
+   ],
+   "One word of this and the sale is off.": [
+    0,
+    120240,
+    29760,
+    70033,
+    "8afb350fb6f449e681"
+   ],
+   "You forget whose house this is!": [
+    0,
+    150000,
+    25200,
+    59217,
+    "9607ab98b98a107d11"
+   ],
+   "What the devil was that?": [
+    0,
+    175200,
+    18240,
+    42381,
+    "78a8088434a4b1eb5f"
+   ],
+   "Help! Quickly, man! Help!": [
+    0,
+    193440,
+    24000,
+    56002,
+    "e152763ae791aa5199"
+   ],
+   "Ha ha ha! Excellent.": [
+    0,
+    217440,
+    24480,
+    57248,
+    "623d02f1ec68429035"
+   ],
+   "She was very fond of this room.": [
+    0,
+    241920,
+    24960,
+    58591,
+    "638e282d5aeac2f855"
+   ],
+   "I thought I heard someone in the library. But when I opened the door, there was nobody there.": [
+    0,
+    266880,
+    54480,
+    129224,
+    "4504814f1735b2773a"
+   ],
+   "I invited each of you because I trust your discretion.": [
+    0,
+    321360,
+    39120,
+    92409,
+    "929ccc7f650115c669"
+   ],
+   "I would certainly hope so.": [
+    0,
+    360480,
+    23040,
+    54094,
+    "fc2fa9eb3bdcd6e68b"
+   ],
+   "Make your question a little clearer.": [
+    0,
+    383520,
+    27600,
+    64674,
+    "d5efb882ec25b02b87"
+   ],
+   "I haven’t dismissed you.": [
+    0,
+    411120,
+    19680,
+    45886,
+    "d106378b01313dfdef"
+   ],
+   "What brings you here at this hour?": [
+    0,
+    430800,
+    24240,
+    56872,
+    "a19c38759db5b71a02"
+   ],
+   "I want an answer.": [
+    0,
+    455040,
+    15120,
+    35090,
+    "8b83c1e952dcbbd5c3"
+   ],
+   "You may leave us.": [
+    0,
+    470160,
+    14880,
+    34296,
+    "85710366a9751b4f30"
+   ],
+   "All seven of us at one table. Excellent.": [
+    0,
+    485040,
+    34320,
+    81127,
+    "ebc39aabc83da11fe7"
+   ],
+   "What an impressive display of loyalty.": [
+    0,
+    519360,
+    30720,
+    72457,
+    "539897f0e3da66d623"
+   ],
+   "Is my solicitor here yet?": [
+    0,
+    550080,
+    24480,
+    57528,
+    "0220d9ee8f427fc75a"
+   ],
+   "Where is she? Find her!": [
+    0,
+    574560,
+    23760,
+    55672,
+    "492e1ed53df897a93c"
+   ],
+   "My own signature? Impossible.": [
+    0,
+    598320,
+    30000,
+    70391,
+    "2bef4c6c1c5cc80fc2"
+   ],
+   "At last. A little peace.": [
+    0,
+    628320,
+    24240,
+    56527,
+    "5ab3c0fb88fc1f16e3"
+   ],
+   "No more visitors tonight.": [
+    0,
+    652560,
+    22800,
+    53152,
+    "b21de151e5a05bb63e"
+   ],
+   "I remember that dress. And that evening.": [
+    0,
+    675360,
+    31920,
+    75289,
+    "2c96ba237d17b043b5"
+   ],
+   "You would be surprised how much I know about the people sitting at this table.": [
+    0,
+    707280,
+    46320,
+    109650,
+    "1800f7abda6aadfcd7"
+   ]
+  }
+ }
+}

@@ -3,7 +3,7 @@ Private network playtest  •  one to six players
 
 THE CASTING ROOM
 Follow the quick start below, then open http://127.0.0.1:8787/manor/play.html#casting
-Choose Scenes and Play scene for a seven-person dinner reading. Use Audition to type a line. Click Install & play if prompted. The downloadable full bundle includes the engine. A GitHub checkout requires the voice preparation step in README.md to enable new speech. The first model load can take time. Use Cast sheet to export a draft. Nothing is locked by default.
+Choose Scenes and Play scene for a seven-person dinner reading. Use Audition to type a line. Click Install & play if prompted. In the game use Voice setup and expand Developer settings to open The Casting Room. The 1,369 recorded lines work without installing the model. Select Save recordings offline to cache them locally. The downloadable full bundle includes the engine. A GitHub checkout requires the voice preparation step in README.md to enable new speech. The first model load can take time. Use Cast sheet to export a draft. Nothing is locked by default.
 
 QUICK START
 1. Extract this entire folder onto one computer. Use Node.js 24 on that computer. No npm installation is needed. Everyone else only needs a recent browser.
@@ -19,7 +19,7 @@ OBJECT STUDY
 Select Object study on the title page. Drag in any direction, use Alt-drag or a two-finger twist to roll, pinch or scroll to zoom, and Shift-drag to pan. Double tap for detail. Tap once after Hide to restore the tools. Wipe and Empty affect only the study sample. More objects lets you examine the other models.
 
 CONVERSATION LOG
-Press L in the mansion or select Log. Filter by speaker, room, scene or minute. Bookmark a line, add a note, or select Compare on two lines. Notebook opens the corresponding entry. Local Kokoro speech or available original recordings can be replayed. Text messages stay silent. The log is local to this browser.
+Press L in the mansion or select Log. Filter by speaker, room, scene or minute. Bookmark a line, add a note, or select Compare on two lines. Notebook opens the corresponding entry. Local Kokoro speech or available prepared recordings can be replayed. Text messages stay silent. The log is local to this browser.
 
 IN THE MANSION
 Walk in as Inez starts a solo investigation immediately. Host a room starts a shared game. Tap the floor, press arrows or WASD to walk. Select a guest, furnishing or side door to walk over. E approaches a nearby point. M opens the map. Look around gives a list of people and furnishings in the room.
@@ -46,7 +46,7 @@ Selected personal accessories, portable items, room fixtures and the current cas
 INVESTIGATING
 Pause near two guests to overhear a conversation. When ready, choose Join the toast and then Raise a glass. During an inquiry, looking around is free. Inspecting an unopened record costs a search. At last call you can request private copies before the vote.
 N opens the notebook. In Timeline, mark two entries to compare them. Write your own link and save it. Notes and links stay in this browser. Menu offers a recap and three optional levels of hints.
-Click or tap to activate sound. Open Audio to test the bell or compare wood, marble, carpet and tile. Adjust Rain and thunder or Footsteps independently of Master volume. Your browser remembers these settings. Full recording credits are under Audio and in licenses/Footsteps.txt. Some lines have recorded performances. Other dialogue needs an English speech voice installed and enabled in your browser. Availability varies offline. Text chat stays silent.
+Click or tap to activate sound. Open Audio to test the bell or compare wood, marble, carpet and tile. Adjust Rain and thunder or Footsteps independently of Master volume. Your browser remembers these settings. Full recording credits are under Audio and in licenses/Footsteps.txt. The recorded cast plays immediately. Install the local Kokoro pack in Voice setup for newly composed lines. See VOICE_PERFORMANCE.md for timing measurements. Text chat stays silent.
  
 AT THE TABLE
 A guest can lie. A record cannot. Read the reverse before publishing anything.
@@ -78,10 +78,10 @@ In a shared game the host enters the library first. Other players hear the bell 
 Run node game/social-test.mjs for a simulated clock, repeated interviews, named witness checks, limited observations, staggered discovery, emotional continuity, human seat privacy, pacts and a wrongful verdict. Run node test.mjs for the SQLite multiplayer and object tests. Run node game/validate.mjs for cast and film checks, and node audit.mjs to check all 34,560 combinations of the physical evidence. The tests use local processes and simulated clients. They do not measure latency across real player devices.
 
 CAST AUDITIONS
-Choose Voice room on the title page. Pick a guest and a take, compare all seven on the same sentence or start a blind round. Screen tests are staged performances separate from your investigation. They include the discovery of the body. The other tabs do not affect the case. Some sounds and accents are provisional.
+For historical takes choose the previous cast archive inside The Casting Room. Pick a guest and a take, compare all seven on the same sentence or start a blind round. Screen tests are staged performances separate from your investigation. They include the discovery of the body. The other tabs do not affect the case. Some sounds and accents are provisional.
 
 SPEAK IN YOUR OWN WORDS
-Walk up to a guest and use the text field. Press Enter or Send. Answer an approaching guest through Answer. A name, room, time or specific incident gives your partner something to address. A witness can be named in the same sentence as a room. You can ask follow-ups. When playing with friends, human-to-human text is delivered to the other player. The field uses an authored English conversation system with a limited vocabulary and memory, without a network language model. It can misunderstand qualifiers, complex sentences and unrelated topics. Computer guests have access to the observations and relationships of their own role. Choose Install voices to generate replies locally. Original recordings mode uses only the bundled archive. Stored speech timing is estimated from phonetic spelling and recorded amplitude.
+Walk up to a guest and use the text field. Press Enter or Send. Answer an approaching guest through Answer. A name, room, time or specific incident gives your partner something to address. A witness can be named in the same sentence as a room. You can ask follow-ups. When playing with friends, human-to-human text is delivered to the other player. The field uses an authored English conversation system with a limited vocabulary and memory, without a network language model. It can misunderstand qualifiers, complex sentences and unrelated topics. Computer guests have access to the observations and relationships of their own role. Enable local speech for new combinations. Recorded cast mode uses prepared performances and offers installation for missing lines. Stored speech timing is estimated from phonetic spelling and recorded amplitude.
 
 WINTER GARDEN
 Use the map to walk to the Winter garden upstairs. Choose Sit on velvet bench in Look around, or tap the cushion. Wait to see Inez write or move the pointer to catch her attention. Use Stand up or choose a destination to leave. Four free-standing benches are usable. The remaining painted seating is scenery. A guest may stop and speak if the timing suits them. The demonstration is staged. It is not a required clue.

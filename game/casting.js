@@ -50,7 +50,7 @@ const casting=(()=>{
  function setup(next=null){
   launch=next
   leave()
-  pop('Voice setup','<h2>Bring Blackwood Manor to life</h2><p>Generate each character’s dialogue on this device, including replies to your questions. The optional Kokoro pack uses '+v.size+' of storage. No subscription or account required.</p><p id="setupState">'+esc(v.status||(v.enabled?'Local voices selected':storeKV('voiceMode')==='archive'?'Original recordings selected':'Subtitles selected'))+'</p><progress id="installMeter" max="1" value="'+v.progress+'"></progress><div class="actions">'+B('install','Install / retry','primary')+B('subtitles','Continue with subtitles')+B('archive','Original recordings')+'</div><p>Original recordings cover selected lines only. Unrecorded lines retain their subtitles.</p><label>Dialogue volume <input type="range" id="voiceVol" min="0" max="1" step=".05" value="'+(storeKV('dialogueLevel')??1)+'"></label><label>Public preview cache <select id="takeLimit">'+[8,24,48].map(x=>opt(x,x+' clips',storeKV('takeLimit')||24)).join('')+'</select></label><label><input type="checkbox" id="gpu" '+(storeKV('voiceGPU')?'checked':'')+'> Try WebGPU on this device (experimental)</label><div class="actions">'+B('clear','Clear previews')+B('remove','Remove pack')+B('room','Casting Room')+btn('close','Back')+'</div>')
+  pop('Voice setup','<h2>Bring Blackwood Manor to life</h2><p>Generate each character’s dialogue on this device, including replies to your questions. The optional Kokoro pack uses '+v.size+' of storage. No subscription or account required.</p><p id="setupState">'+esc(v.status||(v.enabled?'Local voices selected':storeKV('voiceMode')==='subtitles'?'Subtitles selected':'Recorded cast selected'))+'</p><progress id="installMeter" max="1" value="'+v.progress+'"></progress><div class="actions">'+B('install','Install / retry','primary')+B('subtitles','Continue with subtitles')+B('archive','Recorded cast')+B('offlineLines','Save recordings offline')+'</div><p>The recorded cast plays without installing a model. Install local speech for unscripted replies and changed voices.</p><label>Dialogue volume <input type="range" id="voiceVol" min="0" max="1" step=".05" value="'+(storeKV('dialogueLevel')??1)+'"></label><label>Public preview cache <select id="takeLimit">'+[8,24,48].map(x=>opt(x,x+' clips',storeKV('takeLimit')||24)).join('')+'</select></label><label><input type="checkbox" id="gpu" '+(storeKV('voiceGPU')?'checked':'')+'> Try WebGPU on this device (experimental)</label><div class="actions">'+B('clear','Clear previews')+B('remove','Remove pack')+'<details><summary>Developer settings</summary>'+B('room','The Casting Room')+'</details>'+btn('close','Back')+'</div>')
  }
  async function install(){
   if(offline||location.protocol==='file:'){msg('Use the hosted game or local server to install voices.');if(el('setupState'))el('setupState').textContent=status;return}
@@ -78,7 +78,7 @@ const casting=(()=>{
    '<div class="console"><aside class="company">'+(hide?'<h3>Blind audition</h3><p>Listen for pace, vowels and the spaces between words.</p>':company())+'</aside>'+
    '<section class="booth"><div class="mobilebar">'+B('drawer:cast','Cast')+B('drawer:voices','Voices & mixer')+'</div><div class="live"><canvas width="1080" height="610" id="boothArt"></canvas><span class="studioFlag">STUDIO &nbsp; A</span><span id="air">STANDBY</span><div id="performer"></div></div>'+
    '<div class="deck"><canvas width="920" height="74" id="signal"></canvas><div id="transport"></div></div><div class="copy">'+copyBlock()+'</div><div class="feedback" role="status" id="studioStatus">'+esc(status)+'</div></section>'+
-   '<aside class="shelf" id="shelf"></aside></div><div class="sill">'+B('voiceset','◉ &nbsp; <span id="studioPack">'+esc(v.status||(v.enabled?'Local speech enabled':'Voice setup · '+v.size))+'</span>')+'<span>BLACKWOOD &nbsp; • &nbsp; 1936</span>'+B('old','Original recordings ↗')+'</div></div>'
+   '<aside class="shelf" id="shelf"></aside></div><div class="sill">'+B('voiceset','◉ &nbsp; <span id="studioPack">'+esc(v.status||(v.enabled?'Local speech enabled':'Voice setup · '+v.size))+'</span>')+'<span>BLACKWOOD &nbsp; • &nbsp; 1936</span>'+B('old','Archive · previous cast ↗')+'</div></div>'
   for(const canvas of M.querySelectorAll('[data-head]')){
    const c=canvas.getContext('2d'),j=+canvas.dataset.head
    c.scale(.31,.31);c.translate(3,36);face(c,j,1,0,false,.24,0,costume(j,startingProps()))
@@ -137,7 +137,7 @@ const casting=(()=>{
   const sliders=['Speed','Pitch · semitones','Volume','Sentence gap · ms','Warmth · dB','Clarity · dB','Projection','Intensity']
   right.innerHTML='<div class="railTabs">'+B('library','Voices · '+V.length,mix?'':'on')+B('mix','Mixer',mix?'on':'')+'</div>'+
   (mix?'<div class="faders"><h3>'+q.name+'</h3>'+Object.entries(v.limits).map(([k,[lo,hi]],j)=>'<label>'+sliders[j]+'<output id="val'+k+'">'+p[k]+'</output><input type="range" data-param="'+k+'" min="'+lo+'" max="'+hi+'" step="'+(k==='spacing'?10:hi>1.5?.1:.01)+'" value="'+p[k]+'"></label>').join('')+
-   '<p>Speed is synthesized. Pitch also changes duration. Emotion uses acting, tempo and level cues.</p>'+B('dry','Hear original')+B('reset','Reset settings')+'</div>':
+   '<p>Speed is synthesized. Pitch also changes duration. Emotion uses acting, tempo and level cues.</p>'+B('pronounce','Pronunciation')+B('dry','Hear original')+B('reset','Reset settings')+'</div>':
    '<div class="filters"><select id="region" aria-label="Voice filter">'+[['all','All English'],['en-gb','British'],['en-us','American'],['stars','Favorites'],['short','Shortlist'],['used','Assigned'],['free','Unassigned']].map(([k,x])=>opt(k,x,filter)).join('')+'</select><select id="gender" aria-label="Voice category">'+['','Female','Male'].map(x=>opt(x,x||'All voices',gender)).join('')+'</select></div><input id="vQuery" placeholder="Search names, IDs or tags" aria-label="Search voices" value="'+esc(query)+'"><div id="candidates"></div>')+
    '<div class="commit"><div><b>'+q.name+'</b> '+B('star:'+id,star(id),'heart','Favorite current voice')+B('short',short.includes(id)?'✓ Listed':'+ Shortlist')+B('notes','Notes')+'</div>'+
     (lock?B('unlock','◆ Unlock '+first(i)+'’s voice','unlock'):B('assign','Assign')+B('lock','Assign & lock','go'))+
@@ -152,8 +152,8 @@ const casting=(()=>{
  }
  function manage(){
   popup('<h2>Cast sheet</h2><p>These working choices belong to this browser. A lock prevents changes until you unlock it. Export the cast for another device or for production review.</p>'+
-   C.map((p,j)=>'<div class="savedRow"><b>'+names[j]+'</b><span>'+p.voiceId+' · '+p.speed+'×</span>'+B('toggle:'+j,p.locked?'Unlock':'Lock')+'</div>').join('')+
-   '<div class="actions">'+B('export','Export cast','go')+B('import','Import JSON')+'<input hidden type="file" accept=".json" id="castFile"></div><p id="importState">Import preserves your locks. Unlock any profiles you want to replace.</p><h3>Recent auditions</h3>'+history.slice(0,16).map(h=>'<p>'+esc(h)+'</p>').join(''))
+   C.map((p,j)=>'<div class="savedRow"><b>'+names[j]+'</b><span>'+p.voiceId+' · '+p.speed+'×</span><span>'+B('toggle:'+j,p.locked?'Unlock':'Lock')+B('batch:'+j,'Prepare')+'</span></div>').join('')+
+   '<div class="actions">'+B('batch:all','Prepare full cast')+B('export','Export cast','go')+B('import','Import JSON')+'<input hidden type="file" accept=".json" id="castFile"></div><p id="importState">Prepare stores the assigned performances on this device. A changed role may take several minutes and needs the local model. Import preserves existing locks.</p><h3>Recent auditions</h3>'+history.slice(0,16).map(h=>'<p>'+esc(h)+'</p>').join(''))
  }
  async function start(dry=false){
   stop()
@@ -178,7 +178,7 @@ const casting=(()=>{
     role.force*=.5+.8*choice.intensity
     msg(sceneMode?'Preparing scene · '+(ready.length+1)+' / '+queue.length:'Preparing take…')
     const prepared=sceneMode||t===common||t===script(j,emotion)
-    if(!v.hasSample(choice,t,feeling)&&!v.ready&&!v.enabled&&!storeKV('packCached')){
+    if((!v.hasSample(choice,t,feeling)||Object.keys(choice.pronunciations||{}).length&&!v.locate(choice,t))&&!v.ready&&!v.enabled&&!storeKV('packCached')){
      work=false;transport()
      popup('<h2>Local speech</h2><p>Custom takes use the '+v.size+' Kokoro voice pack. Speech is generated here, on this device. No account or paid service.</p>'+B('download','Install & play','go')+B('dismiss','Later'))
      return
@@ -205,7 +205,7 @@ const casting=(()=>{
     const audio=v.play(take,choice,{level,pan:sceneMode?k%2?.23:-.23:0},()=>{
      if(token!==sequence)return
      if(k===ready.length-1)cue(k+1)
-     else setTimeout(()=>cue(k+1),k===0&&scene===0?40:290)
+     else setTimeout(()=>cue(k+1),k===0&&scene===0?40:houseSound.gap(j,t)*1000)
     })
     performing={j,role,audio,k};if(mode===2)heard=true;transport()
     msg(blinded()?'Listen to the voice':(dry?'Original · ':'')+(take.ms?'Local take · '+(take.ms/1000).toFixed(1)+' s generation':'Kokoro · prepared take'))
@@ -229,13 +229,44 @@ const casting=(()=>{
  function refresh(){render();if(mix||mode!==0)return;el('candidates')?.querySelector('.picked')?.scrollIntoView({block:'nearest'})}
  async function action(cmd,x){
   const k=+x
+  if(cmd==='offlineLines'){
+   const out=el('setupState')
+   try{
+    if(!('caches' in window)||!('serviceWorker' in navigator))throw Error()
+    const reg=await navigator.serviceWorker.ready
+    reg.active?.postMessage('saveStudio')
+    await v.cacheLines((n,total)=>out.textContent='Saving recordings · '+n+' / '+total)
+    out.textContent='Recorded cast saved on this device'
+   }catch{out.textContent='Offline storage unavailable. Check storage or retry on HTTPS.'}
+   return
+  }
   if(cmd==='install')return install()
+  if(cmd==='batch'){
+   stop()
+   const id=sequence
+   popup('<h2>Prepare '+(x==='all'?'the company':names[k])+'</h2><p id="renderProgress">Checking local takes…</p>'+B('dismiss','Stop'))
+   const label=el('renderProgress')
+   const selected=x==='all'?C:[C[k]]
+   if(selected.some(p=>!v.sameProfile(p,v.clean(v.release.cast[C.indexOf(p)],C.indexOf(p))))&&!v.enabled&&!v.ready&&!storeKV('packCached')){
+    label.textContent='Install local speech from Voice setup, then prepare this assignment.'
+    return
+   }
+   try{
+    await v.rebuild(x,(n,total)=>{
+     if(sequence!==id||!label.isConnected)return false
+     label.textContent=n===total?'Ready · '+total+' performances':'Preparing '+n+' of '+total
+     return true
+    })
+    if(sequence===id&&label.isConnected)label.nextElementSibling.textContent='Done'
+   }catch(e){if(sequence===id)label.textContent='Could not prepare the cast. '+e.message}
+   return
+  }
   if(cmd==='voiceset'){stop();setup();return}
   if(cmd==='room'){launch=null;return open()}
   if(['clear','remove'].includes(cmd)){houseSound.stopSpeech();await v.clear(cmd==='remove');return setup(launch)}
-  if(['subtitles','archive'].includes(cmd)){installTicket++;houseSound.stopSpeech();v.use(false);storeKV('voiceMode',cmd);M.close();proceed();toast(cmd==='archive'?'Original recordings · gaps use subtitles':'Subtitles selected');return}
+  if(['subtitles','archive'].includes(cmd)){installTicket++;houseSound.stopSpeech();v.use(false);storeKV('voiceMode',cmd);M.close();proceed();toast(cmd==='archive'?'Recorded cast selected':'Subtitles selected');return}
   if(cmd==='exit'){M.close();if(location.hash==='#casting')historyReplace();return}
-  if(cmd==='dismiss'){M.querySelector('.studioOverlay')?.remove();return}
+  if(cmd==='dismiss'){if(el('renderProgress'))stop();M.querySelector('.studioOverlay')?.remove();return}
   if(cmd==='download'){const current=sequence;M.querySelector('.studioOverlay')?.remove();await install();if(active&&v.ready&&sequence===current)start();return}
   if(cmd==='manage'){stop();manage();return}
   if(cmd==='toggle'){C[k].locked=!C[k].locked;v.save();render();manage();return}
@@ -282,13 +313,25 @@ const casting=(()=>{
   if(cmd==='notes'){popup('<h2>'+v.byID(id).name+'</h2><label>Listening notes and tags<textarea maxlength="600" id="listeningNotes" rows="5">'+esc(notes[id]||'')+'</textarea></label>'+B('keep','Save notes','go'));return}
   if(cmd==='keep'){notes[id]=el('listeningNotes').value;put('notes',notes);M.querySelector('.studioOverlay').remove();return}
   if(cmd==='library'||cmd==='mix'){mix=cmd==='mix';shelf();return}
-  if(cmd==='reset'){stop();Object.assign(p,v.defaults);shelf();return}
+  if(cmd==='pronounce'){
+   popup('<h2>Pronunciation</h2><p>One replacement per row, for example Orison = Orrison. The printed script stays unchanged.</p><textarea id="pronounce" rows="6">'+esc(Object.entries(p.pronunciations||{}).map(([word,value])=>word+' = '+value).join('\n'))+'</textarea>'+B('applyPronounce','Use for preview','go')+'<p id="pronounceError"></p>');return
+  }
+  if(cmd==='applyPronounce'){
+   try{
+    const pairs=el('pronounce').value.split(/\n/).filter(l=>l.trim()).map(l=>l.split('=').map(s=>s.trim()))
+    if(pairs.some(r=>r.length!==2))throw Error('Use one equals sign per row.')
+    p.pronunciations=v.clean({...p,pronunciations:Object.fromEntries(pairs)},i).pronunciations
+    M.querySelector('.studioOverlay').remove()
+   }catch(e){el('pronounceError').textContent=e.message}
+   return
+  }
+  if(cmd==='reset'){stop();Object.assign(p,v.defaults,{pronunciations:{}});shelf();return}
   if(cmd==='unlock'){C[i].locked=false;v.save();return render()}
   if(['assign','lock','undo'].includes(cmd)&&!C[i].locked){
    stop()
    const after=cmd==='undo'?prev[i]:{...p,locked:cmd==='lock'}
    if(!after)return
-   prev[i]={...C[i]};put('prev',prev);C[i]=v.clean(after,i);v.save()
+   prev[i]={...C[i]};put('prev',prev);C[i]=v.clean(after,i);if(!v.sameProfile(prev[i],C[i]))v.invalidate(i);v.save()
    if(v.ready||storeKV('packCached'))v.use(true)
    draft={...C[i]};render();msg(first(i)+' · '+C[i].voiceId+(C[i].locked?' locked':' saved')+(v.enabled?'':' · install voices to use in game'));return
   }
@@ -313,8 +356,8 @@ const casting=(()=>{
    try{
     if(t.files[0].size>100000)throw Error('Choose a cast JSON file.')
     const profiles=v.validate(JSON.parse(await t.files[0].text()))
-    profiles.forEach((p,j)=>{if(!C[j].locked){prev[j]=C[j];C[j]=p}})
-    put('prev',prev);v.save();reset();render();msg('Imported unlocked roles. Existing locks preserved.')
+    profiles.forEach((p,j)=>{if(!C[j].locked){if(!v.sameProfile(C[j],p)){prev[j]=C[j];v.invalidate(j)}C[j]=p}})
+    put('prev',prev);v.save();if(v.ready||storeKV('packCached'))v.use(true);reset();render();msg('Imported unlocked roles. Existing locks preserved.')
    }catch(e){el('importState').textContent='Import failed · '+e.message}
   }
  })

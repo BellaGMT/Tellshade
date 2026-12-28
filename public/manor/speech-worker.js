@@ -69,9 +69,9 @@ async function start(m){
  tts=await lib.KokoroTTS.from_pretrained('tellshade',{dtype:'q8',device:backend})
  postMessage({type:'ready',backend,cached:!!cache,ms:performance.now()-then})
 }
-function curve(wav,text){
+function curve(wav,text,rate=24000){
  const letters=text.toLowerCase().replace(/[^a-z]/g,'')||'a'
- const samples=[],step=960
+ const samples=[],step=Math.round(.04*rate)
  let peak=.001,total=0
  for(let j=0;j<wav.length;j+=step){
   let s=0,z=0;for(let i=j;i<Math.min(wav.length,j+step);i++){s+=wav[i]*wav[i];if(wav[i]*wav[i-1]<0)z++}
@@ -86,7 +86,7 @@ function curve(wav,text){
   if(open)n++
   mask+=open?'1':'0';syllables+=key;env+=Math.min(9,Math.round(13*Math.sqrt(x/peak)))
  }
- return ['',wav.length/24000,mask,syllables,env]
+ return ['',wav.length/rate,mask,syllables,env]
 }
 self.onmessage=async({data:m})=>{
  try{
@@ -101,8 +101,22 @@ self.onmessage=async({data:m})=>{
    const result=await tts.generate(text,{voice:m.voice,speed:m.speed})
    if(active!==m.id)return
    if(!result.audio.length||!result.audio.every(Number.isFinite))throw Error('Empty voice take')
-   parts.push(result.audio)
-   if(i+1<chunks.length)parts.push(new Float32Array(Math.round(24*m.spacing)))
+   const raw=result.audio
+   let left=0,right=raw.length,peak=0,energy=0,n=0
+   for(const v of raw)peak=Math.max(peak,Math.abs(v))
+   for(const v of raw)if(Math.abs(v)>peak*.03){energy+=v*v;n++}
+   while(left<right&&Math.abs(raw[left])<peak*.005)left++
+   while(right>left&&Math.abs(raw[right-1])<peak*.005)right--
+   const trimmed=raw.slice(Math.max(0,left-192),right+960)
+   const scale=.14/Math.max(.001,Math.sqrt(energy/Math.max(1,n)))
+   for(let k=0;k<trimmed.length;k++)trimmed[k]=.93*Math.tanh(trimmed[k]*scale)
+   parts.push(trimmed)
+   const gap=i+1<chunks.length?Math.round(24*m.spacing):0
+   if(gap)parts.push(new Float32Array(gap))
+   if(m.stream&&chunks.length>1){
+    const pcm=new Float32Array(trimmed.length+gap);pcm.set(trimmed)
+    postMessage({type:'piece',id:m.id,text,pcm,clip:curve(pcm,text)},[pcm.buffer])
+   }
   }
   const pcm=new Float32Array(parts.reduce((a,b)=>a+b.length,0));let p=0
   for(const b of parts){pcm.set(b,p);p+=b.length}

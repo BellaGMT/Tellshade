@@ -75,13 +75,14 @@
    if(q?.r!==r)return stopTrip()
    if(act==='knock'){
     knock(dir)
+    if(q.answered)houseSound.say(q.actor,'Come in.',.52,{pan:dir*.56,filter:1400})
     return doorPanel(r,q.answered?'A voice answers, “Come in.”':'The sound dies away. No answer.')
    }
    if(act==='listen'){
     if(q.excerpt){
      const phrase='“… '+q.excerpt+' …”'
-     houseSound.say(7,phrase,.44)
-     screenplay.record(-1,phrase,'',{voice:7,channel:'Overheard'})
+     houseSound.say(q.actor,phrase,.44,{pan:dir*.56,filter:1250})
+     screenplay.record(-1,phrase,'',{voice:q.actor,channel:'Overheard'})
      return doorPanel(r,esc(phrase))
     }
     if(q.murmur){

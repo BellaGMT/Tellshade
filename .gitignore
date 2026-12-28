@@ -10,3 +10,8 @@ Thumbs.db
 standalone.html
 Tellshade.html
 public/manor/kokoro/
+.voice-build/
+__pycache__/
+
+Tellshade-Cast.json
+directed/

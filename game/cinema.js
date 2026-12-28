@@ -240,13 +240,14 @@ const director=(()=>{
   const o=live={take,demo,done:options.done,at:performance.now()-lag*1000,phase:s?.p}
   if(!demo&&kind==='final'&&s.p===8&&s.end&&!calm)o.coda=returnShot(s)
   if(!demo)world.stop()
+  if(!demo&&kind==='final')o.done=()=>houseSound.say(s.end.k,plot[s.end.k].last)
   cover.hidden=false;A.inert=true
   bar.textContent=demo?'Return to screen tests':'Skip'
   bar.focus?.({preventScroll:true})
   houseSound.dimmer(true)
   if(sound&&!D.hidden){
    const a=o.audio=new Audio(take.src)
-   a.volume=houseSound.level()
+   a.volume=houseSound.cinemaLevel()
    if(lag>0)a.currentTime=lag
    a.play().catch(()=>{})
   }
@@ -278,7 +279,7 @@ const director=(()=>{
   }
   if(!o.demo&&o.phase!==s?.p){stop(false);return false}
   if(o.audio){
-   o.audio.volume=sound&&!D.hidden?houseSound.level():0
+   o.audio.volume=sound&&!D.hidden?houseSound.cinemaLevel():0
    if(o.audio.readyState>=2&&Math.abs(o.audio.currentTime-t)>.19)o.audio.currentTime=t
   }
   const w=cv.clientWidth,h=cv.clientHeight

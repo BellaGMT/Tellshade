@@ -9,7 +9,7 @@ node make.mjs
 node game/casting-test.mjs
 ```
 
-The preparation tool pins the model revision and checks the model and tokenizer digests. It splits large files, gathers the 28 English voice vectors exposed by this build and emits game/voice-pack.json. The client build embeds the catalog, scripts and timing data. Rebuild after changes. The prepared MP3s use the existing manifest in game/studio-takes.json. They remain usable without the model.
+The preparation tool pins the model revision and checks the model and tokenizer digests. It splits large files, gathers the 28 English voice vectors exposed by this build and emits game/voice-pack.json. The client build embeds the catalog, scripts and timing data. Rebuild after changes. The audition samples use game/studio-takes.json. The game uses game/voice-index.json and the hashed dialogue banks. They remain usable without the model.
 
 ## Signal path
 
@@ -18,10 +18,16 @@ The preparation tool pins the model revision and checks the model and tokenizer 
 - public/manor/speech-worker.js assembles same-origin assets and runs quantized Kokoro on one WebAssembly thread. WebGPU is opt-in and falls back to CPU on initialization or inference failure. The latest request wins. A canceled job can finish its current inference but its result is discarded. Long takes split at sentence boundaries, then combine with silence. The worker sleeps after three minutes of inactivity.
 - An exact prepared take requires the same speaker, text, effective speed and default gap. Other sound processing happens during playback. The active audio clock drives an estimated mouth curve from 40 ms energy windows, high-frequency content and spelling. This is approximate lip sync. The existing rigs animate gaze, expression and gestures. Spatial filtering, gain, panning and delay are applied separately from synthesis.
 - Speed is a model control. Pitch uses Web Audio resampling and affects duration. Warmth and clarity use EQ. Projection changes filtering and gain. Intensity changes animation and the pace of selected readings. The 18 situations are directed interpretations using scripts, pauses, acting and mixing. They do not supply trained emotional control, authentic screams or a new nonverbal library. Embedding blends are not enabled. The installed public generation API uses named voices and no stable blend preset was verified.
-- The original voice room and archival recordings are available separately. Original recordings mode leaves unrecorded lines captioned. The game never substitutes a browser speaker. The optional pack requires a served page. Use HTTPS or loopback for persistent offline support.
+- The original voice room and archival recordings are available separately. Recorded cast mode offers subtitles and installation for uncached lines. The game never substitutes a browser speaker. The optional pack requires a served page. Use HTTPS or loopback for persistent offline support.
 
 ## Storage and privacy
 
 The worker stores the pack in Cache Storage and checks file hashes on download. The service worker caches the public studio shell and audition files. It does not cache game API requests. Reopen the direct studio address after installation for offline use. A hosted landing page or multiplayer server still needs a connection. Browsers can evict storage.
 
 Public scripted auditions can use a persistent cache capped at 8, 24 or 48 clips. Keys include model, role, full settings, emotion and text. Unscripted dialogue and custom auditions use the bounded 18-entry memory cache only. The studio keeps recent audition metadata without custom text. The original investigation log and multiplayer rules still apply. Voice setup offers clear, remove, retry and subtitle controls.
+
+## Released speech
+
+game/production.js resolves exact role, text, rate, spacing and pronunciation matches. It holds up to ten compressed banks and 36 decoded lines in memory, with two concurrent speculative reads. game/performance.js owns the current line, subtitle gate, transport and cancellation token. game/curve.js measures short speech windows. Speech is routed separately from the ducked environmental bus. The recorded cast can be saved in Voice setup. The server still handles shared sessions.
+
+Recasting changes the lookup key. The client drops the affected memory entries and browser role cache. Installed speech prepares new lines on demand or through the Cast sheet. Public role caches hold scripted responses. Custom text uses memory only. Changing the release version starts a new cast draft.

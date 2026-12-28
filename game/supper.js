@@ -10,7 +10,7 @@ function tableTake(c,cast,t,all,report,voice=false){
   a.x=x/scale;a.y=y/scale;a.gear=costume(i,all);a.gaze=gaze;a.rot=i===4?-.26:i===1?.25:0
   a.atTable=i===4
   a.toast=ramp(u,.18,1.36)*(1-ramp(u,3,4))
-  a.talk=i===6&&voice;a.speaking=a.talk
+  a.talk=i===6&&voice;a.speaking=a.talk;a.viseme=a.talk?houseSound.shape():null
   if(i===6){a.glass=hostGlass();a.gear.held=a.glass}
   if(i===5&&!a.gear.held){
    const lift=ramp(u,1.12,2.11)

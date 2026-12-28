@@ -272,7 +272,7 @@ function transact(g,key,a,inside=false){
   const reply=g.threshold[i]={r,act,time}
   const need=privateDoor(r)&&company.length>0&&latch.knocked!==token
   if(act==='knock'){
-   latch.knocked=token;reply.answered=company.length>0
+   latch.knocked=token;reply.answered=company.length>0;if(reply.answered)reply.actor=company[0]
    g.noise=[...g.noise.slice(-8),[time,r,edgeSide(r,from),'knock']]
   }else if(act==='open'){
    if(need){reply.blocked=true;return}
@@ -292,7 +292,7 @@ function transact(g,key,a,inside=false){
   }else if(act==='listen'){
    const pair=[[1,4],[2,5],[3,0]].find(([u,v])=>company.includes(u)&&company.includes(v)&&!human(g,u)&&!human(g,v))
    const live=g.social?.talk.findLast(t=>!t.done&&t.r===r&&t.p===g.p&&company.includes(t.i)&&company.includes(t.j)&&(time-g.cue)/1000-t.at<11)
-   if(live)reply.excerpt=((time-g.cue)/1000-live.at<5?live.q:live.b).split(' ').slice(-5).join(' ')
+   if(live){const first=(time-g.cue)/1000-live.at<5;reply.actor=first?live.i:live.j;reply.excerpt=(first?live.q:live.b).split(' ').slice(-5).join(' ')}
    else if(pair&&g.p===1)reply.murmur=[pair[0]===1?4:pair[0],3]
    else if(company.length)reply.rustle=true
   }

@@ -4,7 +4,7 @@
 
 ## Play
 
-Install Node.js 24. The game, 28 prepared voice samples and dinner rehearsal need no npm installation. From the project root, run
+Install Node.js 24. The game, 1,369 spoken lines, 28 voice samples and dinner rehearsal need no npm installation. From the project root, run
 
 ```sh
 node serve.mjs
@@ -27,7 +27,7 @@ node make.mjs
 node serve.mjs
 ```
 
-Select **Install voices** in the game, or type an audition and press **Play**. The model runs locally. Read the [casting guide](VOICE_CASTING.md), [technical notes](VOICE_SYSTEM.md), [performance results](VOICE_PERFORMANCE.md) and [voice credits](VOICE_LICENSES.md).
+Select **Voice setup → Install / retry** for new speech, or type an audition and press **Play**. The model runs locally. Read the [casting guide](VOICE_CASTING.md), [technical notes](VOICE_SYSTEM.md), [performance results](VOICE_PERFORMANCE.md) and [voice credits](VOICE_LICENSES.md).
 
 ## Develop
 
@@ -48,6 +48,7 @@ node game/validate.mjs
 node game/social-test.mjs
 node game/voice-test.mjs
 node game/casting-test.mjs
+node game/performance-test.mjs
 node game/seating-test.mjs
 ```
 

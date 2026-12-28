@@ -141,7 +141,7 @@ const screenplay=(()=>{
  function toastScene(){
   const line=toastLine
   if(s.room!==1||rows().some(r=>r.sig==='gideon'))return false
-  pending={time:performance.now(),key}
+  pending={time:performance.now(),key,waiting:true}
   houseSound.say(6,line)
   pending.entry=record(6,line,'',{tag:'gideon',voice:6})
   return true
@@ -151,6 +151,7 @@ const screenplay=(()=>{
   if(!pending)return
   const cv=el('hostToast')
   if(!cv||s?.p!==1||s.room!==1||tab!=='hear'||pending.key!==key){pending=null;return}
+  if(pending.waiting){pending.time=ms;pending.waiting=houseSound.waiting()}
   const c=cv.getContext('2d'),t=(ms-pending.time)*.001
   c.resetTransform();c.clearRect(0,0,640,400)
   if(M.open||D.hidden)return
@@ -161,7 +162,7 @@ const screenplay=(()=>{
    if(possible(a.i,k,kit))record(a.i,'',moves[k][1],{tag:'supper-'+k,kit,room:1})
   }
   if(t>=4&&t<12&&(t<8?[5]:[1,4]).some(i=>i!==s.i&&!s.near?.includes(i))){c.translate(120,0);gideon(c,t,0,false);return}
-  if(t<12)tableTake(c,pending.cast??=[],t,s.things,witnessed,houseSound.lips())
+  if(t<12)tableTake(c,pending.cast??=[],t,s.things,witnessed,houseSound.performing(6)&&houseSound.lips())
   else{c.translate(120,0);gideon(c,t*.4,0,false)}
  }
  return {act,record,ingest,show,entry,paint,notice,cue,toastScene,frame,feed:()=>rows().filter(x=>x.script).slice(-4).map(q=>entry(q,true)).join('')}

@@ -31,7 +31,7 @@
   if(close){cut={q:[],at:now,organic:true};A.classList.add('cut')}
   speech.entry=screenplay.record(known?a.i:-1,text,'',{channel:close?'Scene':'Overheard',voice:a.i})
   const dur=houseSound.say(a.i,text,vol*(close?1:cl(1-gap/920,.32,1)),{pan:cl((a.x-hero.x)/840,-.74,.74),filter:close?17000:Math.max(2150,13700-gap*20)})
-  voiceUntil=now+(dur||Math.max(2.35,.83+text.length*.061))
+  voiceUntil=now+(dur ? .01 : Math.max(2.35,.83+text.length*.061))
   return true
  }
  function selfDirection(a,j,pos,real){
@@ -106,7 +106,7 @@
    if(voice&&inSight(voice)&&alarm.distance===0)listenTo(voice,phrase,true,1)
    else{
     const dur=houseSound.say(5,phrase,[.95,.52,.29][alarm.distance],{filter:[11800,1800,980][alarm.distance],pan:alarm.pan,echo:.16})
-    voiceUntil=now+(dur||5)
+    voiceUntil=now+(dur ? .01 : 5)
     speech={i:-1,at:now,distant:true,text:phrase,known:false}
     screenplay.record(-1,phrase,'',{voice:5,channel:'Overheard'})
    }
@@ -145,7 +145,7 @@
    if(!a||!inSight(a)||Math.hypot(a.x-hero.x,(a.y-hero.y)*1.75)>322)return false
    const tag=key+'-'+call.id
    if(called!==tag){called=tag;houseSound.say(call.j,call.text,.86);screenplay.record(call.j,call.text,'',{tag:'call'+call.id,voice:call.j,kit:a.gear})}
-   banner.hidden=false
+   banner.hidden=houseSound.waiting()
    if(banner.dataset.code!==tag){
     banner.dataset.code=tag
     banner.innerHTML=meta(names[call.j]+'   /   A word?')+'<p>'+esc(call.text)+'</p><div class="actions">'+btn('answerCall','Answer','primary small')+btn('reply:later:'+call.id,'Later','plain small')+'</div>'
@@ -159,11 +159,12 @@
     return true
    }
   }
-  if(chat&&now>voiceUntil&&!dest&&seek==null){
+  if(chat&&!houseSound.speaking()&&now>voiceUntil&&!dest&&seek==null){
    const u=clockAge()-chat.at
    const a=players.get(chat.i),b=players.get(chat.j)
    if(a&&b&&Math.hypot(a.x-b.x,1.6*(a.y-b.y))<485&&u<13){
     const second=u>=5||chatTurn[chat.id]===1
+    if(!second)voiceDesk.warm(chat.j,chat.b)
     if(!chatTurn[chat.id]||chatTurn[chat.id]<2&&second){
      if(listenTo(second?b:a,second?chat.b:chat.q,false,.76,second?chat.i:chat.j)){
       chatTurn[chat.id]=second?2:1;join=chat.id;return true

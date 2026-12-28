@@ -227,6 +227,7 @@ const world=(()=>{
    if(f)houseSound.say(focus,f.t)
   }
   if(i>=0&&!s.humans.includes(i)){
+   for(const name of ['answer','offer','hard','alibi'])voiceDesk.warm(i,plot[i][name])
    const hello=setting(i)?.greeting||plot[i].before
    spokenPortrait=screenplay.record(i,hello,'',{voice:i,kit:gear(i),tag:'meet-'+s.p+'-'+i+'-'+setting(i)?.visits})
    houseSound.say(i,hello,1)
@@ -370,20 +371,21 @@ const world=(()=>{
   if(!readable)text='… '+text.split(' ').slice(-5).join(' ')
   const known=inSight(a,close)||a===hero
   speech={i,text,k,close,at:now,partner,known}
-  if(close&&i!==0&&!calm)ensemble.signal(a,'gesture',now,Math.sign(hero.x-a.x))
+  if(close&&i!==0&&!calm)speech.gesture=true
   speech.entry=screenplay.record(known?i:-1,text,'',{channel:close?'Scene':'Overheard',voice:i})
   for(let guest of players.values())if(guest!==a&&Math.abs(guest.x-a.x)<530)ensemble.signal(guest,'line',now,Math.sign(a.x-guest.x))
   const dur=houseSound.say(i,text,close?.96:cl(.98-distance/1540,.25,.94))
-  voiceUntil=now+(dur||Math.max(3.35,1.6+text.length*.058))
+  voiceUntil=now+(dur ? .01 : Math.max(3.35,1.6+text.length*.058))
  }
  function choreography(){
-  if(speech&&now>=voiceUntil&&!houseSound.speaking()){speech=null;voiceUntil=now+.57}
+  if(speech&&now>=voiceUntil&&!houseSound.speaking()){voiceUntil=now+(speech.i>=0?houseSound.gap(speech.i,speech.text):.34);speech=null}
   if(speech&&speech.i>=0&&!players.has(speech.i)){skipCut()}
   if(s.p===3&&s.room===6&&discoveryDue&&now-arrival>1.86){
    discoveryDue=false;quietUntil=now+.6;director.discover();return
   }
   if(s.p===3&&s.room===6&&discoveryDue)return
   if(conversations())return
+  if(houseSound.speaking())return
   if(wave===0&&now>voiceUntil&&!dest&&!keysActive){
    wave=1
    if(!watching){
@@ -393,10 +395,10 @@ const world=(()=>{
 
     if(!rally&&!q.length&&!s.places?.[s.i]&&s.p===1)q=[[s.i,0]]
     if(!q.length&&s.p===3&&s.room===6&&!s.places?.[s.i])toast('Gideon is dead. '+s.heard)
-    if(q.length){cut={q,at:now};voiceUntil=now+.43}
+    if(q.length){for(const [i,k] of q)voiceDesk.warm(i,lines[i][k]);cut={q,at:now};voiceUntil=now+.43}
    }
   }
-  if(speech&&now>=voiceUntil&&!houseSound.speaking()){speech=null;voiceUntil=now+.57}
+  if(speech&&now>=voiceUntil&&!houseSound.speaking()){voiceUntil=now+(speech.i>=0?houseSound.gap(speech.i,speech.text):.34);speech=null}
   if(speech||now<voiceUntil||wave===0||dest)return
   if(cut){
    if(cut.q.length){let [i,k]=cut.q.shift();if(players.has(i))say(i,k,true);return}
@@ -480,9 +482,12 @@ const world=(()=>{
    while(pieces.length&&pieces[0].y<a.y)pieces.shift().paint()
    let mine=a===hero
    a.h=sizes[a.i]*perspective(a.y)
-   a.speaking=!!speech&&a.i===speech.i
+   a.speaking=!!speech&&a.i===speech.i&&!houseSound.waiting()
    if(!speech&&s.social?.call?.j===a.i&&houseSound.lips())a.speaking=true
-   a.talk=a.speaking&&houseSound.lips()
+   if(a.speaking&&speech?.gesture&&houseSound.performing(a.i)){
+    speech.gesture=false;ensemble.signal(a,'gesture',now,Math.sign(hero.x-a.x))
+   }
+   a.talk=a.speaking&&houseSound.performing(a.i)&&houseSound.lips()
    a.viseme=a.talk?houseSound.shape():null
    if(!mine&&!M.open&&!calm){
     const gap=Math.abs(a.x-hero.x),direction=Math.sign(hero.x-a.x)
@@ -538,7 +543,7 @@ const world=(()=>{
   }
   let words=el('words'),hint=el('pointerTip')
   if(words){
-   words.hidden=!speech||!subject&&!speech.distant
+   words.hidden=houseSound.waiting()||!speech||!subject&&!speech.distant
    if(speech&&(subject||speech.distant)){
     const code=speech.i+speech.text+speech.known
     if(words.dataset.code!==code){
