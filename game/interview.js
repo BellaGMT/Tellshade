@@ -1,0 +1,98 @@
+let spotlight=-1,answering=0,callMode=false,afterLine=''
+function invitation(){
+ const x=s.social?.call
+ if(!x)return ''
+ const publicCase=x.k==='accuse'
+ return '<div class="summons">'+meta((publicCase?'Before the table':'In conversation')+'   /   '+names[x.j])+'<p>'+esc(x.text)+'</p>'+btn('answerCall',publicCase?'Respond to the table':'Answer','primary small')+'</div>'
+}
+const written=new Map()
+function draftKey(){return [key,s.p,guest,callMode?answering:'talk'].join('/')}
+function writing(j,call){
+ const last=s.feed.findLast(x=>x.from===s.i&&x.to===j&&!x.action)
+ return '<div class="typeIn">'+(last?'<small>You &nbsp; “'+esc(last.t)+'”</small>':'')+
+ '<label for="ownLine">'+(call?'Your answer':'Speak to '+names[j])+'</label><div><input autocomplete="off" maxlength="260" id="ownLine" value="'+esc(written.get(draftKey())||'')+'" placeholder="'+(call?'Answer in your own words…':'Ask your own question…')+'">'+btn('writeLine',call?'Reply':'Ask','primary small')+'</div>'+
+ (!call&&!s.humans.includes(j)&&[4,6].includes(s.p)?'<label><input id="tableLine" type="checkbox"> Say it before the table</label>':'')+'</div>'
+}
+D.addEventListener('input',ev=>{if(ev.target.id==='ownLine')written.set(draftKey(),ev.target.value)})
+D.addEventListener('keydown',ev=>{if(ev.target.id==='ownLine'&&ev.key==='Enter'&&!ev.isComposing&&!ev.repeat){ev.preventDefault();doIt('writeLine')}})
+async function writeLine(){
+ const k=draftKey(),box=el('ownLine'),msg=box?.value?.trim(),j=guest,open=s.social?.call
+ if(!msg||loading||j<0||director.active)return
+ const isCall=callMode&&open?.j===j&&open.id===answering
+ houseSound.stopSpeech()
+ const human=s.humans.includes(j),pub=el('tableLine')?.checked===true
+ const sent=await request(isCall?{type:'respond',n:open.id,text:msg}:{type:'typed',text:msg,j,public:pub})
+ if(!sent)return
+ written.delete(k)
+ if(isCall&&s.social?.call){faceQuestion();return}
+ callMode=false
+ const line=s.feed.at(-1)
+ question=human?'':line.from===j?line.t:''
+ if(!question&&!human&&isCall){world.returnFloor();return}
+ encounterNumber++;render()
+ if(question){
+  spokenPortrait=journal.entries().findLast(q=>q.sig==='f-'+line.uid)
+  houseSound.say(j,question,.94)
+ }
+ if(human)toast('Delivered privately.')
+ el('ownLine')?.focus?.({preventScroll:true})
+}
+function replyPanel(x){
+ return writing(x.j,true)+'<div class="interview">'+meta(x.k==='accuse'?'Your defence':'Your reply')+'<div class="stack">'+x.options.map(([code,t])=>btn('reply:'+code+':'+x.id,code==='quiet'?'<i>'+t+'</i>':esc(t),'plain')).join('')+'</div>'+(x.k==='accuse'?'':btn('reply:later:'+x.id,'Can this wait?','small'))+'</div>'
+}
+function faceQuestion(){
+ const x=s.social?.call
+ if(!x)return
+ houseSound.stopSpeech();callMode=true;spotlight=x.j;answering=x.id
+ M.close();world.panel=true;guest=x.j;question=x.text;tab='people';encounterNumber++
+ spokenPortrait=s.humans.includes(x.j)||x.k==='accuse'?null:screenplay.record(x.j,x.text,'',{tag:'call'+x.id,voice:x.j,kit:gear(x.j)})
+ render()
+ if(s.humans.includes(x.j))return
+ const say=()=>houseSound.say(x.j,x.text,.9)
+ if(x.k!=='accuse'||!director.challenge(x.j,say))say()
+}
+async function interviewCommand(cmd,x,y){
+ if(cmd==='answerCall'){faceQuestion();return true}
+ if(['askAlibi','ally','confirm','tellDeath'].includes(cmd)){
+  if(await request({type:cmd,j:+x,subject:+y}))toast(cmd==='tellDeath'?'Message delivered.':'Question delivered.')
+  return true
+ }
+ if(cmd==='inviteTalk'){if(await request({type:'inviteTalk',j:+x}))toast('Your request was delivered.');return true}
+ if(cmd==='reply'){
+  const old=s.social?.call
+  if(!old||old.id!==+y)return true
+  houseSound.stopSpeech()
+  const here=world.visible()
+  if(!await request({type:'respond',n:+y,reply:x}))return true
+  if(x==='later'){
+   callMode=false
+   if(!here&&world.touring)world.returnFloor()
+   else{guest=-1;question='';tab='hear';render()}
+   return true
+  }
+  if(s.social?.call){faceQuestion();return true}
+  callMode=false
+  const line=s.feed.at(-1)
+  if(s.humans.includes(old.j)){world.openCase('people',old.j);return true}
+  guest=old.j;tab='people';question=line.t;encounterNumber++;render()
+  spokenPortrait=journal.entries().findLast(q=>q.sig==='f-'+line.uid)
+  houseSound.say(guest,question,.91)
+  return true
+ }
+ if(cmd==='askWho'){
+  pop('Someone else','<h2>Whom did you see?</h2>'+range.filter(n=>n!==s.i&&n!==guest).map(i=>btn('ask:other:'+i,names[i])).join(''));return true
+ }
+ if(cmd==='interrupt'){
+  houseSound.stopSpeech()
+  pop('Within earshot','<h2>Join the conversation</h2><div class="stack">'+['What did you hear?','I can speak for myself.','Whose account is that?'].map((t,n)=>btn('joinPair:'+x+':'+n,t)).join('')+btn('close','Keep walking','plain')+'</div>');return true
+ }
+ if(cmd==='joinPair'){
+  const text=['What did you hear?','I can speak for myself.','Whose account is that?'][+y]
+  M.close()
+  if(await request({type:'challengePair',n:+x,text})){
+   const line=s.feed.at(-1);world.panel=true;guest=line.from;question=line.t;tab='people';render();houseSound.say(guest,question)
+  }
+  return true
+ }
+ return false
+}

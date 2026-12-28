@@ -1,0 +1,202 @@
+const recordings=[
+ {
+  "There’s a seat here for someone called Conscience.": [
+   "v00.mp3",
+   3.72,
+   "00000000111111111111111101111111111111111101011111111110010000"
+  ],
+  "Does anyone else hear the rain getting louder?": [
+   "v01.mp3",
+   3.42,
+   "001101111111110111111111111111111111111111111111111100000"
+  ],
+  "Wait. Nobody touch the desk.": [
+   "v02.mp3",
+   2.32,
+   "011110100000000011111111011111111100000"
+  ],
+  "I heard two bells. Who rang the second?": [
+   "v03.mp3",
+   3.43,
+   "0111111110111111111111101000000001111111111111101011000000"
+  ],
+  "There’s a foreman in tomorrow’s paper. Funny thing. He’s been dead fifteen years.": [
+   "v04.mp3",
+   5.1,
+   "01111101111111111111110111101110001111101111111000001101111111111111111111111100000000"
+  ],
+  "An envelope came to my desk. The flap was sealed with flour and water. I know a kitchen when I smell one.": [
+   "v05.mp3",
+   8.33,
+   "0111011111111001111111111101100000001110111100011111111111111111111111111111110000000000000000000011111111111111110001111111111111110000000"
+  ],
+  "I had a pencil in one hand and my book in the other. Please don’t ask what I was writing.": [
+   "v06.mp3",
+   7.55,
+   "011111101111111111111111111110000011111111111000000111111111000000000000000001111111111111101111110011110111111111101110000000"
+  ],
+  "Fine. I wrote an accusation before I had a witness. I came here to kill a story.": [
+   "v07.mp3",
+   6.46,
+   "000111111111000001111111111100111111111111011111111111101110000000000000000001101111111111001111111111111000"
+  ],
+  "Find me the truth about the new will. I’ll give you my editor’s instruction in his own hand.": [
+   "v08.mp3",
+   6.85,
+   "0011111111110111111001111101111111111110000000000000000001111111111111011111111111111001111111111111111111111000000"
+  ]
+ },
+ {
+  "Do come in. We were just discussing discretion.": [
+   "v10.mp3",
+   3.93,
+   "000010011111111111111111111111111111111111111111111111111111111000"
+  ],
+  "I told you to take the little stairs.": [
+   "v11.mp3",
+   3.46,
+   "0111110111111111111101111111101101111111111111111111111000"
+  ],
+  "He’s dead. Is that what you’re telling me?": [
+   "v12.mp3",
+   3.46,
+   "0011111001111111100000000001111111101111111111111111111000"
+  ],
+  "You kept the letter, didn’t you?": [
+   "v13.mp3",
+   3.29,
+   "0000000001111111110110111111111111110000011111111111100"
+  ],
+  "If you’re here to sell me a scandal, at least spare me the family discount.": [
+   "v14.mp3",
+   6.12,
+   "0111011111111111111111111110111111111111110000000110111111110011101111111110110011111110111101111010000"
+  ],
+  "The printer sent Father the bill. He paid for the first run himself. You thought that little hatchet job was your editor’s idea?": [
+   "v15.mp3",
+   9.11,
+   "00101111111111111111111101111100000000011011111111111111111111111111111110000000000000000011111111101110111111111011010111101111111111111111111011111100"
+  ],
+  "I was waiting for someone on the little stairs. I’d almost prefer you thought I was with Father.": [
+   "v16.mp3",
+   7.21,
+   "0111111111111111011111111111111111111111111111000000000000000000000000111111111101100111111111111111111101111011111111000"
+  ],
+  "Yes, I offered money. Eight cottages stand between Father and a very profitable sale. Count the children at breakfast.": [
+   "v17.mp3",
+   7.66,
+   "01111111111111101111100000001111101111111111111111111111111111111111111101110111111111111100000000111111111111111111111111111000"
+  ],
+  "Show me the letter with my seal. I’ll put my inheritance on the table. You may find it amusing.": [
+   "v18.mp3",
+   7.56,
+   "0111111111100011111111111011111111111100000000000000001110111111111111101101111111111110000000000000011111001111111111111110000"
+  ],
+  "Back already? I thought a journalist preferred listening at doors.": [
+   "reply10.mp3",
+   3.72,
+   "001101111101110000000001101111111111111001011111111111001111111000"
+  ],
+  "Father? … Father, please.": [
+   "reply11.mp3",
+   2.7,
+   "000011111110000000000000000001111110111111111000"
+  ],
+  "I’m sorry. Whatever you wanted to ask me earlier… I can’t.": [
+   "reply12.mp3",
+   4.37,
+   "001111111111100000001111111111111111111111101111111111000000000001101111100000"
+  ],
+  "They keep calling him the deceased. His name was Gideon.": [
+   "reply13.mp3",
+   4.2,
+   "001101111001111111111111111111111111000000000000011111111111110111111110000"
+  ]
+ },
+ {
+  "These figures don’t add up, Nell.": [
+   "v20.mp3",
+   2.99,
+   "01000000111111111111110001111110111111100111111000"
+  ],
+  "Six pounds a month. How long do you expect me to hide it?": [
+   "v21.mp3",
+   5.0,
+   "001111111111111111111111000000000000011111111111110000111111111101111111111111011000"
+  ],
+  "Somebody has been through the accounts.": [
+   "v22.mp3",
+   2.73,
+   "0011111111111011111101111111111111110111100000"
+  ],
+  "I counted three seconds between the bells.": [
+   "v23.mp3",
+   2.93,
+   "0111111111111111111111111111110111111111111111100"
+  ],
+  "If he offers to show you the figures, ask for the ones in pencil.": [
+   "v24.mp3",
+   5.19,
+   "011111111111111111111111111111111000000000001111111000011111111111100111111111111111000"
+  ],
+  "This one? Every month. Even before it arrived. I did suggest we call it flowers.": [
+   "v25.mp3",
+   5.56,
+   "001111111100000011111111110000111111111111111111000000000000111111111111111111101111111110000"
+  ],
+  "I was counting between the sounds. I got to three. Then I started counting again.": [
+   "v26.mp3",
+   5.49,
+   "01111111111111111111111111111111010000001111101100111110000001111111111110111111111111111000"
+  ],
+  "Six pounds. I entered it once a month so a woman who officially drowned could afford to live.": [
+   "v27.mp3",
+   6.6,
+   "00111111011111111110000001111111111001111111111100000001111111111111110111111111111111101110111111011111110000"
+  ],
+  "Bring me Nell’s private ledger. I can tell you where every shilling went.": [
+   "v28.mp3",
+   5.01,
+   "000111111111111111011111111111111110000000111011111111111111111111111111111111000000"
+  ]
+ },
+ {
+  "The bridge is gone. We’re here for the night.": [
+   "v31.mp3",
+   3.72,
+   "01111111111011111111000000000000000001111111111111111111011000"
+  ],
+  "In a glass box at the town hall. The one I pledged was a copy. Twice, if you’re being particular.": [
+   "v35.mp3",
+   7.83,
+   "01111111111011101111111111011111000000000000001111111101111111111101110111000000000000000000000111111111101101111111110111011110000"
+  ],
+  "I went to find the pianist. The music continued without him. Damned clever instrument.": [
+   "v36.mp3",
+   5.55,
+   "011111111111111110111111110001111110111111111111111111000000000000011111011111111111111010000"
+  ],
+  "Stand back. Nobody touches anything. Who saw him last?": [
+   "reply30.mp3",
+   3.672,
+   "001111110110000000011111111111111100000000000111111111111110110000"
+  ],
+  "Where were you when the lights went out?": [
+   "reply31.mp3",
+   3.08,
+   "0001111111110001111111011000000111111111011111110000000"
+  ],
+  "But I could see you when the light failed. Was anyone there who can confirm that?": [
+   "reply32.mp3",
+   4.79,
+   "00111111111111111111111110001111100000000000000111111111111111111111011001111110000000"
+  ],
+  "Was anyone there who can confirm that?": [
+   "reply33.mp3",
+   2.93,
+   "0011111111111111111000000001111111110111111100010000"
+  ]
+ },
+ {},
+ {}
+]

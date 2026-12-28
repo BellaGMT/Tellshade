@@ -1,0 +1,89 @@
+TELLSHADE    /    The Last Supper at Blackwood Manor
+Private network playtest  •  one to six players
+
+QUICK START
+1. Extract this entire folder onto one computer. Use Node.js 24 on that computer. No npm installation is needed. Everyone else only needs a recent browser.
+2. In the extracted folder open a terminal and run
+   node serve.mjs
+   On Windows, Start-Tellshade.cmd runs the same command.
+3. Keep the terminal open. The host can open http://127.0.0.1:8787/ in a browser. Friends on the same trusted Wi-Fi should open the Wi-Fi address printed by the terminal, usually beginning with http://192.168. or http://10. Pick the computer's active local address. The 127.0.0.1 address only works on the host computer.
+4. Select Host a room, choose a part, open the room. Give friends the seven-character code. Each friend selects Join, picks a different guest and enters the code. Use different devices or separate browser profiles. Everyone needs a private screen.
+5. Confirm the roster together and press Begin. Empty seats become computer players. The invitation closes. Everyone advances each scene individually. The last confirmation moves the group forward. An absent player can resume with their original browser. After 90 seconds offline the host can replace an absent guest from Menu during play. There is no host migration.
+6. Press Ctrl+C in the terminal to stop hosting. If the browser refuses the connection, check the host is awake, the devices are on the same private network, and the terminal is still open. Guest Wi-Fi often isolates devices.
+
+OBJECT STUDY
+Select Object study on the title page. Drag in any direction, use Alt-drag or a two-finger twist to roll, pinch or scroll to zoom, and Shift-drag to pan. Double tap for detail. Tap once after Hide to restore the tools. Wipe and Empty affect only the study sample. More objects lets you examine the other models.
+
+CONVERSATION LOG
+Press L in the mansion or select Log. Filter by speaker, room, scene or minute. Bookmark a line, add a note, or select Compare on two lines. Notebook opens the corresponding entry. Recorded lines and browser speech can be replayed. Text messages stay silent. The log is local to this browser.
+
+IN THE MANSION
+Walk in as Inez starts a solo investigation immediately. Host a room starts a shared game. Tap the floor, press arrows or WASD to walk. Select a guest, furnishing or side door to walk over. E approaches a nearby point. M opens the map. Look around gives a list of people and furnishings in the room.
+
+FLOOR PLAN
+Press M while exploring. Select a room, then Walk to. Use Ground floor and Upper floor to see both levels. The + and − buttons zoom. Drag to pan when zoomed in. Locate returns to your own portrait. Press M again to close the map. During a walk you can steer manually to cancel the route.
+Solid portraits are guests you can see. Select a faded portrait to check the last time and place you saw someone. Walking there takes you to that sighting. Guests may have moved. Add a note saves a private observation to your notebook. In the dark, Last sightings keeps your memories until visibility returns.
+For more control at a doorway, select the door directly or use Look around. Listen for a fragment, Peek for a glimpse, Knock or Open & enter. An occupied private room can interrupt an automatic walk. Knock and then choose Open & enter to continue. Some furniture has an action when you approach it. Select the bench to sit and walk again to stand.
+
+CORRIDORS AND STAIRCASES
+Try the Office, then East landing. Or cross the Music room and head to Gallery for the West landing. Click the painted stairs or select the landing button. On the floor plan you can also select an upstairs destination and let the game find a route. At a door, the arrow points to the corresponding wall. Click the floor past the drinks cart to walk around it.
+A crossing follows the passage automatically. Choose Pause or press Space to stop. Choose Turn back or press Escape to retrace your steps. M lets you watch the route on the map. Close it to return to the walk.
+After the verdict, choose Replay the night. Play advances the house register, or drag the slider to a particular event. Select a name to find that person at that moment. The register uses room visits and sampled steps, with scheduled routes for computer guests outside your view. Start a fresh case for a complete register.
+
+BELONGINGS AND SKETCHES
+In the dining room, choose Look around and select Crystal glass. Drag across the object to turn and tilt it. Select Loupe to examine a detail with a finger or mouse. Light moves the lamp. Carry takes a portable object. Press I or choose Look around, then My belongings, to see what you have. Put away the accessory you are wearing and bring it out again. When you are standing near someone with a free hand, you can offer a portable item by choosing Give to. Set down puts it at your feet. Put back requires a return to its original spot. Other guests may see a held item. A pocket keeps it private.
+Use Sketch to save the current view. N opens your notebook. Under Clues, select a sketch and choose Compare to see it beside another version or a document. The notebook keeps its earlier observations in this browser when the object changes. A sketch stays private. Pinning an official record shares both sides. Changing a personal item never changes the sealed record.
+Try the desk drawer in the Office. Pulling out a letter, pocketing it, passing it to someone standing nearby and tearing it leave different traces. Tearing is permanent within this case. To try the cart, select Drinks cart under Look around. Stand in front of the cart and choose Roll cart. Wait for guests to clear the other end if movement is blocked.
+After the vote, open Replay the night and choose View room. Earlier and Later revisit recorded moments. The replay restores the tracked objects and clothing at that point and estimates positions from movement samples. It does not record continuous video, all gestures, or every passing step.
+
+PLAYTEST SCOPE
+Selected personal accessories, portable items, room fixtures and the current case records are active. Much of the painted scenery remains decorative. The corridors and stairs play as directed crossings. Doors return to their closed position after passage. The game does not simulate a full weather or destruction system, and some interactions use a shared reaching pose. Footsteps use recordings. Some other effects are synthesized.
+
+INVESTIGATING
+Pause near two guests to overhear a conversation. When ready, choose Join the toast and then Raise a glass. During an inquiry, looking around is free. Inspecting an unopened record costs a search. At last call you can request private copies before the vote.
+N opens the notebook. In Timeline, mark two entries to compare them. Write your own link and save it. Notes and links stay in this browser. Menu offers a recap and three optional levels of hints.
+Click or tap to activate sound. Open Audio to test the bell or compare wood, marble, carpet and tile. Adjust Rain and thunder or Footsteps independently of Master volume. Your browser remembers these settings. Full recording credits are under Audio and in licenses/Footsteps.txt. Some lines have recorded performances. Other dialogue needs an English speech voice installed and enabled in your browser. Availability varies offline. Text chat stays silent.
+ 
+AT THE TABLE
+A guest can lie. A record cannot. Read the reverse before publishing anything.
+A private note reaches one person. A Show gives them a copy they may later share.
+The notebook stores your rough notes on this browser. Only a single resume shortcut is kept in each profile. The last deal in that profile replaces it.
+Players with the same turn can act in any order. When a record has already been pinned you can read it for free. Make a case at the hearings and vote individually. Four votes convict. A complete reconstruction earns separate credit.
+Menu → Cast rehearsal shows all seven figures. Choose Full take, Walk, Turn, Sit & rise, Gesture, Speak, Close-up, Costume or an expression. Direct the gaze with the pointer. Luc also has a keyboard study. Rehearsal does not change a case.
+Contains an off-screen death, family violence in testimony and blackmail.
+
+PRIVACY
+This server listens on all local IPv4 interfaces over HTTP, without transport encryption or user accounts. Only use it on a trusted private network. Do not expose the port to the internet. Do not share real personal information. The operator can read the SQLite database, including messages and roles. Rooms become unavailable after a day of inactivity. New rooms trigger cleanup of expired rows. To clear all local rooms, shut down the host and remove tellshade-local.db and its companion files. This also erases unfinished games.
+
+EDITING
+game/story.mjs + game/roles.json hold lines and exhibits. game/things.mjs tracks objects, game/props.js projects them into rooms, game/examine.js and game/examine.css draw inspections, game/engine.mjs applies rules, game/service.mjs handles persistence. game/play.html + game/play.js + game/manor.js + game/atlas.js + game/atlas.css + game/explore.js + game/passage.js + game/interior.js + game/footwear.js + game/journal.js + game/ambience.js + game/voices.js + game/cast.js + game/rehearsal.js + game/inez.js are editable browser sources. public/manor/inez.html is the self-contained full-body study. Use node make.mjs Tellshade.html to refresh both the hosted client and the standalone solo file. Run node test.mjs from the extracted folder to exercise the engine against memory-only SQLite. Run node audit.mjs to verify all 34,560 registers, culprits, exits and test mark combinations. Tests reveal spoilers. Fonts are distributed with their individual licenses.
+
+Read the Markdown guides in game for model dimensions, the renderer, state rules and rebuild instructions.
+
+THE CAST AND THE CAMERA
+On the title page open Between glances and choose Lights return to see the whole ensemble. Use Return to screen tests or Escape to skip. Daybreak is a sample verdict. In a live case only the resolved game supplies that ending. Use the menu to reduce motion. At supper begins with Inez. Choose Half speed, then Pick up & sip. Select Bram for his uniform or Table to watch the dinner. Full body switches to the rehearsal floor.
+The cinematic renderer and timings are in game/cinema.js. The six cut sound mixes are in public/manor. The wardrobe rules and action contracts are in game/continuity.mjs and game/blocking.json. Read game/CHARACTER_BIBLE.md and game/Narrative-Consistency.md for the production review. Run node game/validate.mjs as well as the tests above.
+
+WITNESSES AND ALIBIS
+Choose Walk in as Inez for a quick solo game. To see the change in Vera, speak to her at supper, leave the conversation and approach her again. Ask the same question a second time. Let the toast finish and choose how to spend the blackout. Give guests time to cross the house before calling the hearing. You can keep exploring while they travel. If someone wants a word, choose Answer or Later. Claims, silence, named witnesses, papers, and promises can all have different consequences. No trust score appears on screen.
+
+In a shared game the host enters the library first. Other players hear the bell where they were and can travel to the library. Speak with a player in your room to offer a pact, request their account or check it with another guest. A player who knows about the death can tell another guest. The hearings bring the group together. Questions about alibis and direct challenges at the table are public. Documents shown privately stay private unless published. Check your log for who said what. Your vote, your reconstruction and your personal goal are scored separately.
+
+
+
+Run node game/social-test.mjs for a simulated clock, repeated interviews, named witness checks, limited observations, staggered discovery, emotional continuity, human seat privacy, pacts and a wrongful verdict. Run node test.mjs for the SQLite multiplayer and object tests. Run node game/validate.mjs for cast and film checks, and node audit.mjs to check all 34,560 combinations of the physical evidence. The tests use local processes and simulated clients. They do not measure latency across real player devices.
+
+CAST AUDITIONS
+Choose Voice room on the title page. Pick a guest and a take, compare all seven on the same sentence or start a blind round. Screen tests are staged performances separate from your investigation. They include the discovery of the body. The other tabs do not affect the case. Some sounds and accents are provisional.
+
+SPEAK IN YOUR OWN WORDS
+Walk up to a guest and use the text field. Press Enter or Send. Answer an approaching guest through Answer. A name, room, time or specific incident gives your partner something to address. A witness can be named in the same sentence as a room. You can ask follow-ups. When playing with friends, human-to-human text is delivered to the other player. The field uses an authored English conversation system with a limited vocabulary and memory, without a network language model. It can misunderstand qualifiers, complex sentences and unrelated topics. Computer guests have access to the observations and relationships of their own role. New text and uncovered dialogue may use local speech voices if available. The voice room uses bundled recordings. Stored speech timing is estimated from phonetic spelling and recorded amplitude.
+
+WINTER GARDEN
+Use the map to walk to the Winter garden upstairs. Choose Sit on velvet bench in Look around, or tap the cushion. Wait to see Inez write or move the pointer to catch her attention. Use Stand up or choose a destination to leave. Four free-standing benches are usable. The remaining painted seating is scenery. A guest may stop and speak if the timing suits them. The demonstration is staged. It is not a required clue.
+
+SEATING REGRESSION CHECK
+Run node game/seating-test.mjs to check the first rendered pose, all seven rigs on each bench and spring recovery after corrupted state.
+
+ENGINE CHECKS
+Run node game/voice-test.mjs to check takes, speech curves, speaker profiles, typed testimony and exclusive bench claims. The room configuration and joint targets are in game/seating.js. The performance and audition sources are in game/direction.js and game/listen.js. The prepared speech assets are in public/manor. Run node make.mjs after editing the source.

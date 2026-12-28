@@ -1,0 +1,22 @@
+#modal:has(.transcript){width:min(850px,97vw);max-width:97vw;background:linear-gradient(108deg,#1c3030,#102024 75%);padding:clamp(12px,2.3vw,30px);border:1px solid #b89158}
+.transcript h2{font:normal clamp(26px,4vh,43px) Georgia,serif;color:#ffe6b8;margin:5px 0 14px}
+.logFilter,.lineFoot,.lineOps,.byline{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.logFilter{border-block:1px solid #8c6848;padding:9px 0}
+.logFilter select{width:auto;min-width:0;flex:1;background:#142427;color:#efdab0;border:1px solid #5f624f;padding:8px;font:15px Georgia;border-radius:4px}
+#scriptBody{max-height:57dvh;overflow-y:auto;overscroll-behavior:contain;scrollbar-color:#94764a #132628;min-height:160px}
+.scriptLine{display:flex;gap:16px;padding:19px 6px;border-bottom:1px solid #e0bb7533;text-align:left}
+.speakerPic{border-radius:50%;background:radial-gradient(#856245,#472b20 80%);border:1px solid var(--accent);width:62px!important;height:62px!important;flex:none;box-shadow:inset 0 0 0 3px #182322}
+.wordsOnPage{flex:1;min-width:0;overflow-wrap:anywhere}
+.byline b{font:700 21px Georgia;color:var(--accent)}
+.scriptLine i,.cueLine{color:#cdc3ab;font:italic 17px/1.42 Georgia}
+.scriptLine i{display:block;margin:5px 0}
+.scriptLine p{color:#fff1d6;font:19px/1.45 Georgia;margin:4px 0}
+.byline time,.cueLine time,.byline small{font:14px/1.4 Georgia;letter-spacing:.025em;color:#cbbda1}
+.byline time{margin-left:auto}.cueLine time{display:block;margin-top:6px}
+.cueLine{text-align:center;padding:20px 5px;border-bottom:1px solid #e0bb7533}
+.lineOps{margin-top:6px;gap:2px}.lineOps button.small,.logFilter button.small{color:#deb779;font-size:14px;padding:5px 8px;min-height:34px}
+.lineOps button.active{background:#e4ba75;color:#172328}.lineFoot{justify-content:space-between;margin-top:10px}
+.marginal{font:italic 17px Georgia;color:#f3cf8e;border-left:2px solid;padding:4px 12px;white-space:pre-line}.emptyLog{padding:2em 0;text-align:center;color:#cdb48b}
+#hostToast{width:min(100%,360px);display:block;margin:0 auto 12px;background:radial-gradient(ellipse at 40% 35%,#835443,#261c23);border:1px solid #dcb46c}
+@media(max-width:630px){.logFilter select{flex:1 1 35%}.scriptLine{gap:9px;padding:14px 0}.speakerPic{width:43px!important;height:43px!important}.byline time{font-size:13px}.byline b{font-size:18px}.scriptLine p{font-size:17px}#scriptBody{max-height:52dvh}}
+.atEntry{outline:1px solid #e4bd71}.hostLine{display:flow-root;margin:1em 0}.hostLine b{color:#edcf8d}

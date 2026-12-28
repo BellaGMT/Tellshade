@@ -1,0 +1,93 @@
+#modal.mapOpen{position:fixed;inset:0;margin:auto;width:min(100vw,1800px);height:min(100dvh,1120px);max-width:100vw;max-height:100dvh;border:1px solid #b88949;padding:0;background:#071d1d;color:#fae6b8;overflow:hidden;box-shadow:0 0 0 100vw #020e11df}
+.atlas{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;background:radial-gradient(ellipse at 79% 24%,#193332,#061a1c 70%);--gold:#efbc60}
+.atlas button{min-height:0;letter-spacing:normal;margin:0;line-height:1.2}
+.atlas .planHead,.planFoot{position:relative;inset:auto;margin:0;border:0;border-bottom:1px solid #d0a058;display:flex;align-items:center;justify-content:space-between;padding:10px 2%;gap:12px;background:#061618;width:100%;z-index:1}
+.planHead h2{font:600 clamp(20px,2.55vw,44px)/1.1 display,Georgia,serif;color:#ffedc5;margin:0}
+.planHead .meta,.atlas aside .meta{font-size:clamp(10px,1vw,16px);letter-spacing:.21em;color:#ebbb6e;margin:5px 0 0}
+.planHead time{font:600 clamp(14px,1.6vw,26px) Georgia;color:#ffda92;font-variant-numeric:tabular-nums;white-space:nowrap}
+.planFloors,.planFoot>div{display:flex;gap:5px}
+.planFloors button,.planHead button,.planFoot button{padding:9px 14px;color:#f4ce8a;background:#0a2021;border:1px solid #946c3c;border-radius:5px;font-size:clamp(13px,1.13vw,19px)}
+.planFloors .on,.atlas button.primary{background:linear-gradient(#ffda83,#ecad41);color:#28180d;border-color:#f6cd81;box-shadow:inset 0 0 0 2px #4222098a}
+.mapBody{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) clamp(245px,23vw,415px)}
+.chart{overflow:auto;position:relative;display:flex;padding:0;background:#081516;scrollbar-width:thin;scrollbar-color:#a47940 #081516}
+.atlasPaper{position:relative;margin:auto;background-size:100% 100%;flex-shrink:0;isolation:isolate;container-type:inline-size;touch-action:pan-x pan-y;user-select:none}
+.atlas .roomHit,.atlas .pinFace,.atlas .stairPin{display:block;position:absolute;background:transparent;border:0;outline-offset:-3px;padding:0;box-shadow:none;border-radius:0;min-width:0;color:#ffe9bf}
+.atlas .roomHit{display:flex;align-items:flex-end;justify-content:center;padding-bottom:2%;background:none}
+.atlas .roomHit:hover,.atlas .roomHit.chosen{box-shadow:inset 0 0 0 2px #ffe49a,inset 0 0 2.5cqw #ffc05785;transform:none}
+.atlas .roomHit.here{outline:3px solid #fcbe45}
+.atlas .roomHit span{font:600 2.03cqw/1.16 Georgia;padding:.2em .7em;background:#08181cf5;color:#fff0ce;border:1.7px solid #e7bd6b;border-radius:.42em;box-shadow:0 2px 6px #150b06;white-space:nowrap}
+.atlas .roomHit.here span{color:#ffd071}
+.atlas .pinFace,.atlas .stairPin{width:5.7%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:.24cqw solid #ffe5a3;background:#5e3324;box-shadow:0 .2cqw .65cqw #170d08e6;transition:left .09s linear,top .09s linear;z-index:3}
+.atlas .pinFace[hidden]{display:none}
+.atlas .pinFace canvas,.planPrint canvas,.planPrint img{display:block;object-fit:cover;width:100%;height:100%;border-radius:50%}
+.atlas .pinFace.me{border-color:#ffca47;background:#824427;z-index:5}
+.atlas .pinFace.faded{border-style:dashed;border-color:#ffdb95;background:#3a2f20d9}
+.pinFace.faded canvas{filter:sepia(.83);opacity:.63}
+.atlas .pinFace.focused,.atlas .pinFace:hover{outline:.25cqw solid #fff6d7;outline-offset:2px;z-index:6}
+.atlas .pinFace small{position:absolute;top:90%;left:50%;transform:translateX(-50%);background:#061819;color:#ffe7b1;font-size:clamp(9px,1.29cqw,24px);border-radius:3px;padding:1px 4px}
+.atlas .pinFace.me small{background:#ffca47;color:#1e1810}
+.atlas .stairPin{width:3.5%;font-size:2.1cqw;z-index:2;background:#061819}
+.planLine{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;filter:drop-shadow(0 2px 2px #2c1505)}
+#mapCard{border-left:1px solid #be914d;overflow:auto;padding:clamp(12px,1.7vw,26px);text-align:center;display:flex;align-items:center;flex-direction:column;gap:1em;scrollbar-width:thin}
+.planPrint{width:min(87%,29dvh);flex-shrink:0;aspect-ratio:1;background:radial-gradient(#903938,#381516);border:3px double #f4c979;box-shadow:0 0 0 4px #533519;border-radius:50%}
+.cardText,.cardTools{width:100%}
+.cardText h3{font:600 clamp(22px,2.1vw,40px)/1.05 Georgia;margin:0;color:#ffedc8}
+.cardText p{border-top:1px solid #ad854e;padding-top:1em;color:#f4deb6;font-size:clamp(14px,1.24vw,21px);text-align:left;margin:1em auto 0}
+.cardText strong{color:#eaba6e;font-weight:500}
+.atlas .cardTools button{width:100%;justify-content:center;padding:11px 7px;font-size:clamp(14px,1.2vw,20px)}
+.atlas .replayList button{justify-content:flex-start;font-size:.87rem;padding:5px}
+.planFoot{border-top:1px solid #d0a058;border-bottom:none;font-size:clamp(13px,1.18vw,20px);color:#fae0ad}
+.planFoot b{color:#ffc34d}
+.planFoot input{min-width:55px;flex:1;accent-color:#ffc34d}
+.planFoot #stamp{white-space:nowrap}
+@media(max-width:850px) and (orientation:portrait){
+ .mapBody{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}
+ #mapCard{display:grid;grid-template-columns:23% 1fr;gap:10px;max-height:37dvh;border-top:1px solid #976f42;text-align:left}
+ .cardTools{grid-column:1/-1;display:flex}
+ .replayList{display:grid;grid-template-columns:1fr 1fr}
+ .cardText p{padding-top:5px;margin-top:5px}
+ .planHead{flex-wrap:wrap}.planFloors{order:4;width:100%;justify-content:center}
+ .planHead .meta{display:none}.planFoot{font-size:11px}
+ .planFoot button,.planHead button{padding:6px 8px}
+ .atlas .pinFace{width:7.9%}.atlas .roomHit span{font-size:2.65cqw}
+ .chart{background:linear-gradient(135deg,#0b2727,#131b1c)}
+}
+@media(max-height:540px){
+ .atlas .planHead,.planFoot{padding:4px 1%}
+ .planHead .meta{display:none}.mapBody{grid-template-columns:1fr 186px}
+ .planHead button,.planFoot button{padding:4px 7px}.planHead h2{font-size:19px}
+ #mapCard{padding:9px;gap:7px}.planPrint{width:19vh}
+ .cardText h3{font-size:18px}.cardText p{font-size:13px;padding-top:4px;margin-top:4px}
+ .atlas .cardTools button{padding:6px;font-size:13px}
+}
+.passage{position:absolute;top:33%;right:20px;padding:8px 13px;background:#081820dd;color:#ffd897;border:1px solid #c38f51}
+#trip{position:absolute;top:16%;left:50%;transform:translateX(-50%);font-size:.85rem;padding:7px 14px;border-radius:18px;background:#081820dd;color:#ffde9f}
+#trip[hidden]{display:none}
+.keyhole{height:195px;position:relative;background-position:center;background-size:cover;overflow:hidden;border:2px solid #91623b;margin:12px 0}
+.keyhole:after{content:"";position:absolute;inset:0;background:linear-gradient(92deg,#100c0b 30%,#774020 31%,#0f0c0766 33%,transparent 37%,transparent 63%,#130f0d 66%,#75401d 67%,#160d0b 69%)}
+.keyhole canvas{position:absolute;height:90%;left:50%;bottom:-8%;transform:translateX(-50%)}
+.atlas .roomHit:not(:disabled):hover{background:#ffb43812;transform:none}
+.atlas .pinFace:not(:disabled):hover,.atlas .stairPin:not(:disabled):hover{transform:translate(-50%,-50%) scale(1.08)}
+.atlas .pinFace small{white-space:nowrap}
+.atlas .roomHit span{position:relative;z-index:2}
+.atlas .planHead h2{font-family:theatre,Georgia,serif}
+.atlas .planHead .vis{display:none}
+.chart{background:radial-gradient(ellipse,#2e3425,#081b1a 82%);border-block:1px solid #654327}
+.atlas .roomHit.chosen:not(.here){outline:2px solid #ffd789}
+#mapCard{justify-content:safe center}
+#mapCard .planPrint{background:radial-gradient(ellipse at 60% 40%,#953540,#38151a)}
+.planBand{display:flex;align-items:center;justify-content:center;color:#c5a36b;gap:1em;letter-spacing:.23em;font-size:clamp(10px,1vw,16px);text-transform:uppercase;padding:6px;text-align:center;margin:auto;position:absolute;left:0;right:0;pointer-events:none}
+.planBand:before,.planBand:after{content:"";background:linear-gradient(90deg,transparent,#b78d50);height:1px;flex:1}
+.planBand:after{transform:rotate(180deg)}
+footer .planFloors{display:none}
+.spaceHud .door.up,.spaceHud .door.down,.spaceHud .door.hidden{right:2%;top:26%}
+.spaceHud .door.down:first-of-type{left:2%;right:auto}
+.spaceHud .door.hidden{top:54%;right:10%}
+.spaceHud .door.north,.spaceHud .door.south{left:50%;transform:translateX(-50%);top:17%}
+.spaceHud .door.south{top:auto;bottom:15%}
+.spaceHud .door.south~#trip{top:19%}
+.crossBar{display:none}
+.crossing .crossBar{display:flex;position:absolute;bottom:4%;left:50%;transform:translateX(-50%);gap:10px;white-space:nowrap}
+.crossBar button{background:#0a171bf0;border:1px solid #bb945e;color:#ffda96;padding:8px 18px}
+.crossing .spaceHud .door,.crossing .hallFoot,.crossing #trip,.crossing #pointerTip,.crossing #words,.crossing [data-k=look]{display:none}
+@media(max-width:720px){.spaceHud .door.north{top:21%}.spaceHud .door.up,.spaceHud .door.down{top:27%}.spaceHud .door.south{bottom:20%}}

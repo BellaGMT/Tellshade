@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Inez Rios",
+    "kit": "book",
+    "parts": [
+      "trench",
+      "scarf",
+      "freckles",
+      "pencil"
+    ],
+    "move": "write",
+    "direction": "Messy dark hair, pencil, yellow trench, red scarf and a notebook hugged to the ribs. Lead with the eyes and lean in half a beat late. Let a thumb hold the page when an answer suddenly interests her.",
+    "scene": "Inez holds a page open against her ribs. Her pencil stops an inch short of the paper."
+  },
+  {
+    "name": "Vera Blackwood",
+    "kit": "pearls",
+    "parts": [
+      "column",
+      "gloves",
+      "hairpin"
+    ],
+    "move": "seam",
+    "direction": "Long neck, burgundy column dress, high asymmetric collar and opera gloves. Hold a pose until the others start to fidget. Correct one glove seam before answering an insult.",
+    "scene": "Vera draws a single crease out of her left glove. She watches you in the bowl of a spoon."
+  },
+  {
+    "name": "Ada Finch",
+    "kit": "pages",
+    "parts": [
+      "spectacles",
+      "cuffs",
+      "wristwatch"
+    ],
+    "move": "specs",
+    "direction": "Short, folded posture, oversized round lenses and cuffs cut too long. Stack documents against a hard edge. Count a silent three on the fingers before finding the courage to interrupt.",
+    "scene": "Ada sets four sheets square. The fifth has been folded small enough to fit under her watch."
+  },
+  {
+    "name": "Bram Vale",
+    "kit": "ribbon",
+    "parts": [
+      "pocket",
+      "epaulettes",
+      "loop",
+      "moustache"
+    ],
+    "move": "square",
+    "direction": "Box shoulders, squared jaw, silver moustache and an empty medal loop. Move on deliberate counts. An interruption causes a short inhale and one immaculate step backward.",
+    "scene": "Bram squares his chest. Above his pocket a pale rectangle has outlasted its ribbon."
+  },
+  {
+    "name": "Luc March",
+    "kit": "music",
+    "parts": [
+      "repair",
+      "bow",
+      "fingers"
+    ],
+    "move": "note",
+    "direction": "Narrow evening jacket, swept lock, long fingers and one visibly repaired cuff. The wrists arrive before the elbows. Stop tapping mid-phrase when a question finally lands.",
+    "scene": "Luc’s smallest finger plays the same invisible note every four seconds. It stops when he says Vera’s name."
+  },
+  {
+    "name": "Nell Pike",
+    "kit": "keys",
+    "parts": [
+      "apron",
+      "rolls",
+      "bun"
+    ],
+    "move": "keys",
+    "direction": "Grounded stance, sleeves rolled to different heights, keys gathered in one palm. Hold the body still and let the eyes arrive first. A deliberate closing hand can silence the keys and the room.",
+    "scene": "Nell catches her keys in her fist before they can chime. She studies the doorway over your shoulder."
+  },
+  {
+    "name": "Gideon Blackwood",
+    "kit": "glass",
+    "parts": [
+      "dinner-coat",
+      "cravat",
+      "moustache"
+    ],
+    "move": "toast"
+  }
+]

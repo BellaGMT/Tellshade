@@ -1,0 +1,11 @@
+.typeIn{margin:9px 0 14px;padding:14px 0;border-block:1px solid #deb57955}
+.typeIn>div{display:flex;gap:7px;align-items:stretch}
+.typeIn label{font:600 14px body,Georgia;color:#ebc489;display:block;margin-bottom:7px}
+.typeIn small{display:block;overflow-wrap:anywhere;font:italic 16px Georgia;color:#c9c6b4;margin:0 0 10px}
+.typeIn input#ownLine{margin:0;min-width:0;flex:1;background:#091617;border:1px solid #927e58;font-size:16px;color:#fff0d1;padding:11px;border-radius:3px}
+.typeIn input#tableLine{width:auto}
+.typeIn button{margin:0}
+.listening{text-align:center}.listening canvas{width:100%;height:auto;max-height:48dvh;object-fit:contain;background:#0a1b1f;margin:6px 0;border:1px solid #c79d5f77}
+.takes{display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap;margin:7px 0}
+.takes button{margin:0;font-size:16px;padding:7px 12px;min-height:34px}
+.listening p{font-size:16px;margin:6px 0}

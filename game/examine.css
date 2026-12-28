@@ -1,0 +1,21 @@
+#modal:has(.study){width:min(860px,97vw);max-width:97vw;padding:clamp(12px,2vw,26px)}
+.study h2{text-align:center;margin:6px;font-size:clamp(21px,3.6vh,38px)}
+.still{display:flex;align-items:center;justify-content:center;gap:5px;border-block:1px solid #a57845;background:#0b1c1d;overflow:hidden}
+.still canvas{width:min(100%,50dvh);max-width:100%;min-width:0;aspect-ratio:1;touch-action:none;cursor:grab;animation:liftPiece .25s ease-out}
+.still canvas:active{cursor:grabbing}.study .actions,.lensTools{display:flex;justify-content:center;align-items:center;gap:6px;flex-wrap:wrap;margin-top:10px}.study .dim{font-size:.92rem;text-align:center;margin:.6em 0}.study summary{cursor:pointer;text-align:center;color:#e9bc70}
+.study button.small{padding:7px 12px;font-size:.94rem;min-height:36px}
+@keyframes liftPiece{from{transform:translateY(12px);opacity:.15}}
+@media(max-width:680px){.study button.small{padding:6px 9px;font-size:.88rem}.study .dim{font-size:.81rem}.study .still:has(#secondObject){flex-wrap:wrap}.study .still:has(#secondObject) canvas{width:min(100%,32dvh)}}
+#modal:has(.study){width:min(940px,97vw);max-height:97dvh;background:#101f20;border:1px solid #a88247;padding:12px 18px 16px}
+.study .still{background:radial-gradient(ellipse at 34% 42%,#283431,#141e1f);border:0;position:relative}
+.study .still canvas{width:min(100%,calc(100dvh - 266px));min-width:0;min-height:204px;object-fit:contain;max-width:100%}
+.study .still:has(#secondObject){flex-wrap:nowrap}.study .still:has(#secondObject) canvas{max-width:49%;min-height:0}
+.study .dim{font-size:.91rem;letter-spacing:.03em;margin:6px 0}
+.study button.small{font-size:15px;border-radius:5px;min-height:36px}
+.study .lensTools button{color:#e5c690;background:transparent;border-color:transparent;padding:6px 9px}
+.study button[aria-pressed=true],.study button:hover{border-color:#d8ae6e;background:#352f25;color:#ffdfa3}
+#modal:has(.zen){padding:0;border:0;max-width:100vw;width:100vw;height:100dvh;max-height:none}
+#modal:has(.zen)>.row,.study.zen>:not(.still){display:none}
+.study.zen .still{height:100dvh}.study.zen canvas{width:min(100vw,100dvh);min-height:0}
+.modelList{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:600px){#modal:has(.study){padding:9px}.study .lensTools,.study .actions{gap:3px}.study button.small{font-size:14px;padding:6px 8px}.study .still canvas{width:min(100%,54dvh)}}
