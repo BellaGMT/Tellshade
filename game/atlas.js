@@ -216,9 +216,10 @@
   const id=info?portrait:here&&!replay?s.i:-1
   const label=info?roles[id][0]:rooms[r],sub=info?roles[id][1]:mapFloor(r)?'Upper floor':'Ground floor'
   const travelling=pos&&(portrait===s.i||here&&portrait<0)
-  const heading=travelling?passageName(passing.from,passing.r):info?replay?'Recorded at '+when(info.p,info.ms):live?(portrait===s.i?'Your location':'In sight'):'Last seen at '+when(info.p,info.ms):replay?'House register':here?'Your location':'Route'
+  const heading=travelling?passageName(passing.from,passing.r):info?replay?'Recorded at '+when(info.p,info.ms):live?(portrait===s.i?'Your location':'In sight'):(info.p===s.p&&clockAge()-info.ms/1000<26?'Just seen at ':'Last seen at ')+when(info.p,info.ms):replay?'House register':here?'Your location':'Route'
   const detailText=travelling?rooms[passing.from]+' → '+rooms[passing.r]:info?rooms[r]+(replay?' · '+parts[info.p]+(info.p===2||log[historyAt]?.[7]&&portrait===log[historyAt][2]?' · '+info.what:''):info.what?' · '+info.what:''):replay?(range.filter(i=>data[i]?.r===r).map(i=>names[i]).join(', ')||'No one recorded here.'):pathTo(r).map(v=>rooms[v]).join(' → ')
-  el('mapCard').innerHTML='<div class="planPrint">'+(id>=0?'<canvas width="400" height="400" id="cameo"></canvas>':'<img alt="" src="'+artwork(r)+'">')+'</div><div class="cardText"><h3>'+label+'</h3>'+meta(sub)+'<p><strong>'+heading+'</strong><br>'+esc(detailText)+'</p></div><div class="cardTools">'+
+  const claims=Object.entries(s.social?.reports||{}).filter(([n,v])=>!replay&&+n!==s.i&&(+n===portrait||portrait<0&&v.room===r)).map(([n,v])=>names[v.by]+' reported seeing '+names[n]+' in the '+rooms[v.room].toLowerCase()+'.')
+  el('mapCard').innerHTML='<div class="planPrint">'+(id>=0?'<canvas width="400" height="400" id="cameo"></canvas>':'<img alt="" src="'+artwork(r)+'">')+'</div><div class="cardText"><h3>'+label+'</h3>'+meta(sub)+'<p><strong>'+heading+'</strong><br>'+esc(detailText)+(claims.length?'<br><i>'+esc(claims.join(' '))+'</i>':'')+'</p></div><div class="cardTools">'+
    (replay?btn('history:open','View room','small')+'<div class="replayList">'+range.map(i=>btn('plan:guest:'+i,names[i]+' · '+(rooms[data[i]?.r]||'—'),'small plain')).join('')+'</div>':
    pos?btn('close','Watch the walk','primary'):s.p===2?note('Last observations only. The lights are out.'):
    (here?(info&&!live?btn('plan:go:'+r,'Walk to last sighting','primary'):btn('close','Return to room','primary')):btn('plan:go:'+r,'Walk to '+rooms[r],'primary'))+btn('plan:note:'+r,'✎  Add a note','plain'))+'</div>'

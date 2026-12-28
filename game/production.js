@@ -135,7 +135,7 @@
   if(p===7||p===8)plot.forEach((a,i)=>warm(i,a.last))
   if(social?.call)warm(social.call.j,social.call.text)
   const chat=social?.chat
-  if(chat){warm(chat.i,chat.q);warm(chat.j,chat.b)}
+  if(chat?.line?.words)warm(chat.line.voice,chat.line.words)
   for(const i of near){
    warm(i,social?.actors?.[i]?.greeting||plot[i]?.before)
    warm(i,social?.actors?.[i]?.news?.line)

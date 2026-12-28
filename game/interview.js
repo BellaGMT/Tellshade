@@ -67,7 +67,7 @@ async function writeLine(){
  el('ownLine')?.focus?.({preventScroll:true})
 }
 function replyPanel(x){
- return writing(x.j,true)+'<div class="interview">'+meta(x.k==='accuse'?'Your defence':'Your reply')+'<div class="stack">'+x.options.map(([code,t])=>btn('reply:'+code+':'+x.id,code==='quiet'?'<i>'+t+'</i>':esc(t),'plain')).join('')+'</div>'+(x.k==='accuse'?'':btn('reply:later:'+x.id,'Can this wait?','small'))+'</div>'
+ return writing(x.j,true)+'<div class="interview">'+meta(x.k==='accuse'?'Your defence':'Your reply')+'<div class="stack">'+x.options.map(([code,t])=>btn('reply:'+code+':'+x.id,code==='quiet'?'<i>'+t+'</i>':esc(t),'plain')).join('')+'</div>'+btn('untimed',storeKV('untimed')?'Automatic silence off':'Take unlimited time','small plain')+(x.k==='accuse'?'':btn('reply:later:'+x.id,'Can this wait?','small'))+'</div>'
 }
 function faceQuestion(){
  const x=s.social?.call
@@ -93,17 +93,19 @@ async function interviewCommand(cmd,x,y){
   houseSound.stopSpeech()
   const here=world.visible()
   if(!await request({type:'respond',n:+y,reply:x}))return true
-  if(x==='later'){
+  if(x==='later'||x==='leave'||x==='quiet'&&here){
    callMode=false
    if(!here&&world.touring)world.returnFloor()
    else{guest=-1;question='';tab='hear';render()}
+   const final=s.feed.at(-1)
+   if(final?.from===old.j&&!s.humans.includes(old.j))houseSound.say(old.j,final.t,.88)
    return true
   }
   if(s.social?.call){faceQuestion();return true}
   callMode=false
   const line=s.feed.at(-1)
   if(s.humans.includes(old.j)){world.openCase('people',old.j);return true}
-  guest=old.j;tab='people';question=line.t;encounterNumber++;render()
+  world.panel=true;guest=old.j;tab='people';question=line.t;encounterNumber++;render()
   spokenPortrait=journal.entries().findLast(q=>q.sig==='f-'+line.uid)
   houseSound.say(guest,question,.91)
   return true
@@ -125,3 +127,25 @@ async function interviewCommand(cmd,x,y){
  }
  return false
 }
+
+// Count only attentive, idle time. Reading a record, hearing the question,
+// typing, composing with an IME and switching tabs all stop the clock.
+let waitingFor='',idleReply=0,readerUntil=0
+for(const event of ['wheel','touchmove','input','keydown','scroll'])D.addEventListener(event,()=>readerUntil=performance.now()+5200,true)
+setInterval(async()=>{
+ const x=page==='playing'&&s?.social?.call
+ if(!x||D.hidden||!D.hasFocus()||calm||director.active||M.open||loading||storeKV('untimed')||s.humans.includes(x.j)||houseSound.speaking()||performance.now()<readerUntil)return
+ const field=el('ownLine')
+ if(field&&(D.activeElement===field||field.value.trim())||!(callMode&&answering===x.id)&&el('calling')?.hidden!==false)return
+ const tag=key+'-'+x.id
+ if(tag!==waitingFor){waitingFor=tag;idleReply=0}
+ if((idleReply+=.5)<(x.reminded?26:20))return
+ idleReply=0
+ if(x.reminded){await interviewCommand('reply','quiet',String(x.id));return}
+ if(await request({type:'remind',n:x.id})&&s.social?.call?.id===x.id){
+  const t=exchanges.wait[x.j]
+  screenplay.record(x.j,t,'',{voice:x.j,tag:'wait'+x.id})
+  if(callMode){question=t+' '+x.text;render()}else toast(names[x.j]+' — '+t)
+  houseSound.say(x.j,t,.85)
+ }
+},500)

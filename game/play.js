@@ -177,7 +177,7 @@ function help(){
 }
 function feed(j=-1){screenplay.show(j)}
 function menu(){
- pop('Tellshade','<h2>House rules</h2><div class="stack">'+'<details><summary>Developer settings</summary>'+btn('casting','The Casting Room')+'</details>'+btn('voiceSetup','Voice setup','plain small')+btn('cinema','Between glances','plain small')+btn('supper:0','At supper','plain small')+btn('studyModel:glass','Object study','plain small','eye')+btn('help','How to play')+(page==='playing'?btn('recap','Story recap')+btn('hint','Optional hint'):'')+btn('castStudy:1','Cast rehearsal')+btn('studio','Visit Inez’s library')+btn('audio','Audio settings & sound check')+btn('motion',calm?'Enable motion':'Reduce motion')+(s&&page==='playing'?btn('brief','View my private brief')+btn('notes','Open notebook'):'')+
+ pop('Tellshade','<h2>House rules</h2><div class="stack">'+btn('untimed',storeKV('untimed')?'Automatic silence off':'Take unlimited time to answer')+'<details><summary>Developer settings</summary>'+btn('casting','The Casting Room')+'</details>'+btn('voiceSetup','Voice setup','plain small')+btn('cinema','Between glances','plain small')+btn('supper:0','At supper','plain small')+btn('studyModel:glass','Object study','plain small','eye')+btn('help','How to play')+(page==='playing'?btn('recap','Story recap')+btn('hint','Optional hint'):'')+btn('castStudy:1','Cast rehearsal')+btn('studio','Visit Inez’s library')+btn('audio','Audio settings & sound check')+btn('motion',calm?'Enable motion':'Reduce motion')+(s&&page==='playing'?btn('brief','View my private brief')+btn('notes','Open notebook'):'')+
  (s&&!local&&s.host===s.i?s.offline.filter(x=>x!==s.i).map(x=>btn('auto:'+x,'Replace absent '+names[x]+' with a computer guest')).join(''):'')+
  btn('home','Return to title')+'</div><p class="dim">One current game is remembered on this device. A new deal replaces that shortcut. Network rooms expire after 24 hours of inactivity. Use fictional names and messages.</p>')
 }
@@ -211,14 +211,15 @@ async function request(a,fresh=false){
  const old=s
  try{
   if(world.visible()&&[1,3,5].includes(s?.p)){
-   a.view=world.bearings();a.desk=world.byDesk();if(a.type==='meet')a.speaker=a.j
+   a.view=world.bearings();a.seated=world.observing();a.heardTurn=world.heardTurn();a.desk=world.byDesk();if(a.type==='meet')a.speaker=a.j
   }
   a.p=s?.p;a.key=key;a.code??=s?.code;a.idem=secret()
   let v
   if(local){
+   if(world.visible()&&[1,3,5].includes(s?.p))world.footprints(local)
    let nextState=structuredClone(local)
    if(a.type!=='open')apply(nextState,key,a)
-   nextState.seq++;v=view(nextState,key);local=nextState
+   nextState.savedAt=Date.now();nextState.seq++;v=view(nextState,key);local=nextState
   }else{
    const resp=await fetch('/api/room',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(a),signal:pollController?AbortSignal.any([pollController.signal,AbortSignal.timeout(12500)]):AbortSignal.timeout(12500)})
    v=await resp.json();if(requestNumber!==requestId)return false
@@ -227,9 +228,10 @@ async function request(a,fresh=false){
   if(!fresh&&a.type==='poll'&&(page==='home'||page==='cast'||v.seq===old?.seq&&String(old.offline)===String(v.offline)&&String(v.route)===String(old.route)&&String(v.echo)===String(old.echo)))return false
   if(a.type==='ask'){spokenPortrait=null;question=v.feed.at(-1).t;speaking=performance.now()+2400}
   if(!fresh)director.shared(old,v)
-  if(a.type==='poll'&&v.p===old?.p&&local&&world.visible())storeKV('session',{i:v.i,p:v.p,code:v.code,key,local})
+  if(a.type==='poll'&&v.p===old?.p&&local&&world.visible()){saved={i:v.i,p:v.p,code:v.code,key,local};storeKV('session',saved)}
   if(!fresh&&v.p===old?.p&&(a.type==='place'||a.type==='perch'||a.type==='object'||a.type==='threshold'||a.type==='poll'&&world.visible())){
    world.updateClock(v);s=v
+   if(v.social?.chat?.line?.words)voiceDesk.warm(v.social.chat.line.voice,v.social.chat.line.words)
    if(a.type!=='poll'){saved={i:s.i,p:s.p,code:s.code,key,local};storeKV('session',saved)}
    if(a.type==='poll'){journal.scan(v);if(v.feed.length>old.feed.length)toast('New testimony · open Log')}
    return true
@@ -247,6 +249,10 @@ async function request(a,fresh=false){
 }
 async function doIt(k){
  let [cmd,x,y]=k.split(':'),j=Number(x)
+ if(cmd==='untimed'){storeKV('untimed',!storeKV('untimed'));idleReply=0;if(M.open)menu();else render();return}
+ if(page==='playing'&&s?.social?.call&&['floor','next','black','advance','confirmed','case','ask','guest','tab','move','look','stairs','ready','vote','floorplan','interact'].includes(cmd)){
+  faceQuestion();return
+ }
  if(['home','floor','guest','move','ask','castStudy','voices','line','casting','voiceSetup','resume'].includes(cmd))houseSound.stopSpeech()
  if(cmd==='casting'){casting.open();return}
  if(cmd==='voiceSetup'){casting.setup();return}
@@ -312,7 +318,7 @@ async function doIt(k){
   if(mode==='join'||mode==='host'){local=null;await request({type:mode==='join'?'join':'create',code:el('code')?.value.toUpperCase().trim(),j:seat},true)}
   else{local=room('SOLO',key,seat);await request({type:'start',mode},true)}
  }
- if(cmd==='resume'&&!loading){local=saved.local;key=saved.key;await request({type:local?'open':'poll',code:saved.code},true)}
+ if(cmd==='resume'&&!loading){local=saved.local;key=saved.key;if(local)resumeHouse(local);await request({type:local?'open':'poll',code:saved.code},true)}
  if(cmd==='copy'){try{await navigator.clipboard.writeText('Tellshade · '+location.origin+' · Join with '+s.code);toast('Copied invitation')}catch{toast('Use room code '+s.code)}}
  if(cmd==='start')await request({type:'start'})
  if(cmd==='next'&&s.p===1&&world.touring&&(guest>=0||tab!=='hear')){await doIt('case');return}

@@ -169,6 +169,23 @@
    if(!glass)for(let x of [430,1336])glow(x,177,260,'#ff921c33')
   }else stairPaint(q)
   houseSound.location(q.from,stairs?.13:.22+.32*Math.exp(-(((a.x-900)/192)**2)),cl((900-a.x)/700,-.65,.65))
+  for(const other of s.social?.passengers||[]){
+   const u=(clockAge()-other.start)/(other.end-other.start)
+   if(u<0||u>=1)continue
+   const dir=other.from===q.from?q.face:-q.face
+   const v=(q.walkers??={})[other.i]??=newActor(other.i,0,0,dir)
+   Object.assign(v,{transit:true,sole:null,walk:1,rot:dir*pi/2,h:sizes[v.i]*.82,gaze:dir*.7})
+   strideOnFlight({...q,a:v,beat:q.steps*u,up:other.from<7,face:dir})
+   const sc=v.h/heights[v.i]
+   v.y-=stairs?12:52
+   const foot=Math.floor(q.steps*u)
+   if(v.lastImpact!==foot){v.lastImpact=foot;houseSound.foot(v.i,foot%2?1:-1,'wood',.12,cl((v.x-a.x)/620,-.9,.9),.72)}
+   shadow(v.x,v.y,66,9,.43)
+   c.save();c.translate(v.x,v.y);c.scale(sc,sc);c.lineJoin=c.lineCap='round';kitMotion(v);v.gear=gear(v.i)
+   if(v.i)ensemble.render(c,v,now)
+   else worldInez(c,now,0,false,v.gaze,0,v)
+   c.restore()
+  }
   const f=a.h/heights[a.i]
   for(let j of [-1,1]){
    const k=a.stride[j]

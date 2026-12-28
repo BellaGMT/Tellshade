@@ -48,8 +48,7 @@ const world=(()=>{
  const delivery=[[12,7,10,9],[4,13,8,1],[9,7,5,12],[10,1,3,12],[9,6,10,4],[1,10,8,12]]
  const listening=[12,1,9,1,12,1]
  const groups=[[1,4],[2,5],[3,0]]
- const lastHeard=new Map(),hushes=[[1,1,4,0],[2,0,5,0],[3,1,0,1],[1,3,4,1],[2,3,5,2],[3,3,4,3]]
- let history=[],wave=0,voiceUntil=0,turnLine=0,entryEnd=0,focusUntil=0,zoom=1,cy=450,cut=null,speech=null,panX=900,cameraT=0,rally=false,recorded='',latched=null,lastSeat=0
+ let history=[],wave=0,voiceUntil=0,entryEnd=0,focusUntil=0,zoom=1,cy=450,cut=null,speech=null,panX=900,cameraT=0,rally=false,recorded='',lastSeat=0
  let enteredFrom=0
  function atDoor(r,d){return doors[r].find(to=>gate(r,to)[2]===(d<0?'west':'east'))}
  function doorControls(){
@@ -78,18 +77,23 @@ const world=(()=>{
   const continuing=!!passing
   enteredFrom=passing?.from||0;endCrossingUI()
   passing=null;atLatch=0;seatGoal=0;lastPoint=null;wasVisible.clear()
-  scene=key+'-'+s.p+'-'+s.room;dest=null;hover=null;cut=null;turnLine=0;latched=null;speech=null;houseSound.stopSpeech()
+  scene=key+'-'+s.p+'-'+s.room;dest=null;hover=null;cut=null;speech=null;houseSound.stopSpeech()
   arrival=now;entryEnd=now+1.53;locked=false;plate=null;players.clear();lastLog='';version='';tabMode=false;control.clear()
   const [gx,gy,wall]=gate(s.room,enteredFrom)||[136,763,'west']
   const side=gx<900?1:-1,across=wall==='east'||wall==='west'
   const start=project(across?(side>0?29:W-29):gx,wall==='north'?gy-48:gy)
-  hero=newActor(s.i,start.x,start.y,side)
+  const savedPoint=!continuing&&s.places?.[s.i]
+  hero=newActor(s.i,savedPoint?savedPoint[0]:start.x,savedPoint?savedPoint[1]:start.y,side)
   hero.rot=wall==='north'?0:wall==='south'?pi:side*1.51
   players.set(s.i,hero);cam=cl(gx,390,1410);cy=450;zoom=1
   const into=wall==='north'?[gx,gy+114]:wall==='south'?[gx,gy-134]:[gx+side*(across?219:185),gy]
-  dest={...project(...into),intro:true}
+  dest=savedPoint?null:{...project(...into),intro:true}
+  if(savedPoint&&local?.bench===s.room&&benches[s.room]){
+   takeSeat(hero)
+   if(hero.seating)seatMotion(hero,3,true)
+  }
   lastSeat=s.p;guideTime=now+9;focusUntil=0;rally=[4,6].includes(s.p)
-  keysActive=false;wave=0;turnLine=0;voiceUntil=now+(rally?3.5:2.05);recorded='';watching=false
+  keysActive=false;wave=0;voiceUntil=now+(rally?3.5:2.05);recorded='';watching=false
   if(continuing||trip.length){wave=1;voiceUntil=now+5}
   syncHouse();fxTime=now-1;load(s.room);doors[s.room].forEach(load);load(12);load(13)
   houseSound.play('door',.74,side*-.55)
@@ -136,7 +140,17 @@ const world=(()=>{
   }
   return false
  }
+ function departQuestion(){
+  const q=s.social?.call
+  if(!q)return false
+  if(!loading){
+   if(q.k==='accuse')faceQuestion()
+   else interviewCommand('reply','leave',String(q.id))
+  }
+  return true
+ }
  function navigate(x,y,action){
+  if(departQuestion())return
   if(locked||passing||!visible()||rally)return
   if(!action?.startsWith('latch:'))stopTrip()
   stand()
@@ -157,6 +171,7 @@ const world=(()=>{
  }
  function headFor(k){
   if(!visible()||passing)return
+  if(s.social?.call){faceQuestion();return}
   if(k.startsWith('exit:')){stopTrip();approachDoor(atDoor(s.room,Number(k.split(':')[1])));return}
   if(k.startsWith('stairs:')){stopTrip();approachDoor(+k.split(':')[1]);return}
   if(k==='spot:seat'&&seatGoal){stand();return}
@@ -184,7 +199,7 @@ const world=(()=>{
   }
   if(type==='person'){
    let a=players.get(+id)
-   if(!a||whereaboutsNow(+id).room!==s.room)return toast('They just stepped out. Check the floor plan.')
+   if(!a||a.outSince||whereaboutsNow(+id).room!==s.room)return toast('They just stepped out. Check the floor plan.')
    if(Math.abs(a.x-hero.x)>255){headFor(k);return}
    locked=true
    if(!s.humans.includes(+id)&&!(await request({type:'meet',j:+id}))){locked=false;return}
@@ -279,6 +294,39 @@ const world=(()=>{
   }
   hero.reaching=hero.reach>now
  }
+ function footprints(g){
+  if(!hero||passing||scene!==key+'-'+s.p+'-'+s.room||g.p!==s.p)return
+  g.bench=hero.seating&&seatGoal?s.room:0
+  for(const a of players.values()){
+   const nav=g.social?.walk[a.i]
+   if(!nav||nav.cross||a.outSince||nav.r!==s.room||!Number.isFinite(a.x+a.y+a.rot))continue
+   ;(g.places??={})[a.i]=[a.x,a.y]
+   nav.seenAt=clockAge();nav.rot=a.rot;nav.seated=!!a.seating
+   nav.resting=Math.max(0,(a.rested||0)-now)
+   nav.handle=!!(nav.to&&a.exitTo===nav.to&&a.reaching&&!a.seating&&a.handleAt!=null&&now-a.handleAt>.32)
+  }
+ }
+ function exitRoom(a,dt){
+  if(a.seating&&seatMotion(a,dt,false))return
+  const [x,y,wall]=a.exitGate,dir=wall==='west'||wall==='down'?-1:1
+  const side=wall==='east'||wall==='west'
+  if(!a.pastLatch){
+   controlStep(a,project(x,y),dt,282,1,side?dir*1.57:wall==='north'?pi:0)
+   if(Math.hypot(a.x-x,(a.y-y)*1.75)>110)return
+   a.pastLatch=true;a.reaching=false;a.path=null
+   houseSound.play('door',.23,cl((x-hero.x)/740,-.9,.9))
+  }
+  // The camera loses the figure behind the jamb, or below the foreground.
+  const south=wall==='south',rear=wall==='north'
+  const aim=south?0:rear&&a.y>y-65?pi:dir*1.54
+  const turn=Math.atan2(Math.sin(aim-a.rot),Math.cos(aim-a.rot))
+  a.rot+=cl(turn*dt*8,-5*dt,5*dt)
+  const pace=dt*(side?217:176)*cl(1.38-Math.abs(turn),.09,1)
+  a.x+=Math.sin(aim)*pace;a.y+=Math.cos(aim)*pace*(south?1.5:.56)
+  a.walk=lerp(a.walk,1,dt*9);a.phase+=pace*pi/91;a.gaze=Math.sin(a.rot)
+  if(!side&&!south)a.jamb=[x,y,dir]
+  if(side?(dir>0?a.x>W+250:a.x< -250):south?a.y>1760:(a.x-x)*dir>375)players.delete(a.i)
+ }
  function crowd(dt){
   for(const i of range){
    if(i===s.i)continue
@@ -286,34 +334,39 @@ const world=(()=>{
    if(j.room!==s.room){
     if(a){
      a.outSince??=now
-     if(real&&!a.exitGate){
+     const next=s.social?.departures?.[i]
+     if(next)a.exitGate=gate(s.room,next)
+     if(!a.exitGate){
       const dist=v=>Math.hypot(a.x-v[0],1.8*(a.y-v[1]))
       a.exitGate=doors[s.room].map(r=>gate(s.room,r)).sort((x,y)=>dist(x)-dist(y))[0]
      }
-     if(a.exitGate&&now-a.outSince<1.3){
-      const [x,y,wall]=a.exitGate
-      controlStep(a,{x:wall==='west'?-32:wall==='east'?1832:x,y},dt,322,1,wall==='north'?pi:0)
-      a.opacity=1-smooth01((now-a.outSince)/.75)
-     }else players.delete(i)
+     exitRoom(a,dt)
     }
     continue
    }
    let pos=autoSlots(i),walkIn=now-arrival
    if(real&&s.places?.[i])pos={x:s.places[i][0],y:s.places[i][1]}
    if(!a){
-    const through=j.entered<2.8||walkIn>1.1||rally
+    const through=j.entered<1.2||walkIn>1.1||rally
     const port=through&&gate(s.room,j.before)
     const x=through&&port?(port[2]==='west'?0:port[2]==='east'?W:port[0]):through?((j.entry||(pos.x<900?-1:1))<0?0:W):pos.x+(i<3?-1:1)*88
     const y=port?port[1]:through?746:pos.y
-    const spawn=roomFor({i,x,y},x,y);a=newActor(i,spawn.x,spawn.y,Math.sign(pos.x-x)||1);players.set(i,a)
+    const xy=!through&&s.places?.[i]
+    const spawn=roomFor({i,x,y},...(xy||[x,y]));a=newActor(i,spawn.x,spawn.y,Math.sign(pos.x-x)||1);players.set(i,a)
+    if(xy&&Number.isFinite(j.rot))a.rot=j.rot
+    if(xy&&local?.social?.walk[i]?.seated&&benches[s.room]&&!occupied(a)){
+     takeSeat(a)
+     if(a.seating){seatMotion(a,3,true);a.rested=now+local.social.walk[i].resting}
+    }
    }
-   a.outSince=null;a.opacity=1;a.exitGate=null
+   a.outSince=null;a.exitGate=null;a.pastLatch=false;a.jamb=null
+   if(!j.after&&!j.answer){a.exitTo=null;a.handleAt=null}
    if(benches[s.room]&&real&&s.perch===i&&!a.seating){
     const m=seatMark(i)
     if(Math.hypot(m.x-a.x,m.y-a.y)<6)takeSeat(a)
    }
-   if(a.seating&&seatMotion(a,dt,real?s.perch===i:a.rested>now&&!j.after&&!s.social?.call))continue
-   if(!real&&!a.seating&&benches[s.room]&&local&&s.p===1&&!seatGoal&&!hero.seating&&!dest&&!j.after&&j.left>9&&j.entered>6&&!s.social?.call&&!occupied(a)&&!a.rested){
+   if(a.seating&&seatMotion(a,dt,real?s.perch===i:(a.rested>now||s.social?.chat?.j===i)&&!j.after&&!j.answer&&!s.social?.call))continue
+   if(!real&&!a.seating&&benches[s.room]&&local&&s.p===1&&!seatGoal&&!hero.seating&&!dest&&!j.after&&!j.answer&&!s.social?.chat?.parts?.includes(i)&&j.left>9&&j.entered>6&&!s.social?.call&&!occupied(a)&&!a.rested){
     const mark=seatMark(i)
     if(Math.hypot(hero.x-mark.x,hero.y-mark.y)>385&&Math.hypot(a.x-mark.x,a.y-mark.y)<240){
      pos=mark
@@ -324,16 +377,18 @@ const world=(()=>{
    const partner=players.get(mate)
    let watching=!!partner&&partner!==hero&&Math.abs(partner.x-a.x)<475
    let target=watching?partner:hero
-   if(!real&&j.after&&speech?.i!==i){
-    const [x,y,wall]=gate(s.room,j.after)
-    if(j.left<Math.hypot(x-pos.x,1.85*(y-pos.y))/[208,142,126,151,168,111][i]+1.5){
-     pos={x:wall==='east'?W+60:wall==='west'?-60:x,y}
-     a.exitGate=[x,y,wall]
-    }
+   if(!real&&(j.after||j.answer)){
+    const to=j.after||j.answer,[x,y,wall]=gate(s.room,to)
+    a.exitGate=[x,y,wall];a.exitTo=to
+    pos=project(x,y)
+    if(Math.hypot(a.x-x,(a.y-y)*1.8)<67){
+     if(a.handleAt==null){a.handleAt=now;ensemble.signal(a,'gesture',now,Math.sign(x-a.x)||1)}
+     a.reaching=true
+    }else a.handleAt=null
    }
    a.addressing=false;a.chatPartner=null
    pos=selfDirection(a,j,pos,real)
-   if(!real&&j.entered<1.75&&!j.after&&!a.addressing){pos.y=625+19*(i%2)}
+   if(!real&&j.entered<1.75&&!j.after&&!j.answer&&!a.addressing&&!a.chatPartner){pos.y=625+19*(i%2)}
    if(!real&&dest?.action==='person:'+i&&j.left>2.6)pos={x:a.x,y:a.y}
    if(a.addressing)target=hero;else if(a.chatPartner)target=a.chatPartner
    let look=cl((target.x-a.x)/110,-1,1)
@@ -342,7 +397,8 @@ const world=(()=>{
    let rate=real?295:pos.x<0||pos.x>1800||j.entered<5||rally?[252,224,190,268,254,218][i]:speed[i]
    if(!real)rate*=setting(i)?.pace||1
    if(a.pauseUntil>now)pos=a
-   controlStep(a,pos,dt,rate,1,.81*look)
+   const face=a.exitGate?({west:-1.57,east:1.57,north:pi,south:0,up:1.4,down:-1.4}[a.exitGate[2]]??0):a.chatPartner?Math.atan2(target.x-a.x,(target.y-a.y)*1.3):.81*look
+   controlStep(a,pos,dt,rate,1,face)
    if(a.walk>.4)a.gaze=Math.sin(a.rot)
   }
  }
@@ -379,7 +435,10 @@ const world=(()=>{
   voiceUntil=now+(dur ? .01 : Math.max(3.35,1.6+text.length*.058))
  }
  function choreography(){
-  if(speech&&now>=voiceUntil&&!houseSound.speaking()){voiceUntil=now+(speech.i>=0?houseSound.gap(speech.i,speech.text):.34);speech=null}
+  if(speech&&now>=voiceUntil&&!houseSound.speaking()){
+   if(speech.entry&&speech.exchange&&speech.part>.74)screenplay.revise(speech.entry,speech.script)
+   voiceUntil=now+(speech.i>=0?houseSound.gap(speech.i,speech.text):.34);speech=null
+  }
   if(speech&&speech.i>=0&&!players.has(speech.i)){skipCut()}
   if(s.p===3&&s.room===6&&discoveryDue&&now-arrival>1.86){
    discoveryDue=false;quietUntil=now+.6;director.discover();return
@@ -399,7 +458,10 @@ const world=(()=>{
     if(q.length){for(const [i,k] of q)voiceDesk.warm(i,lines[i][k]);cut={q,at:now};voiceUntil=now+.43}
    }
   }
-  if(speech&&now>=voiceUntil&&!houseSound.speaking()){voiceUntil=now+(speech.i>=0?houseSound.gap(speech.i,speech.text):.34);speech=null}
+  if(speech&&now>=voiceUntil&&!houseSound.speaking()){
+   if(speech.entry&&speech.exchange&&speech.part>.74)screenplay.revise(speech.entry,speech.script)
+   voiceUntil=now+(speech.i>=0?houseSound.gap(speech.i,speech.text):.34);speech=null
+  }
   if(speech||now<voiceUntil||wave===0||dest)return
   if(cut){
    if(cut.q.length){let [i,k]=cut.q.shift();if(players.has(i))say(i,k,true);return}
@@ -407,17 +469,7 @@ const world=(()=>{
    return
   }
   if(rally){openCase('hear');return}
-  if(turnLine>0){
-   const [b,k,first]=latched;turnLine=0
-   if(players.has(b)&&Math.abs(players.get(b).x-hero.x)<640){say(b,k,false,first);return}
-  }
-  if(s.p>=3)return
-  let pairs=hushes.filter(([a,h,b])=>!(lastHeard.get(key+s.p+'-'+a)>now)&&players.has(a)&&players.has(b)&&!s.humans.includes(a)&&!s.humans.includes(b)&&Math.abs(players.get(a).x-hero.x)<490&&Math.abs(players.get(a).x-players.get(b).x)<550&&(s.p===1?h<3:h>=3))
-  if(!pairs.length){voiceUntil=now+1.75;return}
-  const [a,k,b,h]=pairs[(wave-1)%pairs.length];wave++
-  lastHeard.set(key+s.p+'-'+a,now+55)
-  if(inSight(players.get(a))&&inSight(players.get(b))&&Math.abs(players.get(a).x-hero.x)<490)journal.add('Encounter',names[a]+' and '+names[b]+' spoke in the '+rooms[s.room].toLowerCase()+'.')
-  say(a,k,false,b);latched=[b,h,a];turnLine=1
+  // Ambient lines are scheduled by society, including in rooms outside the camera.
  }
  let lastBackdrop=0,discoveryDue=false
  function draw(ms){
@@ -485,14 +537,17 @@ const world=(()=>{
    a.h=sizes[a.i]*perspective(a.y)
    a.speaking=!!speech&&a.i===speech.i&&!houseSound.waiting()
    if(!speech&&s.social?.call?.j===a.i&&houseSound.lips())a.speaking=true
+   if(s.social?.chat?.silent===a.i){
+    a.speaking=true;a.silent=true
+   }else a.silent=false
    if(a.speaking&&speech?.gesture&&houseSound.performing(a.i)){
     speech.gesture=false;ensemble.signal(a,'gesture',now,Math.sign(hero.x-a.x))
    }
-   a.talk=a.speaking&&houseSound.performing(a.i)&&houseSound.lips()
-   a.viseme=a.talk?houseSound.shape():null
-   if(!mine&&!M.open&&!calm){
+   a.talk=a.silent?Math.sin(17*now+a.i)>.04:a.speaking&&houseSound.performing(a.i)&&houseSound.lips()
+   a.viseme=a.talk&&!a.silent?houseSound.shape():null
+   if(!mine&&!M.open&&!calm&&!a.outSince){
     const gap=Math.abs(a.x-hero.x),direction=Math.sign(hero.x-a.x)
-    if(!a.entered&&now-arrival>.28+a.i*.076){a.entered=true;ensemble.signal(a,s.p===3&&setting(a.i)?.news?.age<10?'startle':'door',now,direction)}
+    if(!a.entered&&now-arrival>.28+a.i*.076&&(!s.social?.chat?.parts?.includes(a.i)||s.social.chat.look===a.i)){a.entered=true;ensemble.signal(a,s.p===3&&setting(a.i)?.news?.age<10?'startle':'door',now,direction)}
     if(gap<260&&!a.nearby&&now-arrival>1.8){a.nearby=true;ensemble.signal(a,'visitor',now,direction)}
     if(gap>380)a.nearby=false
     if(a.nearby&&!a.speaking&&a.walk<.28){a.gaze=cl((hero.x-a.x)/142,-1,1);a.down=(hero.y-a.y)/320}
@@ -503,8 +558,12 @@ const world=(()=>{
    if(a.i===2&&!a.talk&&a.walk<.1&&Math.sin(now*1.23)>.78){a.gaze=.7;a.listen=true}
    if(a.listen&&subject&&a.walk<.3)a.gaze=cl((subject.x-a.x)/135,-1,1)
    kitMotion(a);if(a.seating)a.writing=a.seating.write;feeling(a);houseSound.pose(a)
-   if(a.opacity<1)c.globalAlpha=a.opacity
+   if(a.jamb){
+    const [x,y,dir]=a.jamb
+    c.save();c.beginPath();c.rect(dir>0?-500:x-92,-1500,dir>0?x+592:3000,3600);c.clip()
+   }
    actorLayer(a,r,scale*px)
+   if(a.jamb)c.restore()
    if(!M.open&&!passing){
     witness(a);screenplay.notice(a,inSight(a,!!cut&&a===subject),speech,now)
     if(a.service?.contact){
@@ -533,7 +592,7 @@ const world=(()=>{
   if(now-arrival<.6)box(0,0,w,h,'rgba(5,10,18,'+(1-(now-arrival)/.6)+')')
   if(!cut){
    for(let a of sorted){
-    if(!a.speaking&&!(now-arrival<3.2&&a===hero))continue
+    if(a.silent||!a.speaking&&!(now-arrival<3.2&&a===hero))continue
     let x=x0+a.x*scale,y=y0+a.y*scale
     if(x<8||x>w-8)continue
     const label=(a.speaking&&speech&&!speech.known?'Unknown voice':names[a.i])+(a===hero?'  •  You':'')
@@ -625,7 +684,7 @@ const world=(()=>{
    return
   }
   if(['w','a','s','d','arrowleft','arrowright','arrowdown','arrowup'].includes(k)){
-   e.preventDefault();control.add(k)
+   e.preventDefault();if(departQuestion())return;control.add(k)
   }else if(!e.repeat){
    if(k==='e')nearest()
    if(k==='m')mapRoom()
@@ -661,11 +720,12 @@ const world=(()=>{
  function react(event){
   if(!visible()||M.open||calm)return
   if(event==='startle'&&hero.seating){hero.seating.hurry=true;stand()}
+  if(event==='thunder'){if(hero.seating){hero.alert=now+1.12;hero.heardSide=hero.x<900?.67:-.67}event='startle'}
   for(let a of players.values())if(a.i)ensemble.signal(a,event,now+.042*(a.i%4),Math.sign([0,900,1610,1370,940,1230,990,1150,900,716][s.room]-a.x))
  }
  return {react,visible,draw,elapsed:()=>clockAge()*1000,miniFurniture,historyAction,touch,time,neighbours,handNote,crossingHold,reverseCrossing,material,planAction,mapUpdate,atlasOpen,startTrip,operate,
   cancel(){if(!passing){control.clear();dest=null;stand();stopTrip()}},
-  bearings,byDesk:()=>!!hero&&s.room===6&&Math.hypot(hero.x-1200,hero.y-549)<310,
+  observing:()=>!!hero?.seating,heardTurn:()=>speech?.text&&speech?.exchange,footprints,bearings,byDesk:()=>!!hero&&s.room===6&&Math.hypot(hero.x-1200,hero.y-549)<310,
   sight:()=>[...players.values()].filter(a=>inSight(a)).map(a=>a.i),observed:i=>wasVisible.has(i),sceneHtml,onScene,reset,openCase,returnFloor,headFor,mapRoom,list,skip,remember,updateClock,
   get touring(){return [1,3,5].includes(s?.p)},set panel(v){tabMode=v},
   get onFloor(){return visible()},stop(){control.clear()},get cameo(){return !!cut}}

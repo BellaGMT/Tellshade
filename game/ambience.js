@@ -136,7 +136,7 @@ const houseSound=(()=>{
    if(room===1&&s?.p<2&&Math.random()<.13)play('glass',.24,-.37)
    nextSpark=t+.47+Math.random()*2
   }
-  if(t>storm){play('storm',.62*mix.weather);if(s&&s.p>0&&s.p<8&&mix.weather>0&&vol>0&&!M.open)screenplay.record(-1,'','A distant roll of thunder',{event:true});world.react('startle');storm=t+22+Math.random()*38}
+  if(t>storm){play('storm',.62*mix.weather);if(s&&s.p>0&&s.p<8&&mix.weather>0&&vol>0&&!M.open)screenplay.record(-1,'','A distant roll of thunder',{event:true});world.react('thunder');storm=t+22+Math.random()*38}
   last=t
  }
 
@@ -191,7 +191,7 @@ const houseSound=(()=>{
   halted=active
   if(duck){duck.active=undefined;duck.gain.setTargetAtTime(active?.012:1,ac.currentTime,active?.025:.26)}
  }
- return {pose,spatial,dimmer,level:()=>vol,cinemaLevel:()=>vol*mix.music*(speakingNow?.25:1),foot,location,shape,frame,play,sync,activate,toggle,panel,say,stopSpeech,
+ return {locate:(...args)=>generated?.locate?.(...args),pose,spatial,dimmer,level:()=>vol,cinemaLevel:()=>vol*mix.music*(speakingNow?.25:1),foot,location,shape,frame,play,sync,activate,toggle,panel,say,stopSpeech,
   speaking:()=>speakingNow||preparing,performing:i=>speakingNow&&!paused&&activeLine?.i===i,
   elapsed:()=>generated?.elapsed()||0,duration:()=>generated?.take?.clip[1]||1,lips:()=>!!shape().active,waiting:()=>preparing,subtitle,controlSpeech,metrics,
   gap:(i,t)=>{const r=deliveryLibrary.get(i,t);return r.projection==='call'?.085:r.mood===8?.68:r.mood===3?.13:r.projection==='near'?.39:.24+(i%3)*.045}}

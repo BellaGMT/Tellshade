@@ -12,7 +12,13 @@
     const u=((m.x-b.x)*x+(m.y-b.y)*y*1.8)/(d*d||1)
     return u>.12&&u<.89&&Math.hypot(b.x+x*u-m.x,(b.y-m.y)*1.8+y*u)<bodyRadius(m)*.8
    })
-   const sees=!blocked&&(d<145||Math.sin(b.rot)*x+Math.cos(b.rot)*y>-.05*d)
+   const absorbed=s.social?.chat?.parts?.includes(b.i)
+   const angle=(Math.sin(b.rot)*x+Math.cos(b.rot)*y)/(d||1)
+   const muted=material(s.room,hero.x,hero.y)==='carpet'||s.room===8
+   const steps=hero.walk>.54&&d<(muted?125:244)*(absorbed?.64:1)
+   const lit=interiors[s.room].lamps.some(([x,y])=>Math.abs(x-hero.x)<258)
+   const limit=(lit?660:505)+[0,45,-25,85,-50,105][b.i]
+   const sees=s.p!==2&&(steps||!blocked&&d<limit&&(d<108||angle>(absorbed?.25:-.05))&&(d<310||clearPath(b,hero)||angle>.8))
    report.push([b.i,Math.round(d),sees,inSight(b)])
   }
   return report
@@ -35,15 +41,15 @@
   return true
  }
  function selfDirection(a,j,pos,real){
-  if(!real&&speech?.i===a.i&&voiceUntil>now){
+  if(!real&&!speech?.exchange&&speech?.i===a.i&&voiceUntil>now){
    const target=players.get(speech.partner)||hero
    a.addressing=target===hero;a.chatPartner=target
    return {x:a.x,y:a.y}
   }
-  if(!real&&hero.seating?.visitor===a.i&&hero.seating.visitUntil>now&&!j.after){
+  if(!real&&!s.social?.chat?.parts?.includes(a.i)&&hero.seating?.visitor===a.i&&hero.seating.visitUntil>now&&!j.after){
    a.addressing=true;return project(hero.x+205,hero.y-2)
   }
-  if(real||!s.social||rally||j.after||a.outSince)return pos
+  if(real||!s.social||rally||j.after||j.answer||a.outSince)return pos
   if(a.yieldAt?.until>now)return a.yieldAt
   const si=setting(a.i),chat=s.social.chat
   if(si?.news&&s.room===6&&s.p===3&&si.news.age<12&&si.news.age>=0){
@@ -61,9 +67,26 @@
    if(Math.hypot(dx,dy*1.76)<168)return {x:a.x,y:a.y}
    return project(hero.x+(dx>0?-128:128),hero.y+(hero.y>705?-52:39))
   }
-  if(chat&&clockAge()-chat.at<8&&[chat.i,chat.j].includes(a.i)){
-   const mate=players.get(a.i===chat.i?chat.j:chat.i)
-   if(mate){a.chatPartner=mate;return project((homeSpots[chat.i][0]+homeSpots[chat.j][0])/2+(chat.i===a.i?-110:110),688)}
+  if(chat?.parts?.includes(a.i)){
+   const target=chat.look===a.i?hero:players.get(chat.line?.speaker!==a.i&&chat.line?.speaker!=null?chat.line.speaker:a.i===chat.j?chat.i:chat.j)
+   if(target){
+    a.chatPartner=target
+    const anchor=players.get(chat.j)
+    if(!anchor||chat.look===a.i)return a
+    if(chat.walking&&!anchor.seating&&a.walkMark!==chat.id){
+     a.walkMark=chat.id;a.stroll=project(a.x+(anchor.x>910?-136:136),a.y+20)
+    }
+    if(chat.walking&&a.walkMark===chat.id&&a.stroll&&clearPath(a,a.stroll))return a.stroll
+    if(a===anchor){
+     // Leave room for a partner beside the music stand or the window.
+     if(s.room===4&&chat.parts.length===2&&Math.abs(a.x-938)>40&&Math.abs(a.x-938)<260)return project(938,620)
+     return a
+    }
+    const gap=Math.hypot(anchor.x-a.x,1.8*(anchor.y-a.y))
+    if(gap<287&&gap>110)return a
+    const side=anchor.x>1490?-1:anchor.x<330?1:a.x>anchor.x?1:-1
+    return project(anchor.x+side*(a.i===chat.i?177:251),anchor.y+(a.i===chat.i?0:58))
+   }
   }
   return pos
  }
@@ -74,6 +97,18 @@
   if(a.alert>now){
    a.mood=5;a.gaze=a.heardSide;a.down=-.3;a.pauseMusic=true;return
   }
+  if(s.social?.call?.j===a.i||a.chatPartner){
+   const watched=a.chatPartner||hero,side=Math.sign(watched.x-a.x)||1
+   a.gaze=side*.86;a.down=watched.seating?.32:0;a.listen=!a.speaking;a.pauseMusic=true
+   const c=s.social.chat
+   if(c?.look===a.i)a.mood=5
+   else if(c?.expression!=null&&a.chatPartner)a.mood=c.expression
+   else if(!a.speaking)a.mood=s.social.call?.reminded?[2,4,7,13,4,1][a.i]:p.mood||listening[a.i]
+   const beat=s.social.call?.j===a.i?s.social.call.id+'-'+Math.floor(now/5):c?.id+'-'+c?.line?.start
+   if(a.lastBeat!==beat){a.lastBeat=beat;ensemble.signal(a,a.speaking?'gesture':'line',now,side)}
+   return
+  }
+  if(a.exitGate)return
   if(a.seating){a.pauseMusic=true;return}
   if(!a.speaking||speech?.improvised)a.mood=p.mood||a.mood
   a.pauseMusic=!!p.news&&age<75
@@ -90,6 +125,47 @@
    }
   }else if(a!==hero){a.sit=0;if(a.walk<.2&&Math.sin(now*.84+a.i)>.7)a.down=.42}
  }
+ let entryRemark=0
+ function soundTurn(chat,banner){
+  const l=chat?.line,tag=chat&&l?chat.id+'-'+l.start:''
+  if(speech?.exchange){
+   const a=players.get(speech.i)
+   const range=a?Math.hypot(hero.x-a.x,(hero.y-a.y)*1.8):0
+   if(!chat||chat.id!==speech.scene||chat.look!=null&&speech.exchange!==tag||chat.line&&chat.line.start!==speech.stamp&&chat.expression===13||range>(speech.soft?(s.room===4?575:485):710)){
+    houseSound.stopSpeech();speech=null;voiceUntil=now+.17
+   }else{
+    if(a)houseSound.locate(cl((a.x-hero.x)/680,-.83,.83),range,speech.soft)
+    if(!houseSound.waiting()&&(!houseSound.speaking()||houseSound.performing(speech.voice))){
+     const part=houseSound.performing(speech.voice)?cl((houseSound.elapsed()+.14)/houseSound.duration(),0,1):1
+     speech.part=part
+     const words=speech.script.split(' ')
+     const text=words.slice(0,Math.ceil(words.length*part)).join(' ')+(part<.94?'…':'')
+     if(speech.text!==text){
+      speech.text=text
+      if(!speech.entry)speech.entry=screenplay.record(speech.known?speech.i:-1,text,'',{channel:'Overheard',voice:speech.voice,tag:'exchange'+speech.exchange,kit:speech.known?a?.gear:undefined})
+      else screenplay.revise(speech.entry,text)
+     }
+    }
+   }
+  }
+  if(!chat||!l?.words||s.social.call||cut||hero.service||hero.inspecting||passing||M.open||now<quietUntil)return
+  const a=players.get(l.speaker),known=!!a&&inSight(a),gap=a?Math.hypot(hero.x-a.x,(hero.y-a.y)*1.8):0
+  if(!chatTurn[tag]&&!speech&&!houseSound.speaking()&&now>voiceUntil&&clockAge()<l.end&&(!a||gap<(l.soft?(s.room===4?565:475):700))){
+   chatTurn[tag]=true
+   const t=a&&gap>(l.soft?265:395)&&!l.words.startsWith('…')?snatch(l.words):l.words
+   const partner=chat.parts?.find(k=>k!==l.speaker)
+   speech={i:l.speaker??-1,voice:l.voice,text:'',script:t,stamp:l.start,exchange:tag,scene:chat.id,soft:l.soft,gesture:!!a,distant:!a,at:now,partner,known,improvised:true}
+   const dur=houseSound.say(l.voice,t,l.soft?.57:.8,{pan:l.pan*.64,filter:l.muffled?1160:l.soft?5700:15500,echo:l.muffled?.1:.035})
+   voiceUntil=now+(dur?.01:Math.max(2.3,t.length*.06))
+  }
+  if(a&&known&&gap<361){
+   banner.hidden=false
+   if(banner.dataset.code!=='chat'+chat.id){
+    banner.dataset.code='chat'+chat.id
+    banner.innerHTML=btn('interrupt:'+chat.id,'Join the conversation','small')
+   }
+  }
+ }
  function conversations(){
   if(!s.social||rally)return false
   const {call,seek,chat}=s.social
@@ -97,6 +173,12 @@
   if(!banner)return false
   banner.hidden=true
   if(entrySeen!==key+s.p){entrySeen=key+s.p;noticed.clear();called='';join=null;quietUntil=now+1.8;chatTurn={}}
+  const visitor=s.threshold
+  if(visitor?.act==='entry'&&visitor.time!==entryRemark&&now-arrival>1&&!houseSound.speaking()){
+   entryRemark=visitor.time
+   const resident=players.get(visitor.actor)
+   if(resident&&!resident.outSince)return listenTo(resident,visitor.text,false,.83)
+  }
   const alarm=s.social.alarm
   if(alarm&&alarm.at!==heardAlarm&&Date.now()+offset>=alarm.at&&Date.now()+offset-alarm.at<2900&&!M.open&&!passing){
    heardAlarm=alarm.at
@@ -117,13 +199,14 @@
    }
    return true
   }
+  soundTurn(chat,banner)
   const p=hero.seating
   if(p&&s.p===1&&!call&&!speech&&!cut&&!chat&&!M.open&&p.rest>.42&&!p.greeted){
    const visitor=[...players.values()].find(o=>o!==hero&&!o.seating&&!s.humans.includes(o.i)&&!o.outSince&&o.x>hero.x+104&&o.x<hero.x+730&&!setting(o.i)?.move?.after&&!(o.greeted>now))
    if(visitor&&p.visitor==null){p.visitor=visitor.i;p.visitUntil=now+11}
    const mate=players.get(p.visitor)
    if(mate&&now<p.visitUntil&&Math.hypot(mate.x-hero.x,(mate.y-hero.y)*1.8)<236&&mate.walk<.26&&inSight(mate)){
-    p.greeted=true;mate.greeted=now+90;return listenTo(mate,takes[mate.i][1],true,.95)
+    p.greeted=true;mate.greeted=now+90;return listenTo(mate,riffs.greet[mate.i],false,.85)
    }
   }
   if(speech||cut||hero.inspecting||hero.service||M.open||passing||now<quietUntil)return false
@@ -142,13 +225,13 @@
   if(dest||keysActive||wave===0)return false
   if(call){
    const a=players.get(call.j)
-   if(!a||!inSight(a)||Math.hypot(a.x-hero.x,(a.y-hero.y)*1.75)>322)return false
+   if(!a||Math.hypot(a.x-hero.x,(a.y-hero.y)*1.75)>322)return false
    const tag=key+'-'+call.id
    if(called!==tag){called=tag;houseSound.say(call.j,call.text,.86);screenplay.record(call.j,call.text,'',{tag:'call'+call.id,voice:call.j,kit:a.gear})}
    banner.hidden=houseSound.waiting()
    if(banner.dataset.code!==tag){
     banner.dataset.code=tag
-    banner.innerHTML=meta(names[call.j]+'   /   A word?')+'<p>'+esc(call.text)+'</p><div class="actions">'+btn('answerCall','Answer','primary small')+btn('reply:later:'+call.id,'Later','plain small')+'</div>'
+    banner.innerHTML=meta(names[call.j]+'   /   A word?')+'<p>'+esc(call.text)+'</p><div class="actions">'+btn('answerCall','Answer','primary small')+btn('reply:quiet:'+call.id,'Remain silent','plain small')+'</div>'
    }
    return true
   }
@@ -157,24 +240,6 @@
    if(a&&inSight(a)&&Math.hypot(a.x-hero.x,(a.y-hero.y)*1.8)<226&&a.walk<.67){
     lastCall=now;asking=true;request({type:'encounter',j:seek}).finally(()=>asking=false)
     return true
-   }
-  }
-  if(chat&&!houseSound.speaking()&&now>voiceUntil&&!dest&&seek==null){
-   const u=clockAge()-chat.at
-   const a=players.get(chat.i),b=players.get(chat.j)
-   if(a&&b&&Math.hypot(a.x-b.x,1.6*(a.y-b.y))<485&&u<13){
-    const second=u>=5||chatTurn[chat.id]===1
-    if(!second)voiceDesk.warm(chat.j,chat.b)
-    if(!chatTurn[chat.id]||chatTurn[chat.id]<2&&second){
-     if(listenTo(second?b:a,second?chat.b:chat.q,false,.76,second?chat.i:chat.j)){
-      chatTurn[chat.id]=second?2:1;join=chat.id;return true
-     }
-    }
-    if(join===chat.id&&inSight(a)&&Math.abs(hero.x-a.x)<362){
-     banner.hidden=false;banner.dataset.code=''
-     banner.innerHTML=btn('interrupt:'+chat.id,'Join the conversation','small')
-     return true
-    }
    }
   }
   return false

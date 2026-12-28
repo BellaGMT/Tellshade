@@ -8474,5 +8474,2681 @@
  [
   5,
   "We’ve been over this 10 times. Give me a moment."
+ ],
+ [
+  0,
+  "Should I leave a blank?"
+ ],
+ [
+  0,
+  "A blank, then."
+ ],
+ [
+  0,
+  "I’ll catch up with you."
+ ],
+ [
+  0,
+  "I’ll put you down as declining to comment."
+ ],
+ [
+  0,
+  "I’ll hold the page."
+ ],
+ [
+  0,
+  "You wouldn’t give me a line when I asked."
+ ],
+ [
+  0,
+  "About that question of mine."
+ ],
+ [
+  0,
+  "Oh! A knock would have helped."
+ ],
+ [
+  0,
+  "It’s open. Come in."
+ ],
+ [
+  0,
+  "Not just now, please."
+ ],
+ [
+  0,
+  "Are you following up on me?"
+ ],
+ [
+  0,
+  "It’s a start."
+ ],
+ [
+  0,
+  "I can only tell you part of it."
+ ],
+ [
+  0,
+  "What makes you ask?"
+ ],
+ [
+  0,
+  "I’d rather not say."
+ ],
+ [
+  1,
+  "I can wait a little longer."
+ ],
+ [
+  1,
+  "What a remarkably discreet household."
+ ],
+ [
+  1,
+  "How convenient. An engagement elsewhere."
+ ],
+ [
+  1,
+  "Then we understand each other."
+ ],
+ [
+  1,
+  "Later, then. I shall remember."
+ ],
+ [
+  1,
+  "You expect rather more candour than you offered me."
+ ],
+ [
+  1,
+  "We were interrupted, I believe."
+ ],
+ [
+  1,
+  "Do make yourself at home. Apparently you have."
+ ],
+ [
+  1,
+  "Do come in."
+ ],
+ [
+  1,
+  "I should prefer to be alone."
+ ],
+ [
+  1,
+  "Have we the same itinerary?"
+ ],
+ [
+  1,
+  "A very select account."
+ ],
+ [
+  1,
+  "I can only tell you part of it."
+ ],
+ [
+  1,
+  "What makes you ask?"
+ ],
+ [
+  1,
+  "I’d rather not say."
+ ],
+ [
+  2,
+  "Sorry. Did I put that badly?"
+ ],
+ [
+  2,
+  "Oh. We needn’t do this now."
+ ],
+ [
+  2,
+  "But I hadn’t finished."
+ ],
+ [
+  2,
+  "I see. I won’t press you."
+ ],
+ [
+  2,
+  "Very well. After a moment."
+ ],
+ [
+  2,
+  "I did ask you first, you know."
+ ],
+ [
+  2,
+  "May I try again?"
+ ],
+ [
+  2,
+  "Good heavens! Have you never heard of knocking?"
+ ],
+ [
+  2,
+  "Just a moment."
+ ],
+ [
+  2,
+  "Please, not just now."
+ ],
+ [
+  2,
+  "You’re going this way too?"
+ ],
+ [
+  2,
+  "I’ll write down what I can."
+ ],
+ [
+  2,
+  "I can only tell you part of it."
+ ],
+ [
+  2,
+  "What makes you ask?"
+ ],
+ [
+  2,
+  "I’d rather not say."
+ ],
+ [
+  3,
+  "Did you hear me?"
+ ],
+ [
+  3,
+  "Very well. I’ll remember that."
+ ],
+ [
+  3,
+  "Walking away doesn’t answer my question."
+ ],
+ [
+  3,
+  "You decline to give an account. Understood."
+ ],
+ [
+  3,
+  "I expect you to come back."
+ ],
+ [
+  3,
+  "I’m still waiting for your account."
+ ],
+ [
+  3,
+  "As I was saying."
+ ],
+ [
+  3,
+  "You might have announced yourself."
+ ],
+ [
+  3,
+  "Who is it?"
+ ],
+ [
+  3,
+  "I’m occupied."
+ ],
+ [
+  3,
+  "Why are you following me?"
+ ],
+ [
+  3,
+  "That leaves a gap."
+ ],
+ [
+  3,
+  "I can only tell you part of it."
+ ],
+ [
+  3,
+  "What makes you ask?"
+ ],
+ [
+  3,
+  "I’d rather not say."
+ ],
+ [
+  4,
+  "Was that my cue to go on?"
+ ],
+ [
+  4,
+  "An unusually long rest."
+ ],
+ [
+  4,
+  "I seem to have lost my audience."
+ ],
+ [
+  4,
+  "Very well. Your secret."
+ ],
+ [
+  4,
+  "We’ll take it up after the interval."
+ ],
+ [
+  4,
+  "You were rather quiet when it was your turn."
+ ],
+ [
+  4,
+  "Where did we leave off?"
+ ],
+ [
+  4,
+  "I generally wait for a cue."
+ ],
+ [
+  4,
+  "Come in, if you like."
+ ],
+ [
+  4,
+  "Another time, perhaps."
+ ],
+ [
+  4,
+  "Have you taken a particular interest in my footsteps?"
+ ],
+ [
+  4,
+  "Only half a tune."
+ ],
+ [
+  4,
+  "I can only tell you part of it."
+ ],
+ [
+  4,
+  "What makes you ask?"
+ ],
+ [
+  4,
+  "I’d rather not say."
+ ],
+ [
+  5,
+  "Take your time. I’m still here."
+ ],
+ [
+  5,
+  "All right. Catch your breath."
+ ],
+ [
+  5,
+  "I know where to find you."
+ ],
+ [
+  5,
+  "That’s a straight answer, at least."
+ ],
+ [
+  5,
+  "I’ll ask once more, later."
+ ],
+ [
+  5,
+  "You left me guessing. Now it’s your turn."
+ ],
+ [
+  5,
+  "Now, have you a minute?"
+ ],
+ [
+  5,
+  "There’s a perfectly good knocker on that door."
+ ],
+ [
+  5,
+  "One moment, please."
+ ],
+ [
+  5,
+  "Give me a minute."
+ ],
+ [
+  5,
+  "You’ve followed me through two doors. What is it?"
+ ],
+ [
+  5,
+  "I’ll make do with that."
+ ],
+ [
+  5,
+  "I can only tell you part of it."
+ ],
+ [
+  5,
+  "What makes you ask?"
+ ],
+ [
+  5,
+  "I’d rather not say."
+ ],
+ [
+  1,
+  "Do you still have the tickets?"
+ ],
+ [
+  1,
+  "… have the tickets?"
+ ],
+ [
+  4,
+  "Both of them. The boat leaves at six."
+ ],
+ [
+  4,
+  "… boat leaves at six."
+ ],
+ [
+  1,
+  "You were to send yours back."
+ ],
+ [
+  1,
+  "… send yours back."
+ ],
+ [
+  4,
+  "I know what I was to do."
+ ],
+ [
+  4,
+  "… was to do."
+ ],
+ [
+  2,
+  "Has that kitchen chimney been swept?"
+ ],
+ [
+  2,
+  "… chimney been swept?"
+ ],
+ [
+  5,
+  "Twice. It still blows soot into my soup."
+ ],
+ [
+  5,
+  "… soot into my soup."
+ ],
+ [
+  2,
+  "Then why have we paid for three visits?"
+ ],
+ [
+  2,
+  "… paid for three visits?"
+ ],
+ [
+  5,
+  "He had the soup."
+ ],
+ [
+  5,
+  "… the soup."
+ ],
+ [
+  3,
+  "You played that march much too quickly."
+ ],
+ [
+  3,
+  "… much too quickly."
+ ],
+ [
+  4,
+  "At your wedding, General? You asked me to."
+ ],
+ [
+  4,
+  "… You asked me to."
+ ],
+ [
+  3,
+  "I meant tonight."
+ ],
+ [
+  3,
+  "… tonight."
+ ],
+ [
+  4,
+  "I thought you might."
+ ],
+ [
+  4,
+  "… you might."
+ ],
+ [
+  1,
+  "You’ve been going through my mother’s things."
+ ],
+ [
+  1,
+  "… my mother’s things."
+ ],
+ [
+  3,
+  "She entrusted those letters to me."
+ ],
+ [
+  3,
+  "… letters to me."
+ ],
+ [
+  1,
+  "Then she chose very badly."
+ ],
+ [
+  1,
+  "… very badly."
+ ],
+ [
+  1,
+  "Will you show me how to balance a book?"
+ ],
+ [
+  1,
+  "… to balance a book?"
+ ],
+ [
+  2,
+  "Which book?"
+ ],
+ [
+  2,
+  "… book?"
+ ],
+ [
+  1,
+  "My own. I’d rather Father didn’t teach me."
+ ],
+ [
+  1,
+  "… Father didn’t teach me."
+ ],
+ [
+  1,
+  "You needn’t wait up for me, Nell."
+ ],
+ [
+  1,
+  "… for me, Nell."
+ ],
+ [
+  5,
+  "I never could sleep till you came in."
+ ],
+ [
+  5,
+  "… till you came in."
+ ],
+ [
+  1,
+  "I’m twenty years too old for that."
+ ],
+ [
+  1,
+  "… old for that."
+ ],
+ [
+  5,
+  "So am I, love."
+ ],
+ [
+  5,
+  "… I, love."
+ ],
+ [
+  2,
+  "If I take lessons, will you tell anyone?"
+ ],
+ [
+  2,
+  "… will you tell anyone?"
+ ],
+ [
+  4,
+  "Not a soul. Can you read music?"
+ ],
+ [
+  4,
+  "… you read music?"
+ ],
+ [
+  2,
+  "Very slowly."
+ ],
+ [
+  2,
+  "… slowly."
+ ],
+ [
+  4,
+  "We’ll begin with a very slow piece."
+ ],
+ [
+  4,
+  "… very slow piece."
+ ],
+ [
+  2,
+  "You’ve charged the same cab fare twice."
+ ],
+ [
+  2,
+  "… cab fare twice."
+ ],
+ [
+  3,
+  "There and back, Miss Finch."
+ ],
+ [
+  3,
+  "… Miss Finch."
+ ],
+ [
+  2,
+  "In two different counties?"
+ ],
+ [
+  2,
+  "… different counties?"
+ ],
+ [
+  3,
+  "What happened to the old gardener?"
+ ],
+ [
+  3,
+  "… the old gardener?"
+ ],
+ [
+  5,
+  "Went to live with his boy in York."
+ ],
+ [
+  5,
+  "… his boy in York."
+ ],
+ [
+  3,
+  "I owe him a letter."
+ ],
+ [
+  3,
+  "… a letter."
+ ],
+ [
+  4,
+  "Could you leave the side light on?"
+ ],
+ [
+  4,
+  "… side light on?"
+ ],
+ [
+  5,
+  "Expecting company?"
+ ],
+ [
+  5,
+  "… company?"
+ ],
+ [
+  4,
+  "I’d sooner not say."
+ ],
+ [
+  4,
+  "… not say."
+ ],
+ [
+  5,
+  "Then I’d sooner not ask."
+ ],
+ [
+  5,
+  "… not ask."
+ ],
+ [
+  4,
+  "You’ve lost an earring."
+ ],
+ [
+  4,
+  "… an earring."
+ ],
+ [
+  1,
+  "I left it upstairs. The clasp pinches."
+ ],
+ [
+  1,
+  "… The clasp pinches."
+ ],
+ [
+  4,
+  "I was getting ready to search the carpet."
+ ],
+ [
+  4,
+  "… to search the carpet."
+ ],
+ [
+  5,
+  "Will you look at my sister’s lease?"
+ ],
+ [
+  5,
+  "… my sister’s lease?"
+ ],
+ [
+  2,
+  "Of course. Is she in trouble?"
+ ],
+ [
+  2,
+  "… she in trouble?"
+ ],
+ [
+  5,
+  "She might be, if the rent goes up."
+ ],
+ [
+  5,
+  "… the rent goes up."
+ ],
+ [
+  3,
+  "Sit a moment, Miss Finch."
+ ],
+ [
+  2,
+  "I’m perfectly all right."
+ ],
+ [
+  2,
+  "… all right."
+ ],
+ [
+  3,
+  "Indulge me. I need the rest."
+ ],
+ [
+  3,
+  "… need the rest."
+ ],
+ [
+  3,
+  "We used to skate on the lake here."
+ ],
+ [
+  3,
+  "… on the lake here."
+ ],
+ [
+  1,
+  "There’s a motor car at the bottom of it now."
+ ],
+ [
+  1,
+  "… bottom of it now."
+ ],
+ [
+  3,
+  "Yes. I know."
+ ],
+ [
+  3,
+  "… know."
+ ],
+ [
+  4,
+  "Will you put in a word for me at the club?"
+ ],
+ [
+  4,
+  "… me at the club?"
+ ],
+ [
+  3,
+  "After last Christmas?"
+ ],
+ [
+  3,
+  "… Christmas?"
+ ],
+ [
+  4,
+  "They did get their piano back."
+ ],
+ [
+  4,
+  "… their piano back."
+ ],
+ [
+  5,
+  "Is that tune one of yours?"
+ ],
+ [
+  5,
+  "… one of yours?"
+ ],
+ [
+  4,
+  "It will be, if I can remember the end."
+ ],
+ [
+  4,
+  "… can remember the end."
+ ],
+ [
+  2,
+  "I can arrange a separate account."
+ ],
+ [
+  2,
+  "… a separate account."
+ ],
+ [
+  1,
+  "Without a letter coming here?"
+ ],
+ [
+  1,
+  "… coming here?"
+ ],
+ [
+  2,
+  "A letter must go somewhere."
+ ],
+ [
+  2,
+  "… go somewhere."
+ ],
+ [
+  5,
+  "Please leave the bell alone, sir."
+ ],
+ [
+  5,
+  "… bell alone, sir."
+ ],
+ [
+  3,
+  "I rang once."
+ ],
+ [
+  3,
+  "… once."
+ ],
+ [
+  5,
+  "Once for each finger."
+ ],
+ [
+  5,
+  "… each finger."
+ ],
+ [
+  4,
+  "Do you ever put your pencil down?"
+ ],
+ [
+  4,
+  "… your pencil down?"
+ ],
+ [
+  2,
+  "When I want to find out who borrows it."
+ ],
+ [
+  2,
+  "… out who borrows it."
+ ],
+ [
+  5,
+  "Your old room’s made up."
+ ],
+ [
+  5,
+  "… made up."
+ ],
+ [
+  1,
+  "I didn’t say I was staying."
+ ],
+ [
+  1,
+  "… I was staying."
+ ],
+ [
+  5,
+  "You brought the little brown case."
+ ],
+ [
+  5,
+  "… little brown case."
+ ],
+ [
+  0,
+  "May I quote that?"
+ ],
+ [
+  0,
+  "… quote that?"
+ ],
+ [
+  1,
+  "Only if you leave out the good part."
+ ],
+ [
+  1,
+  "… out the good part."
+ ],
+ [
+  0,
+  "Do you do the crossword in ink?"
+ ],
+ [
+  0,
+  "… crossword in ink?"
+ ],
+ [
+  2,
+  "Only on Sundays."
+ ],
+ [
+  2,
+  "… Sundays."
+ ],
+ [
+  0,
+  "Is that an order?"
+ ],
+ [
+  0,
+  "… an order?"
+ ],
+ [
+  3,
+  "It was a perfectly civil request."
+ ],
+ [
+  3,
+  "… perfectly civil request."
+ ],
+ [
+  0,
+  "Have we met before?"
+ ],
+ [
+  0,
+  "… met before?"
+ ],
+ [
+  4,
+  "You wrote an unkind review."
+ ],
+ [
+  4,
+  "… unkind review."
+ ],
+ [
+  0,
+  "Does it always rain like this?"
+ ],
+ [
+  0,
+  "… rain like this?"
+ ],
+ [
+  5,
+  "Only when we have visitors."
+ ],
+ [
+  5,
+  "… have visitors."
+ ],
+ [
+  0,
+  "That’s a question, not an answer."
+ ],
+ [
+  0,
+  "… not an answer."
+ ],
+ [
+  0,
+  "Two blanks in a row."
+ ],
+ [
+  0,
+  "… a row."
+ ],
+ [
+  0,
+  "Shall we sit down?"
+ ],
+ [
+  0,
+  "… sit down?"
+ ],
+ [
+  0,
+  "Let’s check that first."
+ ],
+ [
+  0,
+  "… that first."
+ ],
+ [
+  0,
+  "I couldn’t get an answer out of them."
+ ],
+ [
+  0,
+  "… answer out of them."
+ ],
+ [
+  0,
+  "I’d give her a hearing."
+ ],
+ [
+  0,
+  "… a hearing."
+ ],
+ [
+  0,
+  "I’ll ask her myself."
+ ],
+ [
+  0,
+  "… her myself."
+ ],
+ [
+  0,
+  "Oh, hello."
+ ],
+ [
+  0,
+  "… hello."
+ ],
+ [
+  0,
+  "I meant the morning edition."
+ ],
+ [
+  0,
+  "… morning edition."
+ ],
+ [
+  0,
+  "Where was I?"
+ ],
+ [
+  0,
+  "… I?"
+ ],
+ [
+  0,
+  "Did anybody hear that?"
+ ],
+ [
+  0,
+  "… hear that?"
+ ],
+ [
+  0,
+  "We’d best be careful."
+ ],
+ [
+  0,
+  "… be careful."
+ ],
+ [
+  0,
+  "What do you make of it?"
+ ],
+ [
+  0,
+  "… make of it?"
+ ],
+ [
+  0,
+  "Only what you heard."
+ ],
+ [
+  0,
+  "… you heard."
+ ],
+ [
+  0,
+  "How long have you been there?"
+ ],
+ [
+  0,
+  "… you been there?"
+ ],
+ [
+  0,
+  "That’s not the story I heard."
+ ],
+ [
+  0,
+  "… story I heard."
+ ],
+ [
+  0,
+  "Did she tell you where she was?"
+ ],
+ [
+  0,
+  "… where she was?"
+ ],
+ [
+  0,
+  "… what I was writing."
+ ],
+ [
+  0,
+  "… him in the library."
+ ],
+ [
+  1,
+  "A pretty turn. Now, my question."
+ ],
+ [
+  1,
+  "… Now, my question."
+ ],
+ [
+  1,
+  "Twice. How very deft."
+ ],
+ [
+  1,
+  "… very deft."
+ ],
+ [
+  1,
+  "Take a moment."
+ ],
+ [
+  1,
+  "… moment."
+ ],
+ [
+  1,
+  "That does rather change the subject."
+ ],
+ [
+  1,
+  "… change the subject."
+ ],
+ [
+  1,
+  "Miss Rios prefers to ask the questions."
+ ],
+ [
+  1,
+  "… ask the questions."
+ ],
+ [
+  1,
+  "Perhaps she gave someone her word."
+ ],
+ [
+  1,
+  "… someone her word."
+ ],
+ [
+  1,
+  "I wonder what she’d tell me."
+ ],
+ [
+  1,
+  "… she’d tell me."
+ ],
+ [
+  1,
+  "… evening."
+ ],
+ [
+  1,
+  "The flowers will be here by ten."
+ ],
+ [
+  1,
+  "… here by ten."
+ ],
+ [
+  1,
+  "Now, as I was saying."
+ ],
+ [
+  1,
+  "… was saying."
+ ],
+ [
+  1,
+  "Do you suppose she heard us?"
+ ],
+ [
+  1,
+  "… she heard us?"
+ ],
+ [
+  1,
+  "I’d rather assume she did."
+ ],
+ [
+  1,
+  "… she did."
+ ],
+ [
+  1,
+  "I beg your pardon?"
+ ],
+ [
+  1,
+  "… your pardon?"
+ ],
+ [
+  1,
+  "I was speaking in confidence."
+ ],
+ [
+  1,
+  "… in confidence."
+ ],
+ [
+  1,
+  "How long have you been standing there?"
+ ],
+ [
+  1,
+  "… been standing there?"
+ ],
+ [
+  1,
+  "I was told something quite different."
+ ],
+ [
+  1,
+  "… something quite different."
+ ],
+ [
+  1,
+  "Did Miss Rios account for herself?"
+ ],
+ [
+  1,
+  "… account for herself?"
+ ],
+ [
+  1,
+  "… I was with Father."
+ ],
+ [
+  1,
+  "… him in the library."
+ ],
+ [
+  2,
+  "Sorry, I meant the other way round."
+ ],
+ [
+  2,
+  "… other way round."
+ ],
+ [
+  2,
+  "I’ve asked twice. Never mind."
+ ],
+ [
+  2,
+  "… Never mind."
+ ],
+ [
+  2,
+  "I’m frightened too."
+ ],
+ [
+  2,
+  "… too."
+ ],
+ [
+  2,
+  "May I see it again?"
+ ],
+ [
+  2,
+  "… it again?"
+ ],
+ [
+  2,
+  "I don’t think she wanted to tell me."
+ ],
+ [
+  2,
+  "… wanted to tell me."
+ ],
+ [
+  2,
+  "Perhaps she was frightened."
+ ],
+ [
+  2,
+  "… was frightened."
+ ],
+ [
+  2,
+  "Perhaps I could ask her."
+ ],
+ [
+  2,
+  "… ask her."
+ ],
+ [
+  2,
+  "Oh, there you are."
+ ],
+ [
+  2,
+  "… you are."
+ ],
+ [
+  2,
+  "I’ll put it under household expenses."
+ ],
+ [
+  2,
+  "… under household expenses."
+ ],
+ [
+  2,
+  "May we finish?"
+ ],
+ [
+  2,
+  "… finish?"
+ ],
+ [
+  2,
+  "Oh dear. How much did she hear?"
+ ],
+ [
+  2,
+  "… did she hear?"
+ ],
+ [
+  2,
+  "I’ll be careful."
+ ],
+ [
+  2,
+  "… careful."
+ ],
+ [
+  2,
+  "May I say something?"
+ ],
+ [
+  2,
+  "… say something?"
+ ],
+ [
+  2,
+  "I thought we were alone."
+ ],
+ [
+  2,
+  "… were alone."
+ ],
+ [
+  2,
+  "How much did you hear?"
+ ],
+ [
+  2,
+  "… you hear?"
+ ],
+ [
+  2,
+  "But that isn’t what she told me."
+ ],
+ [
+  2,
+  "… she told me."
+ ],
+ [
+  2,
+  "Where did she say she was?"
+ ],
+ [
+  2,
+  "… say she was?"
+ ],
+ [
+  2,
+  "… I started counting again."
+ ],
+ [
+  2,
+  "… him in the library."
+ ],
+ [
+  3,
+  "I intend to. At present I’m asking you."
+ ],
+ [
+  3,
+  "… present I’m asking you."
+ ],
+ [
+  3,
+  "Twice now. I shall ask elsewhere."
+ ],
+ [
+  3,
+  "… shall ask elsewhere."
+ ],
+ [
+  3,
+  "Steady. We have time."
+ ],
+ [
+  3,
+  "… have time."
+ ],
+ [
+  3,
+  "Very well. We’ll examine that first."
+ ],
+ [
+  3,
+  "… examine that first."
+ ],
+ [
+  3,
+  "I asked Miss Rios. She gave me no answer."
+ ],
+ [
+  3,
+  "… gave me no answer."
+ ],
+ [
+  3,
+  "Give the young woman a fair hearing."
+ ],
+ [
+  3,
+  "… a fair hearing."
+ ],
+ [
+  3,
+  "I shall speak to her myself."
+ ],
+ [
+  3,
+  "… to her myself."
+ ],
+ [
+  3,
+  "Good evening, Miss Rios."
+ ],
+ [
+  3,
+  "… Miss Rios."
+ ],
+ [
+  3,
+  "The arrangements for tomorrow, naturally."
+ ],
+ [
+  3,
+  "… tomorrow, naturally."
+ ],
+ [
+  3,
+  "To return to the matter."
+ ],
+ [
+  3,
+  "… the matter."
+ ],
+ [
+  3,
+  "Keep your voice down."
+ ],
+ [
+  3,
+  "… voice down."
+ ],
+ [
+  3,
+  "We must be discreet."
+ ],
+ [
+  3,
+  "… be discreet."
+ ],
+ [
+  3,
+  "One moment, please."
+ ],
+ [
+  3,
+  "… please."
+ ],
+ [
+  3,
+  "That was a private conversation."
+ ],
+ [
+  3,
+  "… private conversation."
+ ],
+ [
+  3,
+  "Did you hear what was said?"
+ ],
+ [
+  3,
+  "… what was said?"
+ ],
+ [
+  3,
+  "Our accounts differ."
+ ],
+ [
+  3,
+  "… differ."
+ ],
+ [
+  3,
+  "Have you taken her statement?"
+ ],
+ [
+  3,
+  "… her statement?"
+ ],
+ [
+  3,
+  "… him. Damned clever instrument."
+ ],
+ [
+  3,
+  "… him in the library."
+ ],
+ [
+  4,
+  "You’ve given me my own cue back."
+ ],
+ [
+  4,
+  "… own cue back."
+ ],
+ [
+  4,
+  "Two encores and still no answer."
+ ],
+ [
+  4,
+  "… still no answer."
+ ],
+ [
+  4,
+  "Breathe. There’s no hurry."
+ ],
+ [
+  4,
+  "… no hurry."
+ ],
+ [
+  4,
+  "Now that’s worth a second look."
+ ],
+ [
+  4,
+  "… a second look."
+ ],
+ [
+  4,
+  "The reporter missed her cue."
+ ],
+ [
+  4,
+  "… her cue."
+ ],
+ [
+  4,
+  "I like her better for it."
+ ],
+ [
+  4,
+  "… better for it."
+ ],
+ [
+  4,
+  "I could try my luck."
+ ],
+ [
+  4,
+  "… my luck."
+ ],
+ [
+  4,
+  "We have an audience."
+ ],
+ [
+  4,
+  "… an audience."
+ ],
+ [
+  4,
+  "I meant the second movement, of course."
+ ],
+ [
+  4,
+  "… movement, of course."
+ ],
+ [
+  4,
+  "From where we broke off."
+ ],
+ [
+  4,
+  "… broke off."
+ ],
+ [
+  4,
+  "Rather good ears, our friend."
+ ],
+ [
+  4,
+  "… our friend."
+ ],
+ [
+  4,
+  "Pianissimo, then."
+ ],
+ [
+  4,
+  "… then."
+ ],
+ [
+  4,
+  "Oh, surely not."
+ ],
+ [
+  4,
+  "… not."
+ ],
+ [
+  4,
+  "You came in halfway through."
+ ],
+ [
+  4,
+  "… halfway through."
+ ],
+ [
+  4,
+  "Did you catch the beginning?"
+ ],
+ [
+  4,
+  "… the beginning?"
+ ],
+ [
+  4,
+  "There seem to be two versions."
+ ],
+ [
+  4,
+  "… be two versions."
+ ],
+ [
+  4,
+  "Where was our journalist?"
+ ],
+ [
+  4,
+  "… our journalist?"
+ ],
+ [
+  4,
+  "… promise isn’t an appointment."
+ ],
+ [
+  4,
+  "… him in the library."
+ ],
+ [
+  5,
+  "That leaves me where I started."
+ ],
+ [
+  5,
+  "… where I started."
+ ],
+ [
+  5,
+  "Twice I’ve asked. Leave it there."
+ ],
+ [
+  5,
+  "… Leave it there."
+ ],
+ [
+  5,
+  "Easy, love. We’ll talk later."
+ ],
+ [
+  5,
+  "… talk later."
+ ],
+ [
+  5,
+  "Best see to that first."
+ ],
+ [
+  5,
+  "… that first."
+ ],
+ [
+  5,
+  "She wouldn’t tell me when I asked."
+ ],
+ [
+  5,
+  "… when I asked."
+ ],
+ [
+  5,
+  "Leave her be. You don’t know the half of it."
+ ],
+ [
+  5,
+  "… the half of it."
+ ],
+ [
+  5,
+  "I’ll have a word with her."
+ ],
+ [
+  5,
+  "… word with her."
+ ],
+ [
+  5,
+  "There you are, love."
+ ],
+ [
+  5,
+  "… are, love."
+ ],
+ [
+  5,
+  "I’ll see to the breakfast trays."
+ ],
+ [
+  5,
+  "… the breakfast trays."
+ ],
+ [
+  5,
+  "Now then. Where were we?"
+ ],
+ [
+  5,
+  "… were we?"
+ ],
+ [
+  5,
+  "Mind. Voices carry here."
+ ],
+ [
+  5,
+  "… carry here."
+ ],
+ [
+  5,
+  "Hush a minute."
+ ],
+ [
+  5,
+  "… minute."
+ ],
+ [
+  5,
+  "You two will wake the house."
+ ],
+ [
+  5,
+  "… wake the house."
+ ],
+ [
+  5,
+  "You heard right. Leave it there."
+ ],
+ [
+  5,
+  "Were you listening, then?"
+ ],
+ [
+  5,
+  "… listening, then?"
+ ],
+ [
+  5,
+  "That’s not what I was told."
+ ],
+ [
+  5,
+  "… I was told."
+ ],
+ [
+  5,
+  "Did she give you a straight answer?"
+ ],
+ [
+  5,
+  "… a straight answer?"
+ ],
+ [
+  5,
+  "… came from a return."
+ ],
+ [
+  5,
+  "… him in the library."
+ ],
+ [
+  0,
+  "… bell find you?"
+ ],
+ [
+  0,
+  "… were together."
+ ],
+ [
+  0,
+  "… somewhere else."
+ ],
+ [
+  0,
+  "… to it."
+ ],
+ [
+  0,
+  "… me to stay?"
+ ],
+ [
+  0,
+  "… that sentence yet."
+ ],
+ [
+  0,
+  "… the dining room."
+ ],
+ [
+  0,
+  "I was in the gallery."
+ ],
+ [
+  0,
+  "… the gallery."
+ ],
+ [
+  0,
+  "I was in the pantry."
+ ],
+ [
+  0,
+  "… the pantry."
+ ],
+ [
+  0,
+  "I was in the music room."
+ ],
+ [
+  0,
+  "… the music room."
+ ],
+ [
+  0,
+  "I was in the office."
+ ],
+ [
+  0,
+  "… the office."
+ ],
+ [
+  0,
+  "… the library."
+ ],
+ [
+  0,
+  "I was in the west landing."
+ ],
+ [
+  0,
+  "… the west landing."
+ ],
+ [
+  0,
+  "I was in the winter garden."
+ ],
+ [
+  0,
+  "… the winter garden."
+ ],
+ [
+  0,
+  "I was in the east landing."
+ ],
+ [
+  0,
+  "… the east landing."
+ ],
+ [
+  0,
+  "I’ll speak to Inez myself."
+ ],
+ [
+  0,
+  "I’ll speak to Vera myself."
+ ],
+ [
+  0,
+  "I’ll speak to Ada myself."
+ ],
+ [
+  0,
+  "I’ll speak to Bram myself."
+ ],
+ [
+  0,
+  "I’ll speak to Luc myself."
+ ],
+ [
+  0,
+  "I’ll speak to Nell myself."
+ ],
+ [
+  1,
+  "… see my father?"
+ ],
+ [
+  1,
+  "… were together."
+ ],
+ [
+  1,
+  "… somewhere else."
+ ],
+ [
+  1,
+  "… to it."
+ ],
+ [
+  1,
+  "… stop talking about him."
+ ],
+ [
+  1,
+  "… me earlier… I can’t."
+ ],
+ [
+  1,
+  "Was Inez with you in the dining room when it went dark?"
+ ],
+ [
+  1,
+  "… when it went dark?"
+ ],
+ [
+  1,
+  "… the dining room."
+ ],
+ [
+  1,
+  "Was Inez with you in the gallery when it went dark?"
+ ],
+ [
+  1,
+  "I was in the gallery."
+ ],
+ [
+  1,
+  "… the gallery."
+ ],
+ [
+  1,
+  "Was Inez with you in the pantry when it went dark?"
+ ],
+ [
+  1,
+  "I was in the pantry."
+ ],
+ [
+  1,
+  "… the pantry."
+ ],
+ [
+  1,
+  "Was Inez with you in the music room when it went dark?"
+ ],
+ [
+  1,
+  "I was in the music room."
+ ],
+ [
+  1,
+  "… the music room."
+ ],
+ [
+  1,
+  "Was Inez with you in the office when it went dark?"
+ ],
+ [
+  1,
+  "I was in the office."
+ ],
+ [
+  1,
+  "… the office."
+ ],
+ [
+  1,
+  "Was Inez with you in the library when it went dark?"
+ ],
+ [
+  1,
+  "… the library."
+ ],
+ [
+  1,
+  "Was Inez with you in the west landing when it went dark?"
+ ],
+ [
+  1,
+  "I was in the west landing."
+ ],
+ [
+  1,
+  "… the west landing."
+ ],
+ [
+  1,
+  "Was Inez with you in the winter garden when it went dark?"
+ ],
+ [
+  1,
+  "I was in the winter garden."
+ ],
+ [
+  1,
+  "… the winter garden."
+ ],
+ [
+  1,
+  "Was Inez with you in the east landing when it went dark?"
+ ],
+ [
+  1,
+  "I was in the east landing."
+ ],
+ [
+  1,
+  "… the east landing."
+ ],
+ [
+  1,
+  "I’ll speak to Inez myself."
+ ],
+ [
+  1,
+  "I’ll speak to Vera myself."
+ ],
+ [
+  1,
+  "I’ll speak to Ada myself."
+ ],
+ [
+  1,
+  "I’ll speak to Bram myself."
+ ],
+ [
+  1,
+  "I’ll speak to Luc myself."
+ ],
+ [
+  1,
+  "I’ll speak to Nell myself."
+ ],
+ [
+  2,
+  "… the two bells?"
+ ],
+ [
+  2,
+  "… were together."
+ ],
+ [
+  2,
+  "… somewhere else."
+ ],
+ [
+  2,
+  "… to it."
+ ],
+ [
+  2,
+  "… me to stay?"
+ ],
+ [
+  2,
+  "… just speaking to him."
+ ],
+ [
+  2,
+  "Was Inez with you in the dining room when it went dark?"
+ ],
+ [
+  2,
+  "… when it went dark?"
+ ],
+ [
+  2,
+  "… the dining room."
+ ],
+ [
+  2,
+  "Was Inez with you in the gallery when it went dark?"
+ ],
+ [
+  2,
+  "I was in the gallery."
+ ],
+ [
+  2,
+  "… the gallery."
+ ],
+ [
+  2,
+  "Was Inez with you in the pantry when it went dark?"
+ ],
+ [
+  2,
+  "I was in the pantry."
+ ],
+ [
+  2,
+  "… the pantry."
+ ],
+ [
+  2,
+  "Was Inez with you in the music room when it went dark?"
+ ],
+ [
+  2,
+  "I was in the music room."
+ ],
+ [
+  2,
+  "… the music room."
+ ],
+ [
+  2,
+  "Was Inez with you in the office when it went dark?"
+ ],
+ [
+  2,
+  "I was in the office."
+ ],
+ [
+  2,
+  "… the office."
+ ],
+ [
+  2,
+  "Was Inez with you in the library when it went dark?"
+ ],
+ [
+  2,
+  "… the library."
+ ],
+ [
+  2,
+  "Was Inez with you in the west landing when it went dark?"
+ ],
+ [
+  2,
+  "I was in the west landing."
+ ],
+ [
+  2,
+  "… the west landing."
+ ],
+ [
+  2,
+  "Was Inez with you in the winter garden when it went dark?"
+ ],
+ [
+  2,
+  "I was in the winter garden."
+ ],
+ [
+  2,
+  "… the winter garden."
+ ],
+ [
+  2,
+  "Was Inez with you in the east landing when it went dark?"
+ ],
+ [
+  2,
+  "I was in the east landing."
+ ],
+ [
+  2,
+  "… the east landing."
+ ],
+ [
+  2,
+  "I’ll speak to Inez myself."
+ ],
+ [
+  2,
+  "I’ll speak to Vera myself."
+ ],
+ [
+  2,
+  "I’ll speak to Ada myself."
+ ],
+ [
+  2,
+  "I’ll speak to Bram myself."
+ ],
+ [
+  2,
+  "I’ll speak to Luc myself."
+ ],
+ [
+  2,
+  "I’ll speak to Nell myself."
+ ],
+ [
+  3,
+  "… blackout, please."
+ ],
+ [
+  3,
+  "… were together."
+ ],
+ [
+  3,
+  "… somewhere else."
+ ],
+ [
+  3,
+  "… to it."
+ ],
+ [
+  3,
+  "… me to stay?"
+ ],
+ [
+  3,
+  "… I’ll take names."
+ ],
+ [
+  3,
+  "Was Inez with you in the dining room when it went dark?"
+ ],
+ [
+  3,
+  "… when it went dark?"
+ ],
+ [
+  3,
+  "… the dining room."
+ ],
+ [
+  3,
+  "Was Inez with you in the gallery when it went dark?"
+ ],
+ [
+  3,
+  "I was in the gallery."
+ ],
+ [
+  3,
+  "… the gallery."
+ ],
+ [
+  3,
+  "Was Inez with you in the pantry when it went dark?"
+ ],
+ [
+  3,
+  "I was in the pantry."
+ ],
+ [
+  3,
+  "… the pantry."
+ ],
+ [
+  3,
+  "Was Inez with you in the music room when it went dark?"
+ ],
+ [
+  3,
+  "I was in the music room."
+ ],
+ [
+  3,
+  "… the music room."
+ ],
+ [
+  3,
+  "Was Inez with you in the office when it went dark?"
+ ],
+ [
+  3,
+  "I was in the office."
+ ],
+ [
+  3,
+  "… the office."
+ ],
+ [
+  3,
+  "Was Inez with you in the library when it went dark?"
+ ],
+ [
+  3,
+  "… the library."
+ ],
+ [
+  3,
+  "Was Inez with you in the west landing when it went dark?"
+ ],
+ [
+  3,
+  "I was in the west landing."
+ ],
+ [
+  3,
+  "… the west landing."
+ ],
+ [
+  3,
+  "Was Inez with you in the winter garden when it went dark?"
+ ],
+ [
+  3,
+  "I was in the winter garden."
+ ],
+ [
+  3,
+  "… the winter garden."
+ ],
+ [
+  3,
+  "Was Inez with you in the east landing when it went dark?"
+ ],
+ [
+  3,
+  "I was in the east landing."
+ ],
+ [
+  3,
+  "… the east landing."
+ ],
+ [
+  3,
+  "I’ll speak to Inez myself."
+ ],
+ [
+  3,
+  "I’ll speak to Vera myself."
+ ],
+ [
+  3,
+  "I’ll speak to Ada myself."
+ ],
+ [
+  3,
+  "I’ll speak to Bram myself."
+ ],
+ [
+  3,
+  "I’ll speak to Luc myself."
+ ],
+ [
+  3,
+  "I’ll speak to Nell myself."
+ ],
+ [
+  4,
+  "… before the lights went?"
+ ],
+ [
+  4,
+  "… were together."
+ ],
+ [
+  4,
+  "… somewhere else."
+ ],
+ [
+  4,
+  "… to it."
+ ],
+ [
+  4,
+  "… me to stay?"
+ ],
+ [
+  4,
+  "… last bar. How absurd."
+ ],
+ [
+  4,
+  "Was Inez with you in the dining room when it went dark?"
+ ],
+ [
+  4,
+  "… when it went dark?"
+ ],
+ [
+  4,
+  "… the dining room."
+ ],
+ [
+  4,
+  "Was Inez with you in the gallery when it went dark?"
+ ],
+ [
+  4,
+  "I was in the gallery."
+ ],
+ [
+  4,
+  "… the gallery."
+ ],
+ [
+  4,
+  "Was Inez with you in the pantry when it went dark?"
+ ],
+ [
+  4,
+  "I was in the pantry."
+ ],
+ [
+  4,
+  "… the pantry."
+ ],
+ [
+  4,
+  "Was Inez with you in the music room when it went dark?"
+ ],
+ [
+  4,
+  "I was in the music room."
+ ],
+ [
+  4,
+  "… the music room."
+ ],
+ [
+  4,
+  "Was Inez with you in the office when it went dark?"
+ ],
+ [
+  4,
+  "I was in the office."
+ ],
+ [
+  4,
+  "… the office."
+ ],
+ [
+  4,
+  "Was Inez with you in the library when it went dark?"
+ ],
+ [
+  4,
+  "… the library."
+ ],
+ [
+  4,
+  "Was Inez with you in the west landing when it went dark?"
+ ],
+ [
+  4,
+  "I was in the west landing."
+ ],
+ [
+  4,
+  "… the west landing."
+ ],
+ [
+  4,
+  "Was Inez with you in the winter garden when it went dark?"
+ ],
+ [
+  4,
+  "I was in the winter garden."
+ ],
+ [
+  4,
+  "… the winter garden."
+ ],
+ [
+  4,
+  "Was Inez with you in the east landing when it went dark?"
+ ],
+ [
+  4,
+  "I was in the east landing."
+ ],
+ [
+  4,
+  "… the east landing."
+ ],
+ [
+  4,
+  "I’ll speak to Inez myself."
+ ],
+ [
+  4,
+  "I’ll speak to Vera myself."
+ ],
+ [
+  4,
+  "I’ll speak to Ada myself."
+ ],
+ [
+  4,
+  "I’ll speak to Bram myself."
+ ],
+ [
+  4,
+  "I’ll speak to Luc myself."
+ ],
+ [
+  4,
+  "I’ll speak to Nell myself."
+ ],
+ [
+  5,
+  "… in the passage?"
+ ],
+ [
+  5,
+  "… were together."
+ ],
+ [
+  5,
+  "… somewhere else."
+ ],
+ [
+  5,
+  "… to it."
+ ],
+ [
+  5,
+  "… me to stay?"
+ ],
+ [
+  5,
+  "… He didn’t answer."
+ ],
+ [
+  5,
+  "Was Inez with you in the dining room when it went dark?"
+ ],
+ [
+  5,
+  "… when it went dark?"
+ ],
+ [
+  5,
+  "… the dining room."
+ ],
+ [
+  5,
+  "Was Inez with you in the gallery when it went dark?"
+ ],
+ [
+  5,
+  "I was in the gallery."
+ ],
+ [
+  5,
+  "… the gallery."
+ ],
+ [
+  5,
+  "Was Inez with you in the pantry when it went dark?"
+ ],
+ [
+  5,
+  "I was in the pantry."
+ ],
+ [
+  5,
+  "… the pantry."
+ ],
+ [
+  5,
+  "Was Inez with you in the music room when it went dark?"
+ ],
+ [
+  5,
+  "I was in the music room."
+ ],
+ [
+  5,
+  "… the music room."
+ ],
+ [
+  5,
+  "Was Inez with you in the office when it went dark?"
+ ],
+ [
+  5,
+  "I was in the office."
+ ],
+ [
+  5,
+  "… the office."
+ ],
+ [
+  5,
+  "Was Inez with you in the library when it went dark?"
+ ],
+ [
+  5,
+  "… the library."
+ ],
+ [
+  5,
+  "Was Inez with you in the west landing when it went dark?"
+ ],
+ [
+  5,
+  "I was in the west landing."
+ ],
+ [
+  5,
+  "… the west landing."
+ ],
+ [
+  5,
+  "Was Inez with you in the winter garden when it went dark?"
+ ],
+ [
+  5,
+  "I was in the winter garden."
+ ],
+ [
+  5,
+  "… the winter garden."
+ ],
+ [
+  5,
+  "Was Inez with you in the east landing when it went dark?"
+ ],
+ [
+  5,
+  "I was in the east landing."
+ ],
+ [
+  5,
+  "… the east landing."
+ ],
+ [
+  5,
+  "I’ll speak to Inez myself."
+ ],
+ [
+  5,
+  "I’ll speak to Vera myself."
+ ],
+ [
+  5,
+  "I’ll speak to Ada myself."
+ ],
+ [
+  5,
+  "I’ll speak to Bram myself."
+ ],
+ [
+  5,
+  "I’ll speak to Luc myself."
+ ],
+ [
+  5,
+  "I’ll speak to Nell myself."
  ]
 ]

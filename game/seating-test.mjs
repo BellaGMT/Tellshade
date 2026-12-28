@@ -21,7 +21,7 @@ const interior=src('interior')
 let springs
 const setup=new Function('Path2D','probe',['const window={}',readFileSync(new URL('things.mjs',import.meta.url),'utf8').match(/const lipColor=.*/)[0],src('acting'),rig,src('cast'),
  src('manor').split('const control=')[0].split('(()=>{')[1],
- interior.slice(0,interior.indexOf('for(const q of interiors.slice')),
+ readFileSync(new URL('routes.mjs',import.meta.url),'utf8').split('export function planHouse(){')[1].split('for(const q of interiors.slice')[0],
  interior.match(/const perspective=.*/)[0],src('passage').match(/const smooth01=.*/)[0],
  'let now=0,hero,seatGoal=0,hover=null;const s={},players=new Map(),local=true,free=()=>true',
  src('seating'),

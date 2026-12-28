@@ -10,6 +10,7 @@ const screenplay=(()=>{
   const n=h*3600+m*60+Math.min([0,299,59,359,179,479,239,179,0][p],Math.max(0,Math.floor(ms/1000)))
   return Math.floor(n/3600)+':'+String(Math.floor(n/60)%60).padStart(2,'0')+':'+String(n%60).padStart(2,'0')+(p===8?' AM':' PM')
  }
+ function revise(item,text){item.line=text;item.text=textOf(item);journal.save()}
  function record(by,line='',action='',extra={}){
   if(!s||s.p<0||(!line&&!action))return
   const stage=extra.stage??s.p,room=extra.room??s.room
@@ -165,5 +166,5 @@ const screenplay=(()=>{
   if(t<12)tableTake(c,pending.cast??=[],t,s.things,witnessed,houseSound.performing(6)&&houseSound.lips())
   else{c.translate(120,0);gideon(c,t*.4,0,false)}
  }
- return {act,record,ingest,show,entry,paint,notice,cue,toastScene,frame,feed:()=>rows().filter(x=>x.script).slice(-4).map(q=>entry(q,true)).join('')}
+ return {revise,act,record,ingest,show,entry,paint,notice,cue,toastScene,frame,feed:()=>rows().filter(x=>x.script).slice(-4).map(q=>entry(q,true)).join('')}
 })()

@@ -39,29 +39,27 @@
   if(e&&e[0]!==echoID&&Math.abs(Date.now()+offset-e[0])<3800){
    echoID=e[0]
    if(e[3]==='knock'){knock(e[2]);toast('A knock at the '+(e[2]<0?'left':'right')+' door.')}
-   else distant(e[2])
-  }
-  if(local&&now>hearUntil)for(const j of range){
-   if(j===s.i)continue
-   const walk=whereaboutsNow(j)
-   if(walk.left<3.1&&doors[s.room].includes(walk.room)&&whereabouts(s.p,clockAge()+3.2,j).room===s.room){
-    distant(edgeSide(s.room,walk.room));hearUntil=now+5;break
-   }
+   else if(e[3]==='shut'||e[3]==='slam')houseSound.play('door',e[3]==='slam'?.86:.22,e[2]*.7)
+   else distant(e[2],e[4]??0,e[5]||3)
   }
  }
- function distant(side){
-  const here=s.room,player=key
-  for(let j=0;j<5;j++)setTimeout(()=>{
-   if(key===player&&s?.room===here&&visible()&&s.p!==2)houseSound.foot(0,j%2?1:-1,'wood',.026+j*.019,side*.88,.63)
-  },445*j)
+ function distant(side,i,duration){
+  const here=s.room,player=key,step=[403,466,372,441,413,491][i]
+  for(let j=0;j<Math.floor(duration*850/step);j++)setTimeout(()=>{
+   if(key===player&&s?.room===here&&visible()&&s.p!==2)houseSound.foot(i,j%2?1:-1,'wood',Math.min(.15,.026+j*.016),side*.88,.63)
+  },step*j)
  }
+ let panelVersion=0
  function doorPanel(r,text='',peek=false){
+  panelVersion++
   const side=edgeSide(s.room,r)
   atLatch=r
-  const special=crossed(s.room,r)
+  const special=crossed(s.room,r),port=s.portals?.[r]||{},blocked=s.threshold?.r===r&&s.threshold.blocked
+  const state=port.locked?'The bolt is drawn.':port.open?'The door stands open.':port.ajar?'The door is ajar.':'The door is closed.'
   const photo=peek?'<div class="keyhole" style="background-image:url('+artwork(r)+')"><canvas width="400" height="400" id="glimpse"></canvas></div>':''
-  pop(rooms[s.room]+'   /   '+passageName(s.room,r),'<h2>'+rooms[r]+'</h2>'+photo+'<p>'+esc(text||(special?'The steps turn out of sight.':'The door is closed.'))+'</p><div class="actions">'+
-   btn('latch:open:'+r,special?'Take stairs':'Open & enter','primary')+btn('latch:listen:'+r,'Listen')+btn('latch:knock:'+r,'Knock')+btn('latch:peek:'+r,'Peek')+btn('cancelTrip','Step back','plain')+'</div>')
+  pop(rooms[s.room]+'   /   '+passageName(s.room,r),'<h2>'+rooms[r]+'</h2>'+photo+'<p>'+esc(text||(special?'The steps turn out of sight.':state))+'</p><div class="actions">'+
+   (port.locked?'':btn('latch:'+(blocked?'force':'open')+':'+r,special?'Take stairs':blocked?'Enter without knocking':port.open?'Enter':'Open & enter','primary'))+
+   (special?'':(port.locked?'':btn('latch:'+((port.ajar||port.open)?'close':'ajar')+':'+r,port.ajar||port.open?'Close':'Leave ajar'))+((privateDoor(s.room)||port.inside)?btn('latch:'+(port.locked?'unlock':'lock')+':'+r,port.locked?'Unbolt':'Bolt briefly'):''))+btn('latch:listen:'+r,'Listen')+btn('latch:knock:'+r,'Knock')+btn('latch:peek:'+r,'Peek')+btn('cancelTrip','Step back','plain')+'</div>')
  }
  async function operate(act,r){
   if(!visible()||passing||locked||r!==atLatch||!walkLinks(s.room,s.pass).includes(r))return
@@ -75,23 +73,34 @@
    if(q?.r!==r)return stopTrip()
    if(act==='knock'){
     knock(dir)
-    if(q.answered)houseSound.say(q.actor,'Come in.',.52,{pan:dir*.56,filter:1400})
-    return doorPanel(r,q.answered?'A voice answers, “Come in.”':'The sound dies away. No answer.')
+    if(q.answered){
+     await new Promise(done=>setTimeout(done,585))
+     if(!M.open||s.room!==from)return
+     houseSound.say(q.actor,q.text,.52,{pan:dir*.56,filter:1400})
+     screenplay.record(-1,q.text,'',{voice:q.actor,channel:'Overheard'})
+    }
+    doorPanel(r,q.answered?'A voice answers, “'+q.text+'”':'The sound dies away. No answer.')
+    if(q.answered&&(q.actor===2||q.actor===5)&&q.text===exchanges.knock[q.actor]){
+     const turn=panelVersion
+     const checkDoor=async()=>{
+      if(!M.open||s.room!==from||turn!==panelVersion||Date.now()+offset-q.time>16400)return
+      await request({type:'poll'})
+      if(!M.open||s.room!==from||turn!==panelVersion)return
+      if(s.portals?.[r]?.open){houseSound.play('door',.37,dir*.62);doorPanel(r,'The handle turns from the other side.')}
+      else setTimeout(checkDoor,1000)
+     }
+     distant(dir,q.actor,3);setTimeout(checkDoor,1800)
+    }
+    return
    }
+   if(['ajar','close','lock','unlock'].includes(act)){houseSound.play('door',.38,dir*.64);return doorPanel(r)}
    if(act==='listen'){
     if(q.excerpt){
-     const phrase='“… '+q.excerpt+' …”'
-     houseSound.say(q.actor,phrase,.44,{pan:dir*.56,filter:1250})
-     screenplay.record(-1,phrase,'',{voice:q.actor,channel:'Overheard'})
-     return doorPanel(r,esc(phrase))
+     houseSound.say(q.actor,q.excerpt,.44,{pan:dir*.56,filter:1250})
+     screenplay.record(-1,q.excerpt,'',{voice:q.actor,channel:'Overheard',tag:'exchange'+q.turn})
+     return doorPanel(r,'“'+q.excerpt+'”')
     }
-    if(q.murmur){
-     const [i,k]=q.murmur,excerpt=takes[i][k]
-     houseSound.say(i,excerpt,.51,{pan:dir*.56,filter:1460,echo:.08})
-     screenplay.record(-1,excerpt,'',{voice:i,channel:'Overheard'})
-     return doorPanel(r,excerpt)
-    }
-    if(q.rustle){houseSound.play('paper',.43,dir*.8);return doorPanel(r,'A faint rustle, then silence.')}
+    if(q.rustle){houseSound.play('paper',.32,dir*.8);return doorPanel(r,'A faint rustle, then silence.')}
     return doorPanel(r,'Only the draught under the door.')
    }
    if(act==='peek'){
@@ -100,11 +109,17 @@
     rememberAt(i,r,x,y,'Seen through a gap in the door.');storeKV(key+'-sight',recollections)
     doorPanel(r,'You catch a glimpse of '+roles[i][0]+'.',true);drawHead('glimpse',i);return
    }
-   if(q.blocked)return doorPanel(r,'The handle catches. Someone is inside. Knock for admission.')
+   if(q.locked||q.blocked)return doorPanel(r,q.locked?'The bolt holds.':'A private room. Do you knock?')
    M.close();atLatch=0;control.clear();dest=null;wave=1;houseSound.stopSpeech()
    beginCrossing(from,r,dir)
    houseSound.play('door',.55,dir*.76)
   }finally{locked=false}
+ }
+ const hinges={}
+ function hinge(r,goal){
+  const id=doorKey(s.room,r),prev=hinges[id]||{v:goal,t:now}
+  const v=lerp(prev.v,goal,1-Math.exp(-9*Math.max(0,now-prev.t)))
+  hinges[id]={v,t:now};return v
  }
  function doorArt(){
   if(!hero)return
@@ -124,7 +139,7 @@
    if(wall!=='east'&&wall!=='west')continue
    const q=passing?.r===r?passing:null,coming=now-arrival<1.45&&enteredFrom===r
    const guestAtDoor=[...players.values()].some(a=>a!==hero&&Math.abs(a.x-(dir<0?0:W))<175&&(a.walk>.1||a.outSince))
-   const open=guestAtDoor?.95:q?cl((now-q.begin)/.39,0,1):coming?cl((1.45-now+arrival)/.57,0,1):0
+   const open=hinge(r,q?cl((now-q.begin)/.39,0,1):s.portals?.[r]?.open||guestAtDoor?.95:s.portals?.[r]?.ajar?.24:coming?cl((1.45-now+arrival)/.57,0,1):0)
    const scale=cl(1-Math.abs(hero.x-(dir<0?0:W))/650,.19,1)
    c.save();c.translate(dir<0?0:W,y+12);c.scale(-dir,1)
    const w=33+scale*66
@@ -220,7 +235,7 @@
   for(const to of doors[r]){
    const [x,y,wall]=gate(r,to)
    if(wall!=='north')continue
-   const k=passing?.r===to?smooth01((now-passing.begin)/.49):enteredFrom===to?smooth01((1.42-now+arrival)/.67):0
+   const k=s.portals?.[to]?.open?1:s.portals?.[to]?.ajar?.24:passing?.r===to?smooth01((now-passing.begin)/.49):enteredFrom===to?smooth01((1.42-now+arrival)/.67):0
    c.save();c.translate(x,y-(r===4?74:88));c.scale(r===4?.76:.91,r===4?.76:.91)
    shadow(0,1,151,16,.67)
    box(-134,-564,268,565,'#170f14')

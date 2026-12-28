@@ -79,6 +79,8 @@ for(const n of everyone){
 }
 g.social.rooms[6]=0
 wait(1)
+assert.equal(people[j].pair[0].reports.length,0)
+for(let t=0;t<54&&!people[j].pair[0].reports.length;t++)wait(1)
 const pair=people[j].pair[0]
 assert.equal(pair.reports.at(-1).source,witness)
 assert.ok(pair.returning.report)

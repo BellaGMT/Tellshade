@@ -1,6 +1,8 @@
+import {exchanges} from './behavior.mjs'
+import {snatch} from './parlour.mjs'
 import {society} from './society.mjs'
 import {accessibleProps,propsFor,touchProp,propEvent,startingProps} from './things.mjs'
-import {parts,rooms,air,sheets,personal,core,turns,plot,doors,gate,atGate,edgeSide,privateDoor,doorKey,walkLinks,homeSpots} from './story.mjs'
+import {parts,rooms,air,sheets,personal,core,turns,plot,doors,gate,atGate,edgeSide,privateDoor,doorKey,crossed,walkLinks,homeSpots} from './story.mjs'
 import roles from './roles.json' with {type:'json'}
 const pick=a=>a[Math.floor(Math.random()*a.length)],range=[0,1,2,3,4,5],names=roles.map(a=>a[0].split(' ')[0]),routes=['Gallery','Pantry'],cuts=['Notch','Hole']
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
@@ -104,7 +106,7 @@ export function whereabouts(p,age,i){
 }
 function whereaboutsIn(g,j){
  if(g.latches?.[j]?.open&&g.latches[j].until>Date.now())return -1
- if(g.social?.walk?.[j])return g.loc[j]
+ if(g.social?.walk?.[j])return g.social.walk[j].cross?-1:g.loc[j]
  if(!g.cue||human(g,j)||![1,3,5].includes(g.p))return g.loc[j]
  if(g.booked?.[j]?.until>Date.now())return g.booked[j].r
  return whereabouts(g.p,(Date.now()-g.cue)/1000,j).room
@@ -143,7 +145,7 @@ function finishAct(g){
 }
 function next(g){
  finishAct(g)
- g.perches={};g.holds=[];g.latches={};g.threshold={};g.noise=[]
+ g.portals={};g.perches={};g.holds=[];g.latches={};g.threshold={};g.noise=[]
 
  g.ready=[];g.p++;g.cue=Date.now();g.booked={};g.places={}
  let p=g.p
@@ -198,13 +200,41 @@ function next(g){
  }
  if(p===8){castVotes(g);g.end.ledger=(g.ledger||[]).sort((a,b)=>a[0]-b[0]||a[1]-b[1])}
 }
+// Solo only. Keep act-relative times, including in-flight conversations,
+// at their saved frame. Network games continue against the host clock.
+export function resumeHouse(g){
+ if(!g?.savedAt||!g.social||!g.cue)return
+ const delta=Date.now()-g.savedAt
+ const shift=(obj,...fields)=>{for(const k of fields)if(Number.isFinite(obj?.[k])&&obj[k]>0)obj[k]+=delta}
+ shift(g,'cue','savedAt')
+ for(const actor of g.social.people){
+  shift(actor.news,'when')
+  for(const record of [...Object.values(actor.lastAt),...Object.values(actor.audible||{})])shift(record,'time')
+  for(const pair of actor.pair){
+   shift(pair,'lastTime','meeting','refused')
+   for(const fact of pair.facts)shift(fact,'at')
+  }
+ }
+ for(const map of [g.latches,g.portals,g.booked,g.social.sessions,g.social.walk,g.social.calls]){
+  for(const obj of Object.values(map||{})){
+   if(map!==g.social.walk)shift(obj,'until','lockedUntil','askedUntil','openedAt')
+   shift(obj,'answerUntil')
+  }
+ }
+ shift(g.social.quiet,...Object.keys(g.social.quiet))
+ for(const e of g.noise||[])shift(e,0)
+}
 export function apply(g,key,a){
  const i=g.keys.indexOf(key),prev=g.p
  if(i<0||prev<0)return transact(g,key,a)
  const brain=company(g)
  brain.tick()
+ const pending=g.social.calls[i]
+ if(pending&&pending.phase===g.p&&['ready','move','ask','typed','meet','inviteTalk','pitch','threshold','object','take','challengePair'].includes(a.type)){
+  check(false,'Someone is waiting for your reply. You may remain silent.')
+ }
  if(a.p===prev&&[1,3,5].includes(prev))brain.visits(i,a)
- if(['respond','encounter','inviteTalk','challengePair','askAlibi','ally','confirm','tellDeath'].includes(a.type)){
+ if(['remind','respond','encounter','inviteTalk','challengePair','askAlibi','ally','confirm','tellDeath'].includes(a.type)){
   check(a.p===prev&&[1,3,4,5,6].includes(prev))
   brain.act(i,a)
  }else transact(g,key,a)
@@ -257,10 +287,19 @@ function transact(g,key,a,inside=false){
   const side=edgeSide(from,r),token=doorKey(from,r)
   g.latches??={};g.threshold??={};g.noise??=[]
   const latch=g.latches[i]??={}
+  const d=(g.portals??={})[token]??={}
+  if(d.lockedUntil<=time)d.locked=false
   const company=range.filter(z=>z!==i&&whereaboutsIn(g,z)===r)
   if(type==='move'){
    check(latch.open===token,'Open the door first.')
    g.latches[i]={};delete g.threshold[i]
+   const resident=latch.resident
+   ;(g.quietEntry??={})[i]=latch.quiet
+   if(latch.intrusion&&company.includes(resident)&&!human(g,resident)){
+    const f=g.social.people[resident].pair[i];f.resent++;f.trust-=.4
+    g.threshold[i]={act:'entry',actor:resident,text:exchanges.privacy[resident],r,time}
+   }
+   if(!d.held)d.open=false
    if(g.perches?.[from]===i)delete g.perches[from]
    g.loc[i]=r;g.places??={};g.places[i]=gate(r,from).slice(0,2)
    stamp(g,i,r,g.places[i],'arrival');return
@@ -268,16 +307,45 @@ function transact(g,key,a,inside=false){
   const xy=g.places?.[i]
   check(atGate(xy,from,r),'Approach the door first.')
   const act=a.act
-  check(['listen','peek','open','knock','wait'].includes(act))
+  check(['listen','peek','open','knock','wait','close','ajar','lock','force','unlock'].includes(act))
   const reply=g.threshold[i]={r,act,time}
-  const need=privateDoor(r)&&company.length>0&&latch.knocked!==token
+  const residents=company.filter(k=>!human(g,k)&&!g.social.walk[k]?.cross).sort((a,b)=>gap(a)-gap(b))
+  function gap(k){const [x,y]=g.places?.[k]||homeSpots[k],pt=gate(r,from);return Math.hypot(pt[0]-x,(pt[1]-y)*1.8)}
+  const need=privateDoor(r)&&company.length>0&&!(latch.knocked===token&&latch.askedUntil>time)
   if(act==='knock'){
-   latch.knocked=token;reply.answered=company.length>0;if(reply.answered)reply.actor=company[0]
+   latch.knocked=token;latch.askedUntil=time+20000;latch.invited=null;reply.answered=false
+   const z=residents.find(k=>gap(k)<1590&&!g.social.walk[k].to&&g.social.walk[k].until>(time-g.cue)/1000+1&&!Object.values(g.social.calls).some(c=>c.j===k))
+   if(z!=null){
+    const n=g.social.walk[z],f=g.social.people[z].pair[i]
+    const talk=g.social.talk.findLast(c=>!c.done&&c.r===r&&c.parts?.includes(z))
+    if(!(talk?.soft||f.resent>3||d.locked&&z!==d.owner)){
+     const busy=f.resent>=1.5||g.booked?.[z]?.until>time||talk
+     reply.actor=z;reply.answered=true;reply.text=exchanges[busy?'busy':'knock'][z]
+     if(!busy){
+      if(z!==3)latch.invited=z
+      n.until=Math.max(n.until,(time-g.cue)/1000+23)
+      if(z===2||z===5){n.answer=from;n.answerUntil=time+16000}
+      if(z!==3)d.locked=false
+     }
+    }
+   }
    g.noise=[...g.noise.slice(-8),[time,r,edgeSide(r,from),'knock']]
-  }else if(act==='open'){
-   if(need){reply.blocked=true;return}
-   latch.open=token;latch.until=time+90000
-  }else if(act==='wait'){delete latch.open;delete latch.until
+  }else if(act==='open'||act==='force'){
+   if(d.locked){reply.locked=true;return}
+   if(need&&act!=='force'){reply.blocked=true;return}
+   latch.intrusion=privateDoor(r)&&!company.includes(latch.invited)&&!d.open
+   latch.resident=residents[0]
+   latch.quiet=!!(d.open||d.ajar||d.until>time)
+   latch.open=token;latch.until=time+90000;d.open=true;d.ajar=false
+  }else if(act==='wait'){delete latch.open;delete latch.until;if(!d.held)d.open=false
+  }else if(act==='lock'||act==='unlock'||act==='close'||act==='ajar'){
+   check(!crossing()&&!crossed(from,r),'The doorway is in use.')
+   if(act==='lock'||act==='unlock'){
+    check(privateDoor(from)||d.owner===i,'The bolt is on the other side.')
+    d.locked=act==='lock';d.owner=i;d.lockedUntil=time+24000
+   }else check(!d.locked,'The door is bolted.')
+   d.open=d.held=false;d.ajar=act==='ajar'
+   function crossing(){return d.until>time||Object.values(g.latches).some(l=>l.open===token)}
   }else if(act==='peek'){
    // A narrow wedge across the central aisle. No list of occupants.
    const sideIn=edgeSide(r,from),[gx,gy,wall]=gate(r,from)
@@ -290,10 +358,11 @@ function transact(g,key,a,inside=false){
    })
    if(z!==undefined)reply.glance=[z,...(g.places?.[z]||homeSpots[z])]
   }else if(act==='listen'){
-   const pair=[[1,4],[2,5],[3,0]].find(([u,v])=>company.includes(u)&&company.includes(v)&&!human(g,u)&&!human(g,v))
-   const live=g.social?.talk.findLast(t=>!t.done&&t.r===r&&t.p===g.p&&company.includes(t.i)&&company.includes(t.j)&&(time-g.cue)/1000-t.at<11)
-   if(live){const first=(time-g.cue)/1000-live.at<5;reply.actor=first?live.i:live.j;reply.excerpt=(first?live.q:live.b).split(' ').slice(-5).join(' ')}
-   else if(pair&&g.p===1)reply.murmur=[pair[0]===1?4:pair[0],3]
+   const live=g.social.talk.findLast(t=>!t.done&&t.r===r&&t.p===g.p&&t.line&&company.includes(t.line.who))
+   if(live&&gap(live.line.who)<(live.soft?850:1250)){
+    reply.actor=live.line.who;reply.excerpt=(d.open||d.ajar)&&gap(reply.actor)<360?live.line.words:snatch(live.line.words)
+    reply.turn=live.id+'-'+live.line.start
+   }
    else if(company.length)reply.rustle=true
   }
   return
@@ -418,10 +487,15 @@ export function view(g,key){
  const echo=(g.noise||[]).filter(n=>n[1]===loc[i]&&Date.now()-n[0]<3800).at(-1)
  const inEarshot=range.find(j=>{
   if(human(g,j)||![1,3,5].includes(p)||!doors[loc[i]]?.includes(loc[j]))return false
-  if(g.social?.walk[j])return g.social.walk[j].to===loc[i]&&g.social.walk[j].until-(Date.now()-g.cue)/1000<4
+  if(g.social?.walk[j])return false
   const walk=whereabouts(p,(Date.now()-g.cue)/1000,j)
   return walk.left<4&&whereabouts(p,(Date.now()-g.cue)/1000+4,j).room===loc[i]
  })
  let seen=[...new Set([...g.seen[i],...Object.keys(g.pins)])]
- return {...state,perch:g.perches?.[loc[i]],social:company(g).project(i,near),assembly:[4,6,7,8].includes(p)?range.filter(j=>loc[j]===loc[i]&&loc[i]===1):[],tableSound:g.tableSound,hearing:g.hearing,things:accessibleProps(g,i,loc),examined:g.examined?.[i]||[],killer:i===g.k,room:g.loc[i],near,clock:Date.now(),cue:g.cue,route:loc.map((r,j)=>visibleSeat(j)?r:null),pass:!!g.pass?.[i],threshold:g.threshold?.[i],echo:echo|| (inEarshot!==undefined?[g.cue+Math.round((Date.now()-g.cue)/4000)*4000,loc[i],edgeSide(loc[i],loc[inEarshot]),'steps']:null),booked:Object.fromEntries(Object.entries(g.booked||{}).filter(([j])=>visibleSeat(+j))),places:Object.fromEntries([...near,i].filter(j=>g.places?.[j]).map(j=>[j,g.places[j]])),heard:g.heard[i],used:g.used[i],recovered:g.recover.includes(i),signed:g.signed.includes(i),twist:p>=4?g.twist:null,pins:g.pins,said:g.events.filter(e=>e.i===i),pitched:g.once.includes(i+'-pitch'+p),shown:g.shown.filter(x=>x.startsWith(i+':')),feed:g.feed.filter(x=>x.to===-1||x.from===i||x.to===i),docs:(end?[...core,...personal]:seen).map(x=>record(g,x)),ballot:g.votes[i],end}
+ const portals={}
+ for(const r of walkLinks(g.loc[i],g.pass?.[i])){
+  const d=g.portals?.[doorKey(g.loc[i],r)]
+  if(d)portals[r]={open:!!d.open||d.until>Date.now(),ajar:!!d.ajar,locked:!!d.locked&&d.lockedUntil>Date.now(),inside:d.owner===i}
+ }
+ return {...state,portals,perch:g.perches?.[loc[i]],social:company(g).project(i,near),assembly:[4,6,7,8].includes(p)?range.filter(j=>loc[j]===loc[i]&&loc[i]===1):[],tableSound:g.tableSound,hearing:g.hearing,things:accessibleProps(g,i,loc),examined:g.examined?.[i]||[],killer:i===g.k,room:g.loc[i],near,clock:Date.now(),cue:g.cue,route:loc.map((r,j)=>visibleSeat(j)?r:null),pass:!!g.pass?.[i],threshold:g.threshold?.[i],echo:echo|| (inEarshot!==undefined?[g.cue+Math.round((Date.now()-g.cue)/4000)*4000,loc[i],edgeSide(loc[i],loc[inEarshot]),'steps']:null),booked:Object.fromEntries(Object.entries(g.booked||{}).filter(([j])=>visibleSeat(+j))),places:Object.fromEntries([...near,i].filter(j=>g.places?.[j]).map(j=>[j,g.places[j]])),heard:g.heard[i],used:g.used[i],recovered:g.recover.includes(i),signed:g.signed.includes(i),twist:p>=4?g.twist:null,pins:g.pins,said:g.events.filter(e=>e.i===i),pitched:g.once.includes(i+'-pitch'+p),shown:g.shown.filter(x=>x.startsWith(i+':')),feed:g.feed.filter(x=>x.to===-1||x.from===i||x.to===i),docs:(end?[...core,...personal]:seen).map(x=>record(g,x)),ballot:g.votes[i],end}
 }

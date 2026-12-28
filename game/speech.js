@@ -180,7 +180,11 @@ const voiceDesk=(()=>{
   }
   function pause(){if(!node)return;pos=elapsed();node.onended=null;node.stop();node.disconnect();node=null}
   volume(space.level??1);resume()
-  return {pause,resume,volume,stop(){pause();stopped=true;pan.disconnect()},elapsed,get paused(){return !node},duration:buffer.duration/rate,
+  return {pause,resume,volume,locate(side,d,soft){
+   if(pan.pan)pan.pan.setTargetAtTime(side,ac.currentTime,.09)
+   dist.frequency.setTargetAtTime(Math.max(1540,(soft?7200:15500)-d*(soft?11:19)),ac.currentTime,.1)
+   gain.gain.setTargetAtTime((space.level??1)*Math.max(.14,1-d/800),ac.currentTime,.09)
+  },stop(){pause();stopped=true;pan.disconnect()},elapsed,get paused(){return !node},duration:buffer.duration/rate,
    sample:role=>deliveryLibrary.sample(take.clip,elapsed(),role),take}
  }
  async function clear(all=false){
