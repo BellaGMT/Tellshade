@@ -97,7 +97,7 @@
    }
    const take=waiting.shift()
    if(take.type==='piece'){
-    turn.partial=(turn.partial?turn.partial+' ':'')+take.text
+    turn.partial=take.caption||((turn.partial?turn.partial+' ':'')+take.text)
     if(turn.revealed)subtitle()
    }
    const strength=role.projection==='near'?.68:role.projection==='call'?1.1:1
@@ -122,7 +122,7 @@
    streamed=true;watchdog();waiting.push(take);advance()
   }
   watchdog()
-  voiceDesk.get(p,text,role.name,false,enqueue,voiceDesk.enabled).then(take=>{
+  voiceDesk.perform(p,text,role.name,enqueue,current).then(take=>{
    if(!current())return
    clearTimeout(timeout);done=true
    if(!streamed)waiting.push(take)

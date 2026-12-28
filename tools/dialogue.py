@@ -46,7 +46,9 @@ def encode(a):
 def main():
  ap=argparse.ArgumentParser()
  ap.add_argument('--promote',type=Path);ap.add_argument('--role');ap.add_argument('--jobs',type=int,default=2)
+ ap.add_argument('--append',action='store_true',help='Render only new lines, preserving all existing audio')
  args=ap.parse_args()
+ if args.append and args.promote:ap.error('Use a full role build to promote voices')
  cache.mkdir(exist_ok=True)
  release=json.loads(config.read_text())
  old=json.loads(index.read_text()) if index.exists() else {}
@@ -68,6 +70,11 @@ def main():
  linesfile=cache/'inputs.json'
  subprocess.run(['node','tools/script.mjs',str(draftfile),str(linesfile)],check=True)
  lines=json.loads(linesfile.read_text())
+ if args.append:
+  for i in selected:
+   assert old[str(i)]['profile']==release['cast'][i]
+   assert old[str(i)]['rows'].keys()<={x['text'] for x in lines if x['i']==i}
+  lines=[x for x in lines if x['text'] not in old[str(x['i'])]['rows']]
  jobs=[]
  for x in lines:
   if x['i'] not in selected:continue
@@ -85,6 +92,11 @@ def main():
     if k%10==0:print('Rendered',k+1,'of',len(jobs),flush=True)
  for i in selected:
   p=release['cast'][i];blocks=[];rows={};buf=bytearray()
+  names=[]
+  if args.append:
+   names=old[str(i)]['files'].copy()
+   rows=old[str(i)]['rows'].copy()
+   if not any(x['i']==i for x in lines):continue
   for x in lines:
    if x['i']!=i:continue
    directed=Path('directed',x['key']+'.wav')
@@ -95,10 +107,9 @@ def main():
    else:pcm=np.load(x['file'])
    data,n=encode(pcm)
    if len(buf)+len(data)>1800000:blocks.append(buf);buf=bytearray()
-   rows[x['text']]=[len(blocks),len(buf),len(data),n,x['key']]
+   rows[x['text']]=[len(names)+len(blocks),len(buf),len(data),n,x['key']]
    buf.extend(data)
   blocks.append(buf)
-  names=[]
   for b in blocks:
    file='dialogue-'+str(i)+'-'+sha(b)[:14]+'.bin';(root/file).write_bytes(b);names.append(file)
   old[str(i)]=dict(profile=p,files=names,rows=rows)
@@ -108,7 +119,7 @@ def main():
  if args.promote:config.write_text(json.dumps(release,ensure_ascii=False,indent=1)+'\n')
  for f in root.glob('dialogue-*.bin'):
   if not any(f.name in e['files'] for e in old.values()):f.unlink()
- if 0 in selected:
+ if 0 in selected and not args.append:
   import re,base64
   r=old['0']
   j,start,size,_,_=r['rows']['Funny. You heard the second bell. I only rang it once.']

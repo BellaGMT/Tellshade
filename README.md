@@ -4,7 +4,7 @@
 
 ## Play
 
-Install Node.js 24. The game, 1,369 spoken lines, 28 voice samples and dinner rehearsal need no npm installation. From the project root, run
+Install Node.js 24. The game, 2,119 dialogue recordings, 28 voice samples and dinner rehearsal need no npm installation. From the project root, run
 
 ```sh
 node serve.mjs

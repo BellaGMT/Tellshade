@@ -227,6 +227,7 @@ const world=(()=>{
    if(f)houseSound.say(focus,f.t)
   }
   if(i>=0&&!s.humans.includes(i)){
+   voiceDesk.prime(i)
    for(const name of ['answer','offer','hard','alibi'])voiceDesk.warm(i,plot[i][name])
    const hello=setting(i)?.greeting||plot[i].before
    spokenPortrait=screenplay.record(i,hello,'',{voice:i,kit:gear(i),tag:'meet-'+s.p+'-'+i+'-'+setting(i)?.visits})

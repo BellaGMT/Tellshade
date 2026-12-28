@@ -13,16 +13,40 @@ function writing(j,call){
  '<label for="ownLine">'+(call?'Your answer':'Speak to '+names[j])+'</label><div><input autocomplete="off" maxlength="260" id="ownLine" value="'+esc(written.get(draftKey())||'')+'" placeholder="'+(call?'Answer in your own words…':'Ask your own question…')+'">'+btn('writeLine',call?'Reply':'Ask','primary small')+'</div>'+
  (!call&&!s.humans.includes(j)&&[4,6].includes(s.p)?'<label><input id="tableLine" type="checkbox"> Say it before the table</label>':'')+'</div>'
 }
-D.addEventListener('input',ev=>{if(ev.target.id==='ownLine')written.set(draftKey(),ev.target.value)})
+let interviewTimer
+D.addEventListener('focusin',ev=>{
+ if(ev.target.id==='ownLine'&&guest>=0&&!s.humans.includes(guest))voiceDesk.prime(guest)
+})
+D.addEventListener('input',ev=>{
+ const box=ev.target
+ if(box.id!=='ownLine')return
+ const k=draftKey(),j=guest
+ written.set(k,box.value);clearTimeout(interviewTimer)
+ if(j<0||s.humans.includes(j)||ev.isComposing)return
+ voiceDesk.prime(j)
+ if(!local||callMode||box.value.trim().length<3)return
+ interviewTimer=setTimeout(()=>{
+  if(!box.isConnected||k!==draftKey()||loading||!local||M.open||D.hidden)return
+  // Rehearse solo text on a disposable snapshot without ticking the clock,
+  // making a request, mutating the investigation, or displaying the answer.
+  const draft=structuredClone(local)
+  try{
+   transact(draft,key,{type:'typed',p:s.p,j,text:box.value,public:el('tableLine')?.checked===true})
+   const reply=draft.feed.at(-1)
+   if(reply?.from===j)voiceDesk.anticipate(j,reply.t)
+  }catch{} // A moved guest or a changing scene can invalidate a prediction.
+ },140)
+})
 D.addEventListener('keydown',ev=>{if(ev.target.id==='ownLine'&&ev.key==='Enter'&&!ev.isComposing&&!ev.repeat){ev.preventDefault();doIt('writeLine')}})
 async function writeLine(){
+ clearTimeout(interviewTimer)
  const k=draftKey(),box=el('ownLine'),msg=box?.value?.trim(),j=guest,open=s.social?.call
  if(!msg||loading||j<0||director.active)return
  const isCall=callMode&&open?.j===j&&open.id===answering
  houseSound.stopSpeech()
  const human=s.humans.includes(j),pub=el('tableLine')?.checked===true
  const sent=await request(isCall?{type:'respond',n:open.id,text:msg}:{type:'typed',text:msg,j,public:pub})
- if(!sent)return
+ if(!sent||guest!==j||page!=='playing'||!el('ownLine')&&!isCall)return
  written.delete(k)
  if(isCall&&s.social?.call){faceQuestion();return}
  callMode=false
@@ -33,6 +57,11 @@ async function writeLine(){
  if(question){
   spokenPortrait=journal.entries().findLast(q=>q.sig==='f-'+line.uid)
   houseSound.say(j,question,.94)
+  // The addressee may quote the player's last statement on a follow-up.
+  // Warm only the first phrase in the already-loaded, memory-only worker.
+  if(voiceDesk.ready&&voiceDesk.enabled&&voiceDesk.locate(voiceDesk.cast[j],question)){
+   voiceDesk.anticipate(j,msg.slice(0,isCall?165:150),true)
+  }
  }
  if(human)toast('Delivered privately.')
  el('ownLine')?.focus?.({preventScroll:true})

@@ -1,6 +1,7 @@
  // An immutable byte-range index. Each MP3 is independently decodable.
  const registry=/*DIALOGUE*/
  const banks=new Map(),decoded=new Map(),reading=new Map(),queue=new Map()
+ const writes=new Map()
  const bankCache='tellshade-lines-v1'
  const roleOf=p=>release.cast.findIndex(c=>c.characterId===p.characterId)
  const wordsFor=(p,text)=>Object.entries(p.pronunciations||{}).reduce((s,[from,to])=>s.replaceAll(from,to),text)
@@ -13,14 +14,20 @@
   return {file:entry.files[part],offset,length,n,id:i+'-'+id}
  }
  function loadBank(file){
-  if(banks.has(file))return banks.get(file)
+  if(banks.has(file)){
+   const hit=banks.get(file);banks.delete(file);banks.set(file,hit);return hit
+  }
   const operation=(async()=>{
    let c
    if(!offline)try{c=await caches.open(bankCache);const r=await c.match(file);if(r)return await r.arrayBuffer()}catch{}
    const res=await fetch(file)
    if(!res.ok)throw Error('Missing recording bank')
    const bytes=await res.arrayBuffer()
-   if(c)await c.put(file,new Response(bytes)).catch(()=>{})
+   if(c){
+    // Playback never waits on a disk write. Explicit offline saves do.
+    const save=c.put(file,new Response(bytes)).catch(()=>{}).finally(()=>writes.delete(file))
+    writes.set(file,save)
+   }
    return bytes
   })()
   banks.set(file,operation)
@@ -65,6 +72,58 @@
   }
   next()
  }
+ // Segment only at actual dialogue boundaries. No filler, substituted
+ // voices or speculative words may reach the transport.
+ function phrasing(p,text){
+  if(locate(p,text))return [text]
+  const quote=/^(.{1,42}?[,.]) “(.+)”(.*)$/u.exec(text)
+  if(quote&&locate(p,quote[1]))return [quote[1],quote[2],quote[3].trim()].filter(Boolean)
+  const stop=text.search(/[.!?] /)
+  if(stop>0&&locate(p,text.slice(0,stop+1)))return [text.slice(0,stop+1),text.slice(stop+2)]
+  return [text]
+ }
+ // All foreground parts are selected from the committed reply. Pass its
+ // exact punctuation to the caption track, even for quoted private speech.
+ async function perform(p,text,emotion,emit,current){
+  const parts=phrasing(p,text)
+  if(parts.length===1||!enabled&&parts.some(part=>!locate(p,part)))
+   return get(p,text,emotion,false,emit,enabled)
+  let end=0
+  for(const part of parts){
+   if(!current())return
+   const take=await get(p,part,'conversation',false,null,enabled)
+   if(!current())return
+   end=text.indexOf(part,end)+part.length
+   emit({...take,type:'piece',text:part,caption:text.slice(0,end+(text[end]==='”'?1:0))})
+  }
+ }
+ let focused=-1
+ function prime(i){
+  const p=cast[i]
+  if(!p||!ac||!sound||offline||!enabled&&storeKV('voiceMode')==='subtitles')return
+  if(enabled&&!boot)install().catch(()=>{})
+  if(focused===i||navigator.connection?.saveData)return
+  focused=i
+  if(p.voiceId!==registry[i].profile.voiceId||p.speed!==registry[i].profile.speed)return
+  // Only fetch the person the player actually approached.
+  for(const file of registry[i].files)loadBank(file).catch(()=>{})
+  for(const t of ['You said,','You asked me,',takes[i][0]])warm(i,t)
+ }
+ // Drafts stay on device. The worker may cache a phrase but cannot play it.
+ function anticipate(i,text,recall=false){
+  const p=cast[i]
+  if(!text||!p||!sound||!ac||offline||!enabled&&storeKV('voiceMode')==='subtitles')return
+  const parts=recall?[text]:phrasing(p,text)
+  let next
+  for(const part of parts){
+   const meta=locate(p,part)
+   if(meta)readLine(meta,part).catch(()=>{})
+   else next??=part
+  }
+  if(!next||!enabled||!ready||pending||D.hidden)return
+  const emotion=parts.length>1||recall?'conversation':deliveryLibrary.get(i,text).name
+  worker.postMessage({type:'ahead',voice:p.voiceId,speed:spec(p,next,emotion).speed,text:wordsFor(p,next)})
+ }
  function prepareScene(state){
   if(!state||!ac||offline||!sound)return
   const {p,near=[],social}=state
@@ -86,13 +145,14 @@
  }
  async function cacheLines(progress){
   const files=Object.values(registry).flatMap(x=>x.files)
-  for(let i=0;i<files.length;i++){await loadBank(files[i]);progress(i+1,files.length)}
+  for(let i=0;i<files.length;i++){await loadBank(files[i]);await writes.get(files[i]);progress(i+1,files.length)}
   const c=await caches.open(bankCache)
   for(const k of await c.keys())if(!files.includes(k.url.split('/').pop()))await c.delete(k)
   for(const f of files)if(!await c.match(f))throw Error('Insufficient storage')
  }
  const sameProfile=(a,b)=>JSON.stringify({...a,locked:false})===JSON.stringify({...b,locked:false})
  function invalidate(i){
+  focused=-1
   cancel()
   if('caches' in window)caches.delete('tellshade-role-'+i).catch(()=>{})
   for(const k of memory.keys())if(k.includes('"'+cast[i].characterId+'"'))memory.delete(k)

@@ -27,7 +27,7 @@ console.log('opening',await run(()=>qa.houseSound.metrics))
 await run(()=>{qa.world.openCase('people',1);qa.houseSound.stopSpeech()})
 await run(async()=>{
  const ac=qa.ac
- const detector='class Onset extends AudioWorkletProcessor {process(inputs){const x=inputs[0]?.[0];if(!x)return true;for(let i=0;i<x.length;i++)if(Math.abs(x[i])>.003){this.port.postMessage(currentTime+i/sampleRate);return false}return true}} registerProcessor("onset",Onset)'
+ const detector='class Onset extends AudioWorkletProcessor {process(inputs){if(this.sent)return false;const x=inputs[0]?.[0];if(!x)return true;for(let i=0;i<x.length;i++)if(Math.abs(x[i])>.003){this.sent=true;this.port.postMessage(currentTime+i/sampleRate);return false}return true}} registerProcessor("onset",Onset)'
  await ac.audioWorklet.addModule(URL.createObjectURL(new Blob([detector],{type:'text/javascript'})))
  window.onsets=[]
  window.measureVoice=p=>{const n=new AudioWorkletNode(ac,'onset');p.connect(n);n.connect(ac.destination);n.port.onmessage=e=>onsets.push(e.data)}

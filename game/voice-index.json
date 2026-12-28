@@ -18,7 +18,9 @@
   "files": [
    "dialogue-0-c5a83f278954f7.bin",
    "dialogue-0-ac9d345e5fd102.bin",
-   "dialogue-0-e0e71d590b7f3e.bin"
+   "dialogue-0-e0e71d590b7f3e.bin",
+   "dialogue-0-96c4bcf1ee158e.bin",
+   "dialogue-0-d576a0d1f5f033.bin"
   ],
   "rows": {
    "There’s a seat here for someone called Conscience.": [
@@ -1623,6 +1625,881 @@
     12960,
     29921,
     "3398ece28c4831bf9d"
+   ],
+   "I saw you in the dining room. I can’t say how long you stayed.": [
+    3,
+    0,
+    32160,
+    75771,
+    "c342774c3e6b0703e6"
+   ],
+   "I can place them in the dining room. I can’t tell you where they went afterwards.": [
+    3,
+    32160,
+    39600,
+    93500,
+    "b062feaa743fcfa5bd"
+   ],
+   "I saw Vera in the dining room. That was a while ago.": [
+    3,
+    71760,
+    29520,
+    69694,
+    "cf2c796313fd0e9faf"
+   ],
+   "I saw Ada in the dining room. That was a while ago.": [
+    3,
+    101280,
+    29040,
+    68494,
+    "2e6a5a9d73fa197a41"
+   ],
+   "I saw Bram in the dining room. That was a while ago.": [
+    3,
+    130320,
+    29040,
+    68297,
+    "ff289af72d24e0d171"
+   ],
+   "I saw Luc in the dining room. That was a while ago.": [
+    3,
+    159360,
+    28080,
+    65873,
+    "dbe0cb5ca3719d287f"
+   ],
+   "I saw Nell in the dining room. That was a while ago.": [
+    3,
+    187440,
+    29040,
+    68094,
+    "66700a7701f99c0eb0"
+   ],
+   "I’m here in the gallery. Why do you ask?": [
+    3,
+    216480,
+    21360,
+    49577,
+    "71cb73193136f409b8"
+   ],
+   "I saw you in the gallery. I can’t say how long you stayed.": [
+    3,
+    237840,
+    30240,
+    71161,
+    "f31d6927c74d0289f7"
+   ],
+   "I can place them in the gallery. I can’t tell you where they went afterwards.": [
+    3,
+    268080,
+    36960,
+    87477,
+    "98f2c5783d89379bf5"
+   ],
+   "I saw Vera in the gallery. That was a while ago.": [
+    3,
+    305040,
+    27360,
+    64088,
+    "575b702be856a23c20"
+   ],
+   "I saw Ada in the gallery. That was a while ago.": [
+    3,
+    332400,
+    27840,
+    65491,
+    "2594d92f06e6fd2343"
+   ],
+   "I saw Bram in the gallery. That was a while ago.": [
+    3,
+    360240,
+    27600,
+    64699,
+    "1bdade25f60cb1312b"
+   ],
+   "I saw Luc in the gallery. That was a while ago.": [
+    3,
+    387840,
+    26400,
+    61683,
+    "296a54a86618661c31"
+   ],
+   "I saw Nell in the gallery. That was a while ago.": [
+    3,
+    414240,
+    26640,
+    62287,
+    "67344b0499c6dd80d6"
+   ],
+   "I’m here in the pantry. Why do you ask?": [
+    3,
+    440880,
+    21360,
+    49580,
+    "54b852e0ea1e923b68"
+   ],
+   "I saw you in the pantry. I can’t say how long you stayed.": [
+    3,
+    462240,
+    29520,
+    69414,
+    "f8470a778f08a4c9c4"
+   ],
+   "I can place them in the pantry. I can’t tell you where they went afterwards.": [
+    3,
+    491760,
+    37440,
+    88520,
+    "1bd07fadbd12d7e8f2"
+   ],
+   "I saw Vera in the pantry. That was a while ago.": [
+    3,
+    529200,
+    27120,
+    63496,
+    "1d2525f5d46ade36b3"
+   ],
+   "I saw Ada in the pantry. That was a while ago.": [
+    3,
+    556320,
+    27600,
+    64851,
+    "98eb67ba5bd2c298d8"
+   ],
+   "I saw Bram in the pantry. That was a while ago.": [
+    3,
+    583920,
+    27120,
+    63498,
+    "92692fc3bfa7512a73"
+   ],
+   "I saw Luc in the pantry. That was a while ago.": [
+    3,
+    611040,
+    25920,
+    60891,
+    "dfd9b4a5a27ea6dff5"
+   ],
+   "I saw Nell in the pantry. That was a while ago.": [
+    3,
+    636960,
+    26160,
+    61076,
+    "562a479c8da3d82fb3"
+   ],
+   "I’m here in the music room. Why do you ask?": [
+    3,
+    663120,
+    23040,
+    53810,
+    "364abe42ae402d9a84"
+   ],
+   "I saw you in the music room. I can’t say how long you stayed.": [
+    3,
+    686160,
+    32400,
+    76371,
+    "72c72e26e9d74f7347"
+   ],
+   "I can place them in the music room. I can’t tell you where they went afterwards.": [
+    3,
+    718560,
+    39360,
+    92750,
+    "a7bea18ba778ce651a"
+   ],
+   "I saw Vera in the music room. That was a while ago.": [
+    3,
+    757920,
+    30000,
+    70670,
+    "95c7e7d0542e26b424"
+   ],
+   "I saw Ada in the music room. That was a while ago.": [
+    3,
+    787920,
+    30000,
+    70292,
+    "575644eff33401e23f"
+   ],
+   "I saw Bram in the music room. That was a while ago.": [
+    3,
+    817920,
+    29280,
+    68875,
+    "0d44837ac39db0fddf"
+   ],
+   "I saw Luc in the music room. That was a while ago.": [
+    3,
+    847200,
+    28800,
+    67894,
+    "a92dcf82dc80b4b089"
+   ],
+   "I saw Nell in the music room. That was a while ago.": [
+    3,
+    876000,
+    28800,
+    67882,
+    "d03d3639437b9007b6"
+   ],
+   "I’m here in the office. Why do you ask?": [
+    3,
+    904800,
+    21360,
+    49983,
+    "29b0b4bbfed9ac5ce2"
+   ],
+   "I saw you in the office. I can’t say how long you stayed.": [
+    3,
+    926160,
+    30240,
+    71184,
+    "e861d3424d34bc4035"
+   ],
+   "I can place them in the office. I can’t tell you where they went afterwards.": [
+    3,
+    956400,
+    36720,
+    86417,
+    "8024c535a755d368df"
+   ],
+   "I saw Vera in the office. That was a while ago.": [
+    3,
+    993120,
+    27360,
+    64386,
+    "e2097825a908155260"
+   ],
+   "I saw Ada in the office. That was a while ago.": [
+    3,
+    1020480,
+    27360,
+    64073,
+    "38d2f7228f359d358d"
+   ],
+   "I saw Bram in the office. That was a while ago.": [
+    3,
+    1047840,
+    27360,
+    64343,
+    "45bb9a2bf327ab43b8"
+   ],
+   "I saw Luc in the office. That was a while ago.": [
+    3,
+    1075200,
+    26640,
+    62595,
+    "e0f01e79db57935760"
+   ],
+   "I saw Nell in the office. That was a while ago.": [
+    3,
+    1101840,
+    25920,
+    60784,
+    "0c83c562e1ae2c9fc7"
+   ],
+   "I saw you in the library. I can’t say how long you stayed.": [
+    3,
+    1127760,
+    30720,
+    72361,
+    "2726c43e399b92e024"
+   ],
+   "I can place them in the library. I can’t tell you where they went afterwards.": [
+    3,
+    1158480,
+    37440,
+    88613,
+    "cad9a352702953a367"
+   ],
+   "I saw Vera in the library. That was a while ago.": [
+    3,
+    1195920,
+    27840,
+    65089,
+    "2a337e562e4a2ad774"
+   ],
+   "I saw Ada in the library. That was a while ago.": [
+    3,
+    1223760,
+    27600,
+    64906,
+    "7e54960d95fd55c2db"
+   ],
+   "I saw Bram in the library. That was a while ago.": [
+    3,
+    1251360,
+    28080,
+    65668,
+    "44aa05388e1e84ebbf"
+   ],
+   "I saw Luc in the library. That was a while ago.": [
+    3,
+    1279440,
+    26640,
+    62283,
+    "f66bc2c7ac83b93769"
+   ],
+   "I saw Nell in the library. That was a while ago.": [
+    3,
+    1306080,
+    26880,
+    62877,
+    "b1b0cc7c8e118ffed9"
+   ],
+   "I’m here in the west landing. Why do you ask?": [
+    3,
+    1332960,
+    24240,
+    56653,
+    "f9daf4f4939e710c71"
+   ],
+   "I saw you in the west landing. I can’t say how long you stayed.": [
+    3,
+    1357200,
+    33120,
+    78170,
+    "984e4d690abaf81ae8"
+   ],
+   "I can place them in the west landing. I can’t tell you where they went afterwards.": [
+    3,
+    1390320,
+    39840,
+    94443,
+    "f119286ea6a7139d39"
+   ],
+   "I saw Vera in the west landing. That was a while ago.": [
+    3,
+    1430160,
+    30960,
+    72677,
+    "64d6a2811eed82cf13"
+   ],
+   "I saw Ada in the west landing. That was a while ago.": [
+    3,
+    1461120,
+    30720,
+    72485,
+    "a1da53eef68289a90e"
+   ],
+   "I saw Bram in the west landing. That was a while ago.": [
+    3,
+    1491840,
+    30480,
+    71665,
+    "ae0ab35ce63b85fc4f"
+   ],
+   "I saw Luc in the west landing. That was a while ago.": [
+    3,
+    1522320,
+    29520,
+    69242,
+    "f1cbdfaa3d885c8a77"
+   ],
+   "I saw Nell in the west landing. That was a while ago.": [
+    3,
+    1551840,
+    30240,
+    71064,
+    "bcbb215e8d23f03603"
+   ],
+   "I’m here in the winter garden. Why do you ask?": [
+    3,
+    1582080,
+    24240,
+    56787,
+    "e71680a8c1002c4f31"
+   ],
+   "I saw you in the winter garden. I can’t say how long you stayed.": [
+    3,
+    1606320,
+    33600,
+    79077,
+    "96e0c36e98da6b01d2"
+   ],
+   "I can place them in the winter garden. I can’t tell you where they went afterwards.": [
+    3,
+    1639920,
+    40800,
+    96413,
+    "d70414d14894449d44"
+   ],
+   "I saw Vera in the winter garden. That was a while ago.": [
+    3,
+    1680720,
+    31200,
+    73179,
+    "970b6fd11c42cd79c7"
+   ],
+   "I saw Ada in the winter garden. That was a while ago.": [
+    3,
+    1711920,
+    30960,
+    72806,
+    "c83733619bebff07fa"
+   ],
+   "I saw Bram in the winter garden. That was a while ago.": [
+    3,
+    1742880,
+    30240,
+    71284,
+    "dc9dbc7e4f47d20c84"
+   ],
+   "I saw Luc in the winter garden. That was a while ago.": [
+    4,
+    0,
+    29520,
+    69476,
+    "4e7e34886a16e42c35"
+   ],
+   "I saw Nell in the winter garden. That was a while ago.": [
+    4,
+    29520,
+    30000,
+    70468,
+    "d0cc97ea7fc3e22178"
+   ],
+   "I’m here in the east landing. Why do you ask?": [
+    4,
+    59520,
+    24480,
+    57478,
+    "68841fab81416ace98"
+   ],
+   "I saw you in the east landing. I can’t say how long you stayed.": [
+    4,
+    84000,
+    33840,
+    79597,
+    "06f8896da8b46919e6"
+   ],
+   "I can place them in the east landing. I can’t tell you where they went afterwards.": [
+    4,
+    117840,
+    41280,
+    97444,
+    "adb875998225982c5f"
+   ],
+   "I saw Vera in the east landing. That was a while ago.": [
+    4,
+    159120,
+    30720,
+    72081,
+    "ecdf4aff421e454c80"
+   ],
+   "I saw Ada in the east landing. That was a while ago.": [
+    4,
+    189840,
+    30720,
+    72445,
+    "0a7c184bc0c234b3c0"
+   ],
+   "I saw Bram in the east landing. That was a while ago.": [
+    4,
+    220560,
+    30240,
+    71068,
+    "c494d2e98c0c45be41"
+   ],
+   "I saw Luc in the east landing. That was a while ago.": [
+    4,
+    250800,
+    29520,
+    69266,
+    "45f85df5cf6051f0d2"
+   ],
+   "I saw Nell in the east landing. That was a while ago.": [
+    4,
+    280320,
+    30240,
+    71030,
+    "cf42a9a2e245811909"
+   ],
+   "Vera confirms it.": [
+    4,
+    310560,
+    12480,
+    28558,
+    "8f4dfceaaf2c163e47"
+   ],
+   "Vera says you weren’t together.": [
+    4,
+    323040,
+    14400,
+    33183,
+    "2472fcfc2f1e30e2f6"
+   ],
+   "Vera can’t confirm that.": [
+    4,
+    337440,
+    14640,
+    33545,
+    "9bd0083ae3951e644f"
+   ],
+   "Vera told me,": [
+    4,
+    352080,
+    9840,
+    22097,
+    "627a157f485469c737"
+   ],
+   "Ask Vera about this.": [
+    4,
+    361920,
+    12240,
+    28077,
+    "a91756ecf98386b87b"
+   ],
+   "Ada confirms it.": [
+    4,
+    374160,
+    11520,
+    26205,
+    "9f21a1fdd264889127"
+   ],
+   "Ada says you weren’t together.": [
+    4,
+    385680,
+    14640,
+    33601,
+    "6374e85d8a0d51e0d9"
+   ],
+   "Ada can’t confirm that.": [
+    4,
+    400320,
+    14160,
+    32571,
+    "db5d377542444bb799"
+   ],
+   "Ada told me,": [
+    4,
+    414480,
+    9360,
+    20886,
+    "e233385faca7e5fd2f"
+   ],
+   "Ask Ada about this.": [
+    4,
+    423840,
+    11760,
+    27010,
+    "ba7eb8f75e14a92e6f"
+   ],
+   "Bram confirms it.": [
+    4,
+    435600,
+    11520,
+    26178,
+    "dccb0b0dad84c72520"
+   ],
+   "Bram says you weren’t together.": [
+    4,
+    447120,
+    14160,
+    32321,
+    "baef8518db528164df"
+   ],
+   "Bram can’t confirm that.": [
+    4,
+    461280,
+    13440,
+    31091,
+    "671ac35855521d1a44"
+   ],
+   "Bram told me,": [
+    4,
+    474720,
+    9120,
+    20597,
+    "86daedd7f707e72c4b"
+   ],
+   "Ask Bram about this.": [
+    4,
+    483840,
+    12240,
+    27813,
+    "0e3f2bd3481d84d26c"
+   ],
+   "Luc confirms it.": [
+    4,
+    496080,
+    11040,
+    25289,
+    "d4af4f1689df3f655b"
+   ],
+   "Luc says you weren’t together.": [
+    4,
+    507120,
+    13920,
+    31756,
+    "3338e68ec6cf6e61c0"
+   ],
+   "Luc can’t confirm that.": [
+    4,
+    521040,
+    13200,
+    30202,
+    "dcc32c632ad5dbf94d"
+   ],
+   "Luc told me,": [
+    4,
+    534240,
+    9360,
+    21176,
+    "fdc67eb767866507d7"
+   ],
+   "Ask Luc about this.": [
+    4,
+    543600,
+    11760,
+    26704,
+    "2e52e4256ac9584b7a"
+   ],
+   "Nell confirms it.": [
+    4,
+    555360,
+    11280,
+    25689,
+    "b24dbb96534036ede3"
+   ],
+   "Nell says you weren’t together.": [
+    4,
+    566640,
+    13440,
+    31012,
+    "e07d606637efc028ce"
+   ],
+   "Nell can’t confirm that.": [
+    4,
+    580080,
+    13680,
+    31367,
+    "cae9ad7dd09492288d"
+   ],
+   "Nell told me,": [
+    4,
+    593760,
+    9120,
+    20344,
+    "9a3f09d310a7b77f97"
+   ],
+   "Ask Nell about this.": [
+    4,
+    602880,
+    11520,
+    26281,
+    "e86fc95ee3b9a9b9b0"
+   ],
+   "You asked me,": [
+    4,
+    614400,
+    8400,
+    18759,
+    "69377af043ae9f9573"
+   ],
+   "You said,": [
+    4,
+    622800,
+    6480,
+    14265,
+    "90f331c42b987a622a"
+   ],
+   "You heard me.": [
+    4,
+    629280,
+    7920,
+    17286,
+    "e1245488f7ddee50af"
+   ],
+   "Last time you said,": [
+    4,
+    637200,
+    11040,
+    25028,
+    "1e672ffb442fd9247f"
+   ],
+   "Is that still your account?": [
+    4,
+    648240,
+    12720,
+    29210,
+    "b1578896453ca88591"
+   ],
+   "That changes things.": [
+    4,
+    660960,
+    11280,
+    25636,
+    "7edd5924fd3ff86cea"
+   ],
+   "I saw you open the private drawer.": [
+    4,
+    672240,
+    17520,
+    40808,
+    "44436aff428d1abd84"
+   ],
+   "I saw you tear up a paper.": [
+    4,
+    689760,
+    14400,
+    33323,
+    "0c613ef3dedd04c4fc"
+   ],
+   "You slipped something into your pocket.": [
+    4,
+    704160,
+    16800,
+    39019,
+    "4586fb862d4e347fee"
+   ],
+   "You stopped to listen at the door.": [
+    4,
+    720960,
+    15840,
+    36677,
+    "1bd193e5e70cf96ad7"
+   ],
+   "I saw you move the glass.": [
+    4,
+    736800,
+    13200,
+    30510,
+    "d8bb67546aa80c4642"
+   ],
+   "We’ve crossed paths twice now.": [
+    4,
+    750000,
+    14880,
+    34448,
+    "2e2978f4a11b71ed31"
+   ],
+   "I saw you near the desk.": [
+    4,
+    764880,
+    12480,
+    28584,
+    "8b451a8ce01c57c1da"
+   ],
+   "I saw the watch in your hand.": [
+    4,
+    777360,
+    14640,
+    33843,
+    "674facd72533c43e83"
+   ],
+   "You two have spoken more than once.": [
+    4,
+    792000,
+    17040,
+    39676,
+    "14366d4ebf0d220b28"
+   ],
+   "We’ve been over this 3 times. Give me a moment.": [
+    4,
+    809040,
+    26640,
+    62406,
+    "983590116c1cf3ac9a"
+   ],
+   "That’s 4 times you’ve asked. I’m done with that subject.": [
+    4,
+    835680,
+    30240,
+    70999,
+    "e5b2073662355eee3b"
+   ],
+   "We’ve been over this 4 times. Give me a moment.": [
+    4,
+    865920,
+    26400,
+    61806,
+    "5f984d4224716e69fd"
+   ],
+   "That’s 5 times you’ve asked. I’m done with that subject.": [
+    4,
+    892320,
+    30960,
+    72756,
+    "07050e28b9cc244d4f"
+   ],
+   "We’ve been over this 5 times. Give me a moment.": [
+    4,
+    923280,
+    26400,
+    61962,
+    "eeed3ee4682537f7d8"
+   ],
+   "That’s 6 times you’ve asked. I’m done with that subject.": [
+    4,
+    949680,
+    30240,
+    71017,
+    "5c5fb6f1bcd0543d74"
+   ],
+   "We’ve been over this 6 times. Give me a moment.": [
+    4,
+    979920,
+    26400,
+    62048,
+    "f0881e4b6d2805aca8"
+   ],
+   "That’s 7 times you’ve asked. I’m done with that subject.": [
+    4,
+    1006320,
+    31200,
+    73334,
+    "b743346d9075b5c8a1"
+   ],
+   "We’ve been over this 7 times. Give me a moment.": [
+    4,
+    1037520,
+    27360,
+    64457,
+    "ffe2c190e715e650a0"
+   ],
+   "That’s 8 times you’ve asked. I’m done with that subject.": [
+    4,
+    1064880,
+    29760,
+    69794,
+    "d40e877dee582e2b04"
+   ],
+   "We’ve been over this 8 times. Give me a moment.": [
+    4,
+    1094640,
+    27120,
+    63425,
+    "ed757e0290e43382e6"
+   ],
+   "That’s 9 times you’ve asked. I’m done with that subject.": [
+    4,
+    1121760,
+    31200,
+    73334,
+    "ad5639e822871fb9fd"
+   ],
+   "We’ve been over this 9 times. Give me a moment.": [
+    4,
+    1152960,
+    27600,
+    64947,
+    "9ddceaf2b3c2ec4762"
+   ],
+   "That’s 10 times you’ve asked. I’m done with that subject.": [
+    4,
+    1180560,
+    30720,
+    72150,
+    "42a0f88ac7c08ae33b"
+   ],
+   "We’ve been over this 10 times. Give me a moment.": [
+    4,
+    1211280,
+    27360,
+    64399,
+    "8518ec4a48ee56e9d2"
    ]
   }
  },
@@ -1645,7 +2522,9 @@
   "files": [
    "dialogue-1-925f8dd1b79cd7.bin",
    "dialogue-1-e0398eb26c822c.bin",
-   "dialogue-1-a55040e9c3129f.bin"
+   "dialogue-1-a55040e9c3129f.bin",
+   "dialogue-1-db659dd7f8bff2.bin",
+   "dialogue-1-a4ca059c8550e1.bin"
   ],
   "rows": {
    "Do come in. We were just discussing discretion.": [
@@ -3229,6 +4108,881 @@
     16080,
     37185,
     "52d163975d24b35b00"
+   ],
+   "I saw you in the dining room. I can’t say how long you stayed.": [
+    3,
+    0,
+    33840,
+    79708,
+    "9d305cffa431cb2bbe"
+   ],
+   "I can place them in the dining room. I can’t tell you where they went afterwards.": [
+    3,
+    33840,
+    41760,
+    99062,
+    "d50390abbec0468d2c"
+   ],
+   "I saw Inez in the dining room. That was a while ago.": [
+    3,
+    75600,
+    32880,
+    77300,
+    "1d516615f75f31f112"
+   ],
+   "I saw Ada in the dining room. That was a while ago.": [
+    3,
+    108480,
+    32880,
+    77509,
+    "69b7b23a4630e116fd"
+   ],
+   "I saw Bram in the dining room. That was a while ago.": [
+    3,
+    141360,
+    31440,
+    74148,
+    "d14cd9003424dc3544"
+   ],
+   "I saw Luc in the dining room. That was a while ago.": [
+    3,
+    172800,
+    31440,
+    74200,
+    "ab57161386a7ab9220"
+   ],
+   "I saw Nell in the dining room. That was a while ago.": [
+    3,
+    204240,
+    31440,
+    73893,
+    "83fd949fd07c76f7ad"
+   ],
+   "I’m here in the gallery. Why do you ask?": [
+    3,
+    235680,
+    21840,
+    51070,
+    "cd5d56efa2cdb05094"
+   ],
+   "I saw you in the gallery. I can’t say how long you stayed.": [
+    3,
+    257520,
+    31680,
+    74441,
+    "68eafb65d5c3a027bd"
+   ],
+   "I can place them in the gallery. I can’t tell you where they went afterwards.": [
+    3,
+    289200,
+    39360,
+    92836,
+    "95b9b3c05b8ba86c42"
+   ],
+   "I saw Inez in the gallery. That was a while ago.": [
+    3,
+    328560,
+    29760,
+    70126,
+    "0b359b2b4f28d5156a"
+   ],
+   "I saw Ada in the gallery. That was a while ago.": [
+    3,
+    358320,
+    30000,
+    70598,
+    "722cc000993b54e1c8"
+   ],
+   "I saw Bram in the gallery. That was a while ago.": [
+    3,
+    388320,
+    28800,
+    67604,
+    "a4c50eba3b414b481d"
+   ],
+   "I saw Luc in the gallery. That was a while ago.": [
+    3,
+    417120,
+    28320,
+    66677,
+    "a88a812cc16787a576"
+   ],
+   "I saw Nell in the gallery. That was a while ago.": [
+    3,
+    445440,
+    28560,
+    67309,
+    "06622453eb40d94e6d"
+   ],
+   "I’m here in the pantry. Why do you ask?": [
+    3,
+    474000,
+    21840,
+    51085,
+    "461754c7bccb1de36a"
+   ],
+   "I saw you in the pantry. I can’t say how long you stayed.": [
+    3,
+    495840,
+    32400,
+    76196,
+    "4e2ecf37d9c0352700"
+   ],
+   "I can place them in the pantry. I can’t tell you where they went afterwards.": [
+    3,
+    528240,
+    38880,
+    91728,
+    "3e050f3bb7ff359070"
+   ],
+   "I saw Inez in the pantry. That was a while ago.": [
+    3,
+    567120,
+    29760,
+    70183,
+    "bc20981df090666dc8"
+   ],
+   "I saw Ada in the pantry. That was a while ago.": [
+    3,
+    596880,
+    30000,
+    70299,
+    "31c2a546696e9162a3"
+   ],
+   "I saw Bram in the pantry. That was a while ago.": [
+    3,
+    626880,
+    28800,
+    67878,
+    "739acf10ab83e4f716"
+   ],
+   "I saw Luc in the pantry. That was a while ago.": [
+    3,
+    655680,
+    28320,
+    66401,
+    "0ae3f450ac022305d0"
+   ],
+   "I saw Nell in the pantry. That was a while ago.": [
+    3,
+    684000,
+    28560,
+    67001,
+    "b93d461ec265c79900"
+   ],
+   "I’m here in the music room. Why do you ask?": [
+    3,
+    712560,
+    24720,
+    57724,
+    "109eac01aa28ab0977"
+   ],
+   "I saw you in the music room. I can’t say how long you stayed.": [
+    3,
+    737280,
+    33840,
+    79681,
+    "7c8df1639ddfc8b648"
+   ],
+   "I can place them in the music room. I can’t tell you where they went afterwards.": [
+    3,
+    771120,
+    41520,
+    98410,
+    "a18af3c12268d3651a"
+   ],
+   "I saw Inez in the music room. That was a while ago.": [
+    3,
+    812640,
+    32640,
+    76712,
+    "ec192cc7902e2d7f6e"
+   ],
+   "I saw Ada in the music room. That was a while ago.": [
+    3,
+    845280,
+    32160,
+    75706,
+    "7ca8a17d7b6c4c4181"
+   ],
+   "I saw Bram in the music room. That was a while ago.": [
+    3,
+    877440,
+    31200,
+    73543,
+    "2396736f7865ae0650"
+   ],
+   "I saw Luc in the music room. That was a while ago.": [
+    3,
+    908640,
+    31200,
+    73283,
+    "d5aecc8ff1203cc30e"
+   ],
+   "I saw Nell in the music room. That was a while ago.": [
+    3,
+    939840,
+    30720,
+    72401,
+    "13bdcd11cff99df30a"
+   ],
+   "I’m here in the office. Why do you ask?": [
+    3,
+    970560,
+    21840,
+    50905,
+    "1780cfb613641d891c"
+   ],
+   "I saw you in the office. I can’t say how long you stayed.": [
+    3,
+    992400,
+    31680,
+    74836,
+    "6489ec11e02fafde3b"
+   ],
+   "I can place them in the office. I can’t tell you where they went afterwards.": [
+    3,
+    1024080,
+    39120,
+    92238,
+    "4817514d8aad524080"
+   ],
+   "I saw Inez in the office. That was a while ago.": [
+    3,
+    1063200,
+    29760,
+    70266,
+    "40afe561e297cea13e"
+   ],
+   "I saw Ada in the office. That was a while ago.": [
+    3,
+    1092960,
+    30240,
+    70882,
+    "95b9d0aafda7304ed0"
+   ],
+   "I saw Bram in the office. That was a while ago.": [
+    3,
+    1123200,
+    28560,
+    66930,
+    "6f413640638f8a594b"
+   ],
+   "I saw Luc in the office. That was a while ago.": [
+    3,
+    1151760,
+    28800,
+    67583,
+    "00dc32f224666fb780"
+   ],
+   "I saw Nell in the office. That was a while ago.": [
+    3,
+    1180560,
+    29040,
+    68222,
+    "0de909d7cb12aca1fa"
+   ],
+   "I saw you in the library. I can’t say how long you stayed.": [
+    3,
+    1209600,
+    32640,
+    76696,
+    "df9278ddcb04118ee8"
+   ],
+   "I can place them in the library. I can’t tell you where they went afterwards.": [
+    3,
+    1242240,
+    40560,
+    96120,
+    "58ab01077682919300"
+   ],
+   "I saw Inez in the library. That was a while ago.": [
+    3,
+    1282800,
+    30720,
+    72433,
+    "166fbca5fc4c428ec9"
+   ],
+   "I saw Ada in the library. That was a while ago.": [
+    3,
+    1313520,
+    30960,
+    73124,
+    "074641b1b5a85d9996"
+   ],
+   "I saw Bram in the library. That was a while ago.": [
+    3,
+    1344480,
+    29280,
+    68803,
+    "ec1e4d81191a8b354e"
+   ],
+   "I saw Luc in the library. That was a while ago.": [
+    3,
+    1373760,
+    29520,
+    69404,
+    "2cca2aa5b190f321d0"
+   ],
+   "I saw Nell in the library. That was a while ago.": [
+    3,
+    1403280,
+    29760,
+    70046,
+    "6987912fccfc11801b"
+   ],
+   "I’m here in the west landing. Why do you ask?": [
+    3,
+    1433040,
+    25440,
+    59856,
+    "8efb9628009a885afe"
+   ],
+   "I saw you in the west landing. I can’t say how long you stayed.": [
+    3,
+    1458480,
+    34080,
+    80455,
+    "5ba0e7bd3968f1f31b"
+   ],
+   "I can place them in the west landing. I can’t tell you where they went afterwards.": [
+    3,
+    1492560,
+    42720,
+    101075,
+    "5ee2842dd67fa89379"
+   ],
+   "I saw Inez in the west landing. That was a while ago.": [
+    3,
+    1535280,
+    32640,
+    77139,
+    "96771171ed65cf9d31"
+   ],
+   "I saw Ada in the west landing. That was a while ago.": [
+    3,
+    1567920,
+    32640,
+    76701,
+    "a6ada76b1ffcd6ed5c"
+   ],
+   "I saw Bram in the west landing. That was a while ago.": [
+    3,
+    1600560,
+    32640,
+    76874,
+    "30be333eb7983a9e28"
+   ],
+   "I saw Luc in the west landing. That was a while ago.": [
+    3,
+    1633200,
+    31440,
+    74214,
+    "b05567138283db1b21"
+   ],
+   "I saw Nell in the west landing. That was a while ago.": [
+    3,
+    1664640,
+    31680,
+    74798,
+    "230d9f18944404ea1f"
+   ],
+   "I’m here in the winter garden. Why do you ask?": [
+    3,
+    1696320,
+    25440,
+    59882,
+    "f05603cede18df2c56"
+   ],
+   "I saw you in the winter garden. I can’t say how long you stayed.": [
+    3,
+    1721760,
+    35760,
+    84372,
+    "ddfbf00c11609622a8"
+   ],
+   "I can place them in the winter garden. I can’t tell you where they went afterwards.": [
+    4,
+    0,
+    42960,
+    101718,
+    "d555c28e1b66878f33"
+   ],
+   "I saw Inez in the winter garden. That was a while ago.": [
+    4,
+    42960,
+    33120,
+    77903,
+    "7de909d8aebb08182a"
+   ],
+   "I saw Ada in the winter garden. That was a while ago.": [
+    4,
+    76080,
+    33120,
+    78055,
+    "4996f83d8fbd51eaeb"
+   ],
+   "I saw Bram in the winter garden. That was a while ago.": [
+    4,
+    109200,
+    32400,
+    76281,
+    "7ba9892e2d865c252f"
+   ],
+   "I saw Luc in the winter garden. That was a while ago.": [
+    4,
+    141600,
+    31920,
+    75071,
+    "90c5ed054ff135603c"
+   ],
+   "I saw Nell in the winter garden. That was a while ago.": [
+    4,
+    173520,
+    32640,
+    76645,
+    "5e3318c1c6a73f27c4"
+   ],
+   "I’m here in the east landing. Why do you ask?": [
+    4,
+    206160,
+    25680,
+    60477,
+    "5c866f2814c567f15c"
+   ],
+   "I saw you in the east landing. I can’t say how long you stayed.": [
+    4,
+    231840,
+    35280,
+    83300,
+    "2a385abf25f932e004"
+   ],
+   "I can place them in the east landing. I can’t tell you where they went afterwards.": [
+    4,
+    267120,
+    43920,
+    103977,
+    "29bc6a11643ca31171"
+   ],
+   "I saw Inez in the east landing. That was a while ago.": [
+    4,
+    311040,
+    34080,
+    80302,
+    "0d8e20961966604c6f"
+   ],
+   "I saw Ada in the east landing. That was a while ago.": [
+    4,
+    345120,
+    33360,
+    78387,
+    "077650b4531e16ac2b"
+   ],
+   "I saw Bram in the east landing. That was a while ago.": [
+    4,
+    378480,
+    33360,
+    78343,
+    "501ee364636cdb23e3"
+   ],
+   "I saw Luc in the east landing. That was a while ago.": [
+    4,
+    411840,
+    32400,
+    76271,
+    "cf59ee86a580c37b81"
+   ],
+   "I saw Nell in the east landing. That was a while ago.": [
+    4,
+    444240,
+    32160,
+    75684,
+    "aeeb4bf0f9ce5e86de"
+   ],
+   "Inez confirms it.": [
+    4,
+    476400,
+    14640,
+    33960,
+    "ef6261f213fe5e5270"
+   ],
+   "Inez says you weren’t together.": [
+    4,
+    491040,
+    16800,
+    38706,
+    "eafea179ed2acdb33b"
+   ],
+   "Inez can’t confirm that.": [
+    4,
+    507840,
+    16800,
+    38714,
+    "9f506ffb8dae12505b"
+   ],
+   "Inez told me,": [
+    4,
+    524640,
+    12240,
+    27664,
+    "7accbbc7238f4f7698"
+   ],
+   "Ask Inez about this.": [
+    4,
+    536880,
+    15600,
+    35783,
+    "f1e1866d0e66d78ca7"
+   ],
+   "Ada confirms it.": [
+    4,
+    552480,
+    14400,
+    33041,
+    "4a5c739dd40dbf7c07"
+   ],
+   "Ada says you weren’t together.": [
+    4,
+    566880,
+    16320,
+    37622,
+    "8a952a23d280e18cd7"
+   ],
+   "Ada can’t confirm that.": [
+    4,
+    583200,
+    16320,
+    37975,
+    "bec350e7b6679b9a6e"
+   ],
+   "Ada told me,": [
+    4,
+    599520,
+    11760,
+    26725,
+    "d336d578408b68d5d9"
+   ],
+   "Ask Ada about this.": [
+    4,
+    611280,
+    15840,
+    36402,
+    "5ef4997b136d8a4b8c"
+   ],
+   "Bram confirms it.": [
+    4,
+    627120,
+    14160,
+    32403,
+    "2c14c7eed9312c699b"
+   ],
+   "Bram says you weren’t together.": [
+    4,
+    641280,
+    16560,
+    38406,
+    "9b63ed23392c043f15"
+   ],
+   "Bram can’t confirm that.": [
+    4,
+    657840,
+    17280,
+    40148,
+    "32f90caed94fea0bea"
+   ],
+   "Bram told me,": [
+    4,
+    675120,
+    11760,
+    27014,
+    "acb56b66318173e9a1"
+   ],
+   "Ask Bram about this.": [
+    4,
+    686880,
+    15600,
+    35791,
+    "ee6c56fd9130d95930"
+   ],
+   "Luc confirms it.": [
+    4,
+    702480,
+    14160,
+    32476,
+    "0104942e6277596417"
+   ],
+   "Luc says you weren’t together.": [
+    4,
+    716640,
+    16320,
+    37445,
+    "92f1cdce491f9b502d"
+   ],
+   "Luc can’t confirm that.": [
+    4,
+    732960,
+    16800,
+    39072,
+    "b8465b452186809ec2"
+   ],
+   "Luc told me,": [
+    4,
+    749760,
+    11280,
+    25763,
+    "e67881cf13795bef61"
+   ],
+   "Ask Luc about this.": [
+    4,
+    761040,
+    14880,
+    34290,
+    "ec9e700c4a1bdb0b11"
+   ],
+   "Nell confirms it.": [
+    4,
+    775920,
+    13920,
+    31802,
+    "c51206fb0747ac282c"
+   ],
+   "Nell says you weren’t together.": [
+    4,
+    789840,
+    16080,
+    37434,
+    "2e9a2b38b9acd93cd5"
+   ],
+   "Nell can’t confirm that.": [
+    4,
+    805920,
+    16320,
+    37676,
+    "71924d066615cf4ba1"
+   ],
+   "Nell told me,": [
+    4,
+    822240,
+    11520,
+    25971,
+    "590ad09c88fb3737bd"
+   ],
+   "Ask Nell about this.": [
+    4,
+    833760,
+    15120,
+    34839,
+    "8f72fcbb791f8f3c74"
+   ],
+   "You asked me,": [
+    4,
+    848880,
+    10800,
+    24652,
+    "306a49c8e66ffbb5d7"
+   ],
+   "You said,": [
+    4,
+    859680,
+    10320,
+    23316,
+    "f338cc073ed7404500"
+   ],
+   "You heard me.": [
+    4,
+    870000,
+    10080,
+    22788,
+    "5b2f5ae6c6257c9b2d"
+   ],
+   "Last time you said,": [
+    4,
+    880080,
+    13200,
+    30454,
+    "73468237597aebdb21"
+   ],
+   "Is that still your account?": [
+    4,
+    893280,
+    16080,
+    37010,
+    "fdc35d9dc49a6997c3"
+   ],
+   "That changes things.": [
+    4,
+    909360,
+    14640,
+    33475,
+    "ca1b388f2fdd3d3dd3"
+   ],
+   "I saw you open the private drawer.": [
+    4,
+    924000,
+    19200,
+    44825,
+    "d877fe36750191d9ae"
+   ],
+   "I saw you tear up a paper.": [
+    4,
+    943200,
+    16800,
+    39092,
+    "b3be2aa95f004ae6c5"
+   ],
+   "You slipped something into your pocket.": [
+    4,
+    960000,
+    19680,
+    46045,
+    "fe577f468212c67589"
+   ],
+   "You stopped to listen at the door.": [
+    4,
+    979680,
+    17040,
+    39698,
+    "7ee745a4360e2c1788"
+   ],
+   "I saw you move the glass.": [
+    4,
+    996720,
+    15360,
+    35276,
+    "f7c0783e5b6f3a3ccc"
+   ],
+   "We’ve crossed paths twice now.": [
+    4,
+    1012080,
+    17760,
+    41062,
+    "757c1b841fb0706851"
+   ],
+   "I saw you near the desk.": [
+    4,
+    1029840,
+    15600,
+    35772,
+    "7e430a9f9043e7b47c"
+   ],
+   "I saw the watch in your hand.": [
+    4,
+    1045440,
+    17520,
+    40681,
+    "2839819f6b2ce06e52"
+   ],
+   "You two have spoken more than once.": [
+    4,
+    1062960,
+    19440,
+    45101,
+    "89f924b15c7fa39928"
+   ],
+   "We’ve been over this 3 times. Give me a moment.": [
+    4,
+    1082400,
+    27360,
+    64481,
+    "b2a78c8699a171b1db"
+   ],
+   "That’s 4 times you’ve asked. I’m done with that subject.": [
+    4,
+    1109760,
+    31200,
+    73323,
+    "f8f9b81d0ee0a5fdaa"
+   ],
+   "We’ve been over this 4 times. Give me a moment.": [
+    4,
+    1140960,
+    26640,
+    62605,
+    "ea73a0f5ef9b1d9768"
+   ],
+   "That’s 5 times you’ve asked. I’m done with that subject.": [
+    4,
+    1167600,
+    31680,
+    74361,
+    "20a68fab878219b47a"
+   ],
+   "We’ve been over this 5 times. Give me a moment.": [
+    4,
+    1199280,
+    27120,
+    63778,
+    "8b7d4e1200001c9d8f"
+   ],
+   "That’s 6 times you’ve asked. I’m done with that subject.": [
+    4,
+    1226400,
+    31440,
+    73850,
+    "d1152c1fb1f3e20c2a"
+   ],
+   "We’ve been over this 6 times. Give me a moment.": [
+    4,
+    1257840,
+    27360,
+    64368,
+    "4c1c659bee6f1de90e"
+   ],
+   "That’s 7 times you’ve asked. I’m done with that subject.": [
+    4,
+    1285200,
+    32400,
+    76102,
+    "f0ecb2838595d952af"
+   ],
+   "We’ve been over this 7 times. Give me a moment.": [
+    4,
+    1317600,
+    28320,
+    66756,
+    "b10c0dd6f405be4c07"
+   ],
+   "That’s 8 times you’ve asked. I’m done with that subject.": [
+    4,
+    1345920,
+    30960,
+    72713,
+    "8a3a8be7aba2330f4b"
+   ],
+   "We’ve been over this 8 times. Give me a moment.": [
+    4,
+    1376880,
+    26880,
+    63167,
+    "c3a4b2076a2ed3f7d0"
+   ],
+   "That’s 9 times you’ve asked. I’m done with that subject.": [
+    4,
+    1403760,
+    31680,
+    74876,
+    "8f47052df95c33d5ae"
+   ],
+   "We’ve been over this 9 times. Give me a moment.": [
+    4,
+    1435440,
+    28080,
+    66036,
+    "3abb7f7ea91454f171"
+   ],
+   "That’s 10 times you’ve asked. I’m done with that subject.": [
+    4,
+    1463520,
+    31200,
+    73337,
+    "dbf5eb575f71cd1418"
+   ],
+   "We’ve been over this 10 times. Give me a moment.": [
+    4,
+    1494720,
+    27360,
+    64373,
+    "1c417ecab13f03b24a"
    ]
   }
  },
@@ -3251,7 +5005,9 @@
   "files": [
    "dialogue-2-9829114227f093.bin",
    "dialogue-2-5bf9114dac8a3a.bin",
-   "dialogue-2-a7905bb5caffa8.bin"
+   "dialogue-2-a7905bb5caffa8.bin",
+   "dialogue-2-8bd5e767620a60.bin",
+   "dialogue-2-7ef20a46bb0a65.bin"
   ],
   "rows": {
    "These figures don’t add up, Nell.": [
@@ -4821,6 +6577,881 @@
     17280,
     40011,
     "97161efa0f4d6e3ff0"
+   ],
+   "I saw you in the dining room. I can’t say how long you stayed.": [
+    3,
+    0,
+    32880,
+    77565,
+    "fb88b91e6566fb5ea5"
+   ],
+   "I can place them in the dining room. I can’t tell you where they went afterwards.": [
+    3,
+    32880,
+    39840,
+    93927,
+    "a0c204964087892d50"
+   ],
+   "I saw Inez in the dining room. That was a while ago.": [
+    3,
+    72720,
+    29520,
+    69466,
+    "0dd4f81dd468534f0c"
+   ],
+   "I saw Vera in the dining room. That was a while ago.": [
+    3,
+    102240,
+    29520,
+    69362,
+    "3bb19dcc46a523f73a"
+   ],
+   "I saw Bram in the dining room. That was a while ago.": [
+    3,
+    131760,
+    29040,
+    68382,
+    "300a5361210d979dd0"
+   ],
+   "I saw Luc in the dining room. That was a while ago.": [
+    3,
+    160800,
+    28080,
+    66010,
+    "500e89504dacaa7157"
+   ],
+   "I saw Nell in the dining room. That was a while ago.": [
+    3,
+    188880,
+    28800,
+    67603,
+    "3e6f757260be977dd9"
+   ],
+   "I’m here in the gallery. Why do you ask?": [
+    3,
+    217680,
+    22080,
+    51311,
+    "adfe45009558083dd2"
+   ],
+   "I saw you in the gallery. I can’t say how long you stayed.": [
+    3,
+    239760,
+    30720,
+    72172,
+    "9c64ce71884e85f1bb"
+   ],
+   "I can place them in the gallery. I can’t tell you where they went afterwards.": [
+    3,
+    270480,
+    36720,
+    86826,
+    "6f02cf976ffc644fd7"
+   ],
+   "I saw Inez in the gallery. That was a while ago.": [
+    3,
+    307200,
+    27360,
+    64244,
+    "83490500966a19adc8"
+   ],
+   "I saw Vera in the gallery. That was a while ago.": [
+    3,
+    334560,
+    27600,
+    64805,
+    "976b50a62f63b98b01"
+   ],
+   "I saw Bram in the gallery. That was a while ago.": [
+    3,
+    362160,
+    26880,
+    63089,
+    "e9ac636fd507933ec1"
+   ],
+   "I saw Luc in the gallery. That was a while ago.": [
+    3,
+    389040,
+    25440,
+    59738,
+    "0581db1c006f84d495"
+   ],
+   "I saw Nell in the gallery. That was a while ago.": [
+    3,
+    414480,
+    26400,
+    61986,
+    "4a9e33d14f38915645"
+   ],
+   "I’m here in the pantry. Why do you ask?": [
+    3,
+    440880,
+    22080,
+    51341,
+    "3b1d38f8fcb337c113"
+   ],
+   "I saw you in the pantry. I can’t say how long you stayed.": [
+    3,
+    462960,
+    30960,
+    73123,
+    "5470c68da1356e0733"
+   ],
+   "I can place them in the pantry. I can’t tell you where they went afterwards.": [
+    3,
+    493920,
+    38400,
+    90990,
+    "fcaefc9768923113bf"
+   ],
+   "I saw Inez in the pantry. That was a while ago.": [
+    3,
+    532320,
+    28080,
+    65756,
+    "b4b220383352f5b0bb"
+   ],
+   "I saw Vera in the pantry. That was a while ago.": [
+    3,
+    560400,
+    28080,
+    66123,
+    "21ec119f86b3fd2045"
+   ],
+   "I saw Bram in the pantry. That was a while ago.": [
+    3,
+    588480,
+    27360,
+    64090,
+    "983dd1e41209823bcc"
+   ],
+   "I saw Luc in the pantry. That was a while ago.": [
+    3,
+    615840,
+    26400,
+    62184,
+    "1a392037ab20db80af"
+   ],
+   "I saw Nell in the pantry. That was a while ago.": [
+    3,
+    642240,
+    27120,
+    63863,
+    "b04096e17e8f3e50e2"
+   ],
+   "I’m here in the music room. Why do you ask?": [
+    3,
+    669360,
+    23520,
+    55168,
+    "e91828c31f0d8063f6"
+   ],
+   "I saw you in the music room. I can’t say how long you stayed.": [
+    3,
+    692880,
+    32400,
+    76375,
+    "aa298d7eb85544673c"
+   ],
+   "I can place them in the music room. I can’t tell you where they went afterwards.": [
+    3,
+    725280,
+    39840,
+    93937,
+    "e47c49a1e8a651f303"
+   ],
+   "I saw Inez in the music room. That was a while ago.": [
+    3,
+    765120,
+    29280,
+    68908,
+    "5c76d6a2582ff7941c"
+   ],
+   "I saw Vera in the music room. That was a while ago.": [
+    3,
+    794400,
+    29520,
+    69631,
+    "f0b1ebb1b8370bdaf1"
+   ],
+   "I saw Bram in the music room. That was a while ago.": [
+    3,
+    823920,
+    28560,
+    67242,
+    "bf0c9223f95fc01433"
+   ],
+   "I saw Luc in the music room. That was a while ago.": [
+    3,
+    852480,
+    28080,
+    65984,
+    "34b8264f4d23495691"
+   ],
+   "I saw Nell in the music room. That was a while ago.": [
+    3,
+    880560,
+    28560,
+    67063,
+    "7def489afac58d047b"
+   ],
+   "I’m here in the office. Why do you ask?": [
+    3,
+    909120,
+    21600,
+    50683,
+    "964aac0f9177b5ce0c"
+   ],
+   "I saw you in the office. I can’t say how long you stayed.": [
+    3,
+    930720,
+    30960,
+    73083,
+    "47486c276908effed5"
+   ],
+   "I can place them in the office. I can’t tell you where they went afterwards.": [
+    3,
+    961680,
+    37680,
+    88899,
+    "d3685e22906df7f4d9"
+   ],
+   "I saw Inez in the office. That was a while ago.": [
+    3,
+    999360,
+    27840,
+    65219,
+    "b16f25dbb70f75f8a6"
+   ],
+   "I saw Vera in the office. That was a while ago.": [
+    3,
+    1027200,
+    28080,
+    66146,
+    "6fbaf550ececec0e9a"
+   ],
+   "I saw Bram in the office. That was a while ago.": [
+    3,
+    1055280,
+    27120,
+    63494,
+    "202a4da42f53f3c5be"
+   ],
+   "I saw Luc in the office. That was a while ago.": [
+    3,
+    1082400,
+    25920,
+    60649,
+    "e3bff4ee4575aa2e14"
+   ],
+   "I saw Nell in the office. That was a while ago.": [
+    3,
+    1108320,
+    26640,
+    62669,
+    "6d490fd25cf5ec62fc"
+   ],
+   "I saw you in the library. I can’t say how long you stayed.": [
+    3,
+    1134960,
+    30960,
+    72769,
+    "6b1b1cb61e1ed2ccf7"
+   ],
+   "I can place them in the library. I can’t tell you where they went afterwards.": [
+    3,
+    1165920,
+    38400,
+    90921,
+    "2707acae3327d769bd"
+   ],
+   "I saw Inez in the library. That was a while ago.": [
+    3,
+    1204320,
+    28320,
+    66523,
+    "6cc7e6ed1a9ed1cd83"
+   ],
+   "I saw Vera in the library. That was a while ago.": [
+    3,
+    1232640,
+    28320,
+    66317,
+    "d5ef42253a0cd1e91c"
+   ],
+   "I saw Bram in the library. That was a while ago.": [
+    3,
+    1260960,
+    27600,
+    64842,
+    "031ac7d8b811972cdf"
+   ],
+   "I saw Luc in the library. That was a while ago.": [
+    3,
+    1288560,
+    26880,
+    63257,
+    "3420fc6c991a4808c0"
+   ],
+   "I saw Nell in the library. That was a while ago.": [
+    3,
+    1315440,
+    27120,
+    63627,
+    "7bcedc541518f3b5de"
+   ],
+   "I’m here in the west landing. Why do you ask?": [
+    3,
+    1342560,
+    24000,
+    56432,
+    "40e2de3670d1de6b7f"
+   ],
+   "I saw you in the west landing. I can’t say how long you stayed.": [
+    3,
+    1366560,
+    34560,
+    81479,
+    "fe942e4a41476a7a13"
+   ],
+   "I can place them in the west landing. I can’t tell you where they went afterwards.": [
+    3,
+    1401120,
+    41280,
+    97429,
+    "e02e115467c4ad789b"
+   ],
+   "I saw Inez in the west landing. That was a while ago.": [
+    3,
+    1442400,
+    30720,
+    72114,
+    "defc7fc039c6fbb9ef"
+   ],
+   "I saw Vera in the west landing. That was a while ago.": [
+    3,
+    1473120,
+    30000,
+    70470,
+    "157a85ec94a4c62644"
+   ],
+   "I saw Bram in the west landing. That was a while ago.": [
+    3,
+    1503120,
+    30480,
+    71738,
+    "f79b63e26f3affb8be"
+   ],
+   "I saw Luc in the west landing. That was a while ago.": [
+    3,
+    1533600,
+    29520,
+    69371,
+    "daa41237452c20f677"
+   ],
+   "I saw Nell in the west landing. That was a while ago.": [
+    3,
+    1563120,
+    30480,
+    71637,
+    "899c9110f318e2580b"
+   ],
+   "I’m here in the winter garden. Why do you ask?": [
+    3,
+    1593600,
+    24720,
+    57879,
+    "6c60de978001f2978d"
+   ],
+   "I saw you in the winter garden. I can’t say how long you stayed.": [
+    3,
+    1618320,
+    34320,
+    80817,
+    "51e0d615182c45fa7b"
+   ],
+   "I can place them in the winter garden. I can’t tell you where they went afterwards.": [
+    3,
+    1652640,
+    40560,
+    95721,
+    "06f7aec328527293af"
+   ],
+   "I saw Inez in the winter garden. That was a while ago.": [
+    3,
+    1693200,
+    30480,
+    71437,
+    "a854f016108a9faf93"
+   ],
+   "I saw Vera in the winter garden. That was a while ago.": [
+    3,
+    1723680,
+    30720,
+    72374,
+    "a3098e6961aa81773a"
+   ],
+   "I saw Bram in the winter garden. That was a while ago.": [
+    3,
+    1754400,
+    30000,
+    70572,
+    "c974628eec90f1ee21"
+   ],
+   "I saw Luc in the winter garden. That was a while ago.": [
+    4,
+    0,
+    29040,
+    68369,
+    "503a6b41f5d29093e2"
+   ],
+   "I saw Nell in the winter garden. That was a while ago.": [
+    4,
+    29040,
+    29520,
+    69493,
+    "4e110494c58a5af8ce"
+   ],
+   "I’m here in the east landing. Why do you ask?": [
+    4,
+    58560,
+    25680,
+    60015,
+    "53be65f1c65766e843"
+   ],
+   "I saw you in the east landing. I can’t say how long you stayed.": [
+    4,
+    84240,
+    34560,
+    81223,
+    "1a4c89b650fcfa49ee"
+   ],
+   "I can place them in the east landing. I can’t tell you where they went afterwards.": [
+    4,
+    118800,
+    41760,
+    98661,
+    "ae58935052dd36a876"
+   ],
+   "I saw Inez in the east landing. That was a while ago.": [
+    4,
+    160560,
+    30720,
+    72290,
+    "2c0ee744d05b6f443e"
+   ],
+   "I saw Vera in the east landing. That was a while ago.": [
+    4,
+    191280,
+    30960,
+    72925,
+    "2dfdec7f0a80bcabd4"
+   ],
+   "I saw Bram in the east landing. That was a while ago.": [
+    4,
+    222240,
+    31200,
+    73536,
+    "3cb3d2b24e0640be90"
+   ],
+   "I saw Luc in the east landing. That was a while ago.": [
+    4,
+    253440,
+    29760,
+    70015,
+    "da62e063aeda30de69"
+   ],
+   "I saw Nell in the east landing. That was a while ago.": [
+    4,
+    283200,
+    30000,
+    70662,
+    "84dc4076ebcbd35550"
+   ],
+   "Inez confirms it.": [
+    4,
+    313200,
+    15600,
+    36231,
+    "90a9263c372caf0d7c"
+   ],
+   "Inez says you weren’t together.": [
+    4,
+    328800,
+    18240,
+    42458,
+    "0f0d3035309d1183d5"
+   ],
+   "Inez can’t confirm that.": [
+    4,
+    347040,
+    18480,
+    42813,
+    "f228014fe9177f8590"
+   ],
+   "Inez told me,": [
+    4,
+    365520,
+    13440,
+    30619,
+    "21710b490580f9d991"
+   ],
+   "Ask Inez about this.": [
+    4,
+    378960,
+    16800,
+    38814,
+    "9ff1262bc1fe74f53c"
+   ],
+   "Vera confirms it.": [
+    4,
+    395760,
+    15600,
+    35800,
+    "bcdbbec63610225fb3"
+   ],
+   "Vera says you weren’t together.": [
+    4,
+    411360,
+    17760,
+    41205,
+    "b609d0d200f246e15e"
+   ],
+   "Vera can’t confirm that.": [
+    4,
+    429120,
+    18720,
+    43505,
+    "0ff2c6eb57de3f0505"
+   ],
+   "Vera told me,": [
+    4,
+    447840,
+    13680,
+    31478,
+    "be16ade651f2e1bda1"
+   ],
+   "Ask Vera about this.": [
+    4,
+    461520,
+    16560,
+    38215,
+    "3d8b4ce73983e75f55"
+   ],
+   "Bram confirms it.": [
+    4,
+    478080,
+    14400,
+    33157,
+    "1e7797fabb3bd1ae45"
+   ],
+   "Bram says you weren’t together.": [
+    4,
+    492480,
+    17040,
+    39188,
+    "5d16d65ce14ba51dab"
+   ],
+   "Bram can’t confirm that.": [
+    4,
+    509520,
+    18240,
+    42445,
+    "e26e443a93b22c3d51"
+   ],
+   "Bram told me,": [
+    4,
+    527760,
+    12480,
+    28327,
+    "470519a58586b4558d"
+   ],
+   "Ask Bram about this.": [
+    4,
+    540240,
+    15840,
+    36670,
+    "32557f5a82fca874c5"
+   ],
+   "Luc confirms it.": [
+    4,
+    556080,
+    14160,
+    32794,
+    "5134905b57d4d58579"
+   ],
+   "Luc says you weren’t together.": [
+    4,
+    570240,
+    17280,
+    40096,
+    "06b9929b62d17f8370"
+   ],
+   "Luc can’t confirm that.": [
+    4,
+    587520,
+    17520,
+    40546,
+    "518338ff2f703aa838"
+   ],
+   "Luc told me,": [
+    4,
+    605040,
+    12240,
+    27710,
+    "9cdf670aed238635fe"
+   ],
+   "Ask Luc about this.": [
+    4,
+    617280,
+    15600,
+    36163,
+    "2cb9634788a81bfb8b"
+   ],
+   "Nell confirms it.": [
+    4,
+    632880,
+    14400,
+    33358,
+    "a63af3dbd2c16f1280"
+   ],
+   "Nell says you weren’t together.": [
+    4,
+    647280,
+    17520,
+    40511,
+    "8a766b8b926f1030cf"
+   ],
+   "Nell can’t confirm that.": [
+    4,
+    664800,
+    17760,
+    41115,
+    "384f9e2057ad3e2e25"
+   ],
+   "Nell told me,": [
+    4,
+    682560,
+    12720,
+    28808,
+    "7b8e0bbba81fd8da42"
+   ],
+   "Ask Nell about this.": [
+    4,
+    695280,
+    16560,
+    38032,
+    "2ff14f454901ce56b2"
+   ],
+   "You asked me,": [
+    4,
+    711840,
+    11760,
+    27015,
+    "95123e93958b60cffb"
+   ],
+   "You said,": [
+    4,
+    723600,
+    9360,
+    21094,
+    "74afa5262d43dae8e9"
+   ],
+   "You heard me.": [
+    4,
+    732960,
+    12000,
+    27364,
+    "56dd7b173026ce0a50"
+   ],
+   "Last time you said,": [
+    4,
+    744960,
+    14640,
+    33847,
+    "4a54f17606b9bf6dc4"
+   ],
+   "Is that still your account?": [
+    4,
+    759600,
+    18000,
+    41641,
+    "ffc11c3f3affba8766"
+   ],
+   "That changes things.": [
+    4,
+    777600,
+    16560,
+    38189,
+    "a8b35a00266f34c654"
+   ],
+   "I saw you open the private drawer.": [
+    4,
+    794160,
+    21120,
+    49272,
+    "8b84c6b5290843f5e6"
+   ],
+   "I saw you tear up a paper.": [
+    4,
+    815280,
+    18000,
+    41600,
+    "037029881f2aa007d7"
+   ],
+   "You slipped something into your pocket.": [
+    4,
+    833280,
+    21120,
+    49050,
+    "d9502515a8bd5c3a1e"
+   ],
+   "You stopped to listen at the door.": [
+    4,
+    854400,
+    19440,
+    45478,
+    "b7fead8107bb19e067"
+   ],
+   "I saw you move the glass.": [
+    4,
+    873840,
+    16800,
+    38677,
+    "b860bc64e8d4046539"
+   ],
+   "We’ve crossed paths twice now.": [
+    4,
+    890640,
+    18720,
+    43460,
+    "63ac2f6b952b0d3636"
+   ],
+   "I saw you near the desk.": [
+    4,
+    909360,
+    17040,
+    39511,
+    "5d9b24754d6f15ba89"
+   ],
+   "I saw the watch in your hand.": [
+    4,
+    926400,
+    19440,
+    45373,
+    "4cd4f7bb7acedd45b4"
+   ],
+   "You two have spoken more than once.": [
+    4,
+    945840,
+    21120,
+    49196,
+    "2b53cda8c62d6e0d08"
+   ],
+   "We’ve been over this 3 times. Give me a moment.": [
+    4,
+    966960,
+    25680,
+    59981,
+    "bcd4a98faccc5584d3"
+   ],
+   "That’s 4 times you’ve asked. I’m done with that subject.": [
+    4,
+    992640,
+    30240,
+    70977,
+    "2ddc08d8083d4fd60b"
+   ],
+   "We’ve been over this 4 times. Give me a moment.": [
+    4,
+    1022880,
+    24960,
+    58570,
+    "56f7fa19b0301feda9"
+   ],
+   "That’s 5 times you’ve asked. I’m done with that subject.": [
+    4,
+    1047840,
+    30960,
+    72831,
+    "8c7422d2839ad903e0"
+   ],
+   "We’ve been over this 5 times. Give me a moment.": [
+    4,
+    1078800,
+    25920,
+    60620,
+    "70c172a397f1f6f82b"
+   ],
+   "That’s 6 times you’ve asked. I’m done with that subject.": [
+    4,
+    1104720,
+    30240,
+    71103,
+    "62b6257a033a6ecd94"
+   ],
+   "We’ve been over this 6 times. Give me a moment.": [
+    4,
+    1134960,
+    25680,
+    60108,
+    "6967b4d7248c8d0271"
+   ],
+   "That’s 7 times you’ve asked. I’m done with that subject.": [
+    4,
+    1160640,
+    31920,
+    75011,
+    "a1031951d47ec7ca12"
+   ],
+   "We’ve been over this 7 times. Give me a moment.": [
+    4,
+    1192560,
+    26160,
+    61549,
+    "eb05bb383c8834ce48"
+   ],
+   "That’s 8 times you’ve asked. I’m done with that subject.": [
+    4,
+    1218720,
+    30000,
+    70503,
+    "ac2288d48b5d855324"
+   ],
+   "We’ve been over this 8 times. Give me a moment.": [
+    4,
+    1248720,
+    25920,
+    60670,
+    "9d9e66a9b55a202f6e"
+   ],
+   "That’s 9 times you’ve asked. I’m done with that subject.": [
+    4,
+    1274640,
+    31200,
+    73588,
+    "7e098b6b51fac9c442"
+   ],
+   "We’ve been over this 9 times. Give me a moment.": [
+    4,
+    1305840,
+    25680,
+    59970,
+    "9218d68165a858df33"
+   ],
+   "That’s 10 times you’ve asked. I’m done with that subject.": [
+    4,
+    1331520,
+    30720,
+    72129,
+    "65cb2ef19f7ea8e793"
+   ],
+   "We’ve been over this 10 times. Give me a moment.": [
+    4,
+    1362240,
+    25440,
+    59526,
+    "3e48cca84032b5a3db"
    ]
   }
  },
@@ -4844,7 +7475,10 @@
    "dialogue-3-92d578e4376c3e.bin",
    "dialogue-3-17aa897ace0954.bin",
    "dialogue-3-7cb141d48cf581.bin",
-   "dialogue-3-225dc5b62857e5.bin"
+   "dialogue-3-225dc5b62857e5.bin",
+   "dialogue-3-4717603a18f879.bin",
+   "dialogue-3-afc623c9100437.bin",
+   "dialogue-3-6ef421ad01db00.bin"
   ],
   "rows": {
    "The bridge is gone. We’re here for the night.": [
@@ -6421,6 +9055,881 @@
     17760,
     41129,
     "d99c47d5b29d18aec7"
+   ],
+   "I saw you in the dining room. I can’t say how long you stayed.": [
+    4,
+    0,
+    40560,
+    95744,
+    "d59a55d76d18f197de"
+   ],
+   "I can place them in the dining room. I can’t tell you where they went afterwards.": [
+    4,
+    40560,
+    49440,
+    117084,
+    "45c423a76fcea6403a"
+   ],
+   "I saw Inez in the dining room. That was a while ago.": [
+    4,
+    90000,
+    39600,
+    93423,
+    "f1b878359ff6e80e12"
+   ],
+   "I saw Vera in the dining room. That was a while ago.": [
+    4,
+    129600,
+    39360,
+    92779,
+    "87d036a3b42068d9d9"
+   ],
+   "I saw Ada in the dining room. That was a while ago.": [
+    4,
+    168960,
+    37920,
+    89808,
+    "1342c9f24c3d28a68c"
+   ],
+   "I saw Luc in the dining room. That was a while ago.": [
+    4,
+    206880,
+    37920,
+    89762,
+    "a8ef2c55eab84d5d5f"
+   ],
+   "I saw Nell in the dining room. That was a while ago.": [
+    4,
+    244800,
+    37200,
+    87797,
+    "c6ecaa80815ca2f752"
+   ],
+   "I’m here in the gallery. Why do you ask?": [
+    4,
+    282000,
+    26400,
+    62080,
+    "dfc9593ae4a6aa797c"
+   ],
+   "I saw you in the gallery. I can’t say how long you stayed.": [
+    4,
+    308400,
+    36720,
+    86971,
+    "35f5ae9ad17738e8ca"
+   ],
+   "I can place them in the gallery. I can’t tell you where they went afterwards.": [
+    4,
+    345120,
+    46560,
+    110081,
+    "6e55ab8db0aadd5797"
+   ],
+   "I saw Inez in the gallery. That was a while ago.": [
+    4,
+    391680,
+    36240,
+    85820,
+    "1d394676c5323363db"
+   ],
+   "I saw Vera in the gallery. That was a while ago.": [
+    4,
+    427920,
+    36960,
+    87371,
+    "e3eb77f2034540dd51"
+   ],
+   "I saw Ada in the gallery. That was a while ago.": [
+    4,
+    464880,
+    36240,
+    85789,
+    "fa9c8891d5904c86ea"
+   ],
+   "I saw Luc in the gallery. That was a while ago.": [
+    4,
+    501120,
+    33600,
+    79141,
+    "0eb8a1b868f8b1c54f"
+   ],
+   "I saw Nell in the gallery. That was a while ago.": [
+    4,
+    534720,
+    34320,
+    80713,
+    "d72124d0ec3d7849dd"
+   ],
+   "I’m here in the pantry. Why do you ask?": [
+    4,
+    569040,
+    27360,
+    64364,
+    "96a497bc6eb3abea29"
+   ],
+   "I saw you in the pantry. I can’t say how long you stayed.": [
+    4,
+    596400,
+    37200,
+    87856,
+    "597d47474b26889b34"
+   ],
+   "I can place them in the pantry. I can’t tell you where they went afterwards.": [
+    4,
+    633600,
+    44880,
+    106426,
+    "62315affbc0e15a70f"
+   ],
+   "I saw Inez in the pantry. That was a while ago.": [
+    4,
+    678480,
+    36480,
+    86269,
+    "b12d22e7bfebaa5b41"
+   ],
+   "I saw Vera in the pantry. That was a while ago.": [
+    4,
+    714960,
+    36480,
+    86117,
+    "d08891ae1de8a59ba6"
+   ],
+   "I saw Ada in the pantry. That was a while ago.": [
+    4,
+    751440,
+    36240,
+    85685,
+    "db818ae316964bfc83"
+   ],
+   "I saw Luc in the pantry. That was a while ago.": [
+    4,
+    787680,
+    34320,
+    80910,
+    "2a7ad75c73a5ef29a1"
+   ],
+   "I saw Nell in the pantry. That was a while ago.": [
+    4,
+    822000,
+    35040,
+    82499,
+    "b6b8b14b7ee498d31e"
+   ],
+   "I’m here in the music room. Why do you ask?": [
+    4,
+    857040,
+    29040,
+    68108,
+    "f74f346423f111560b"
+   ],
+   "I saw you in the music room. I can’t say how long you stayed.": [
+    4,
+    886080,
+    38880,
+    91919,
+    "3b22b2682bf1564d1c"
+   ],
+   "I can place them in the music room. I can’t tell you where they went afterwards.": [
+    4,
+    924960,
+    48720,
+    115323,
+    "2c71778204615da560"
+   ],
+   "I saw Inez in the music room. That was a while ago.": [
+    4,
+    973680,
+    38400,
+    90807,
+    "a81dde5ce01403ac1d"
+   ],
+   "I saw Vera in the music room. That was a while ago.": [
+    4,
+    1012080,
+    38160,
+    90384,
+    "9a4bea6f9b6f9050b9"
+   ],
+   "I saw Ada in the music room. That was a while ago.": [
+    4,
+    1050240,
+    36720,
+    86968,
+    "65d99c94b0c074517f"
+   ],
+   "I saw Luc in the music room. That was a while ago.": [
+    4,
+    1086960,
+    36960,
+    87377,
+    "85f9773cdd69f02a92"
+   ],
+   "I saw Nell in the music room. That was a while ago.": [
+    4,
+    1123920,
+    36720,
+    86555,
+    "887300f919e951155a"
+   ],
+   "I’m here in the office. Why do you ask?": [
+    4,
+    1160640,
+    28080,
+    65821,
+    "6e356e7afb9d58dda5"
+   ],
+   "I saw you in the office. I can’t say how long you stayed.": [
+    4,
+    1188720,
+    36720,
+    86830,
+    "62d5e60e65d341a705"
+   ],
+   "I can place them in the office. I can’t tell you where they went afterwards.": [
+    4,
+    1225440,
+    45600,
+    107825,
+    "85aff4a486ea02ab06"
+   ],
+   "I saw Inez in the office. That was a while ago.": [
+    4,
+    1271040,
+    36240,
+    85712,
+    "70e22eca0a52a6be4d"
+   ],
+   "I saw Vera in the office. That was a while ago.": [
+    4,
+    1307280,
+    35520,
+    83527,
+    "123ae79890e23645b5"
+   ],
+   "I saw Ada in the office. That was a while ago.": [
+    4,
+    1342800,
+    35280,
+    83281,
+    "7f3b104a14053f2cd6"
+   ],
+   "I saw Luc in the office. That was a while ago.": [
+    4,
+    1378080,
+    33600,
+    79128,
+    "3c1f8c24d2e0e23d9a"
+   ],
+   "I saw Nell in the office. That was a while ago.": [
+    4,
+    1411680,
+    33600,
+    78951,
+    "e005cc59fdc6239873"
+   ],
+   "I saw you in the library. I can’t say how long you stayed.": [
+    4,
+    1445280,
+    38160,
+    89928,
+    "29a117bce5692e7c3d"
+   ],
+   "I can place them in the library. I can’t tell you where they went afterwards.": [
+    4,
+    1483440,
+    47040,
+    111742,
+    "b97e771193ff115930"
+   ],
+   "I saw Inez in the library. That was a while ago.": [
+    4,
+    1530480,
+    37200,
+    88072,
+    "3933a0ae6790586ada"
+   ],
+   "I saw Vera in the library. That was a while ago.": [
+    4,
+    1567680,
+    36960,
+    87334,
+    "3442fdf40797dd64a8"
+   ],
+   "I saw Ada in the library. That was a while ago.": [
+    4,
+    1604640,
+    36720,
+    86935,
+    "c1456e774cb1c78f51"
+   ],
+   "I saw Luc in the library. That was a while ago.": [
+    4,
+    1641360,
+    35760,
+    84503,
+    "21620b5adb8df4a584"
+   ],
+   "I saw Nell in the library. That was a while ago.": [
+    4,
+    1677120,
+    35280,
+    83126,
+    "6d188bd1c82a9504c9"
+   ],
+   "I’m here in the west landing. Why do you ask?": [
+    4,
+    1712400,
+    30720,
+    72191,
+    "a03dd31bd973f81eb3"
+   ],
+   "I saw you in the west landing. I can’t say how long you stayed.": [
+    4,
+    1743120,
+    41280,
+    97667,
+    "2384df87798f545e07"
+   ],
+   "I can place them in the west landing. I can’t tell you where they went afterwards.": [
+    5,
+    0,
+    50880,
+    120712,
+    "b78dc23566e875cf2e"
+   ],
+   "I saw Inez in the west landing. That was a while ago.": [
+    5,
+    50880,
+    40320,
+    95272,
+    "3ab2c9b9a3a672c68d"
+   ],
+   "I saw Vera in the west landing. That was a while ago.": [
+    5,
+    91200,
+    39600,
+    93323,
+    "1ea84486cd948cc583"
+   ],
+   "I saw Ada in the west landing. That was a while ago.": [
+    5,
+    130800,
+    39600,
+    93315,
+    "fd497996706e0ecb77"
+   ],
+   "I saw Luc in the west landing. That was a while ago.": [
+    5,
+    170400,
+    38160,
+    89885,
+    "330a1b99241c7682dc"
+   ],
+   "I saw Nell in the west landing. That was a while ago.": [
+    5,
+    208560,
+    38400,
+    90447,
+    "36ac643ebcd80c8fe0"
+   ],
+   "I’m here in the winter garden. Why do you ask?": [
+    5,
+    246960,
+    30480,
+    71933,
+    "02bfc44c087f923f74"
+   ],
+   "I saw you in the winter garden. I can’t say how long you stayed.": [
+    5,
+    277440,
+    41280,
+    97779,
+    "c149949666f187e737"
+   ],
+   "I can place them in the winter garden. I can’t tell you where they went afterwards.": [
+    5,
+    318720,
+    52080,
+    123691,
+    "06a516612e0e874925"
+   ],
+   "I saw Inez in the winter garden. That was a while ago.": [
+    5,
+    370800,
+    40800,
+    96604,
+    "f3d776a6552fef665c"
+   ],
+   "I saw Vera in the winter garden. That was a while ago.": [
+    5,
+    411600,
+    41520,
+    98213,
+    "3a28c19d451fd3e346"
+   ],
+   "I saw Ada in the winter garden. That was a while ago.": [
+    5,
+    453120,
+    40560,
+    95969,
+    "b7b558556c1dd44540"
+   ],
+   "I saw Luc in the winter garden. That was a while ago.": [
+    5,
+    493680,
+    38880,
+    92160,
+    "6d91142e7cb86c7fdf"
+   ],
+   "I saw Nell in the winter garden. That was a while ago.": [
+    5,
+    532560,
+    39360,
+    93195,
+    "e082e6639e75911c82"
+   ],
+   "I’m here in the east landing. Why do you ask?": [
+    5,
+    571920,
+    30720,
+    72482,
+    "b5e311e860bf7f9427"
+   ],
+   "I saw you in the east landing. I can’t say how long you stayed.": [
+    5,
+    602640,
+    41760,
+    98515,
+    "41160ba99febe1fcc0"
+   ],
+   "I can place them in the east landing. I can’t tell you where they went afterwards.": [
+    5,
+    644400,
+    51600,
+    122360,
+    "292a01f6b7c2432a22"
+   ],
+   "I saw Inez in the east landing. That was a while ago.": [
+    5,
+    696000,
+    39600,
+    93442,
+    "b4fe739735c7975115"
+   ],
+   "I saw Vera in the east landing. That was a while ago.": [
+    5,
+    735600,
+    40080,
+    94575,
+    "1eca202ac2d46b4c49"
+   ],
+   "I saw Ada in the east landing. That was a while ago.": [
+    5,
+    775680,
+    38640,
+    91097,
+    "f31c6c95d7681f7a09"
+   ],
+   "I saw Luc in the east landing. That was a while ago.": [
+    5,
+    814320,
+    39360,
+    92751,
+    "f0057a4823ff7b9ed3"
+   ],
+   "I saw Nell in the east landing. That was a while ago.": [
+    5,
+    853680,
+    37440,
+    88359,
+    "68ff8909fa0f4f48f3"
+   ],
+   "Inez confirms it.": [
+    5,
+    891120,
+    16800,
+    38614,
+    "f9b122ddbe58c0c3ca"
+   ],
+   "Inez says you weren’t together.": [
+    5,
+    907920,
+    22560,
+    52931,
+    "9a8f601da564616986"
+   ],
+   "Inez can’t confirm that.": [
+    5,
+    930480,
+    18720,
+    43515,
+    "4534659382df815afa"
+   ],
+   "Inez told me,": [
+    5,
+    949200,
+    14160,
+    32753,
+    "ca8924ef39857c21a4"
+   ],
+   "Ask Inez about this.": [
+    5,
+    963360,
+    19440,
+    44994,
+    "eb0e2c90cbe276c5a7"
+   ],
+   "Vera confirms it.": [
+    5,
+    982800,
+    16080,
+    36894,
+    "222a5ce6d8c020f43a"
+   ],
+   "Vera says you weren’t together.": [
+    5,
+    998880,
+    21840,
+    50973,
+    "3b6d0ab8824a16a4f6"
+   ],
+   "Vera can’t confirm that.": [
+    5,
+    1020720,
+    19680,
+    45823,
+    "9d0048047a87e47f1f"
+   ],
+   "Vera told me,": [
+    5,
+    1040400,
+    13200,
+    30079,
+    "8849c505f70f8d735c"
+   ],
+   "Ask Vera about this.": [
+    5,
+    1053600,
+    17760,
+    41111,
+    "adf9633ec4be62a643"
+   ],
+   "Ada confirms it.": [
+    5,
+    1071360,
+    15600,
+    36169,
+    "30a3a7931e23c67e94"
+   ],
+   "Ada says you weren’t together.": [
+    5,
+    1086960,
+    20640,
+    48289,
+    "b8c15b7bc31dbd2057"
+   ],
+   "Ada can’t confirm that.": [
+    5,
+    1107600,
+    18000,
+    41689,
+    "ff99c1e707fa0b0073"
+   ],
+   "Ada told me,": [
+    5,
+    1125600,
+    12720,
+    29142,
+    "f07a259ecd1a12ea61"
+   ],
+   "Ask Ada about this.": [
+    5,
+    1138320,
+    17040,
+    39582,
+    "e8284f8a0132777e64"
+   ],
+   "Luc confirms it.": [
+    5,
+    1155360,
+    15120,
+    34659,
+    "6860071a99a93cd65d"
+   ],
+   "Luc says you weren’t together.": [
+    5,
+    1170480,
+    20640,
+    48288,
+    "ba3520a8efcd96a50f"
+   ],
+   "Luc can’t confirm that.": [
+    5,
+    1191120,
+    18240,
+    42617,
+    "e8b5dd3f8477565653"
+   ],
+   "Luc told me,": [
+    5,
+    1209360,
+    12240,
+    28126,
+    "f6be9deaef9882eb20"
+   ],
+   "Ask Luc about this.": [
+    5,
+    1221600,
+    16320,
+    37833,
+    "57f8fc37192c475239"
+   ],
+   "Nell confirms it.": [
+    5,
+    1237920,
+    14640,
+    33535,
+    "7a62ec0505ab13de1c"
+   ],
+   "Nell says you weren’t together.": [
+    5,
+    1252560,
+    21360,
+    49932,
+    "668b2f54bbdc9dd0cb"
+   ],
+   "Nell can’t confirm that.": [
+    5,
+    1273920,
+    17280,
+    40092,
+    "eedc8ec9d5a4837d4a"
+   ],
+   "Nell told me,": [
+    5,
+    1291200,
+    12480,
+    28248,
+    "bf8b10a9eedc5e46d3"
+   ],
+   "Ask Nell about this.": [
+    5,
+    1303680,
+    17280,
+    39852,
+    "299e2b2d2b633d7452"
+   ],
+   "You asked me,": [
+    5,
+    1320960,
+    12240,
+    27879,
+    "61cb58daf05376e7b4"
+   ],
+   "You said,": [
+    5,
+    1333200,
+    8880,
+    20026,
+    "2df7a3383d379df995"
+   ],
+   "You heard me.": [
+    5,
+    1342080,
+    11280,
+    25815,
+    "4f76c2cd0a9b70f274"
+   ],
+   "Last time you said,": [
+    5,
+    1353360,
+    14640,
+    33702,
+    "cc787cd677b5dc64a6"
+   ],
+   "Is that still your account?": [
+    5,
+    1368000,
+    20880,
+    48426,
+    "b14499302474665081"
+   ],
+   "That changes things.": [
+    5,
+    1388880,
+    17280,
+    40108,
+    "24062eef5f922b67d3"
+   ],
+   "I saw you open the private drawer.": [
+    5,
+    1406160,
+    23520,
+    55164,
+    "dabe7523307777fba1"
+   ],
+   "I saw you tear up a paper.": [
+    5,
+    1429680,
+    20640,
+    47978,
+    "351777632e266002c7"
+   ],
+   "You slipped something into your pocket.": [
+    5,
+    1450320,
+    24960,
+    58599,
+    "ba35fe2452129d9a88"
+   ],
+   "You stopped to listen at the door.": [
+    5,
+    1475280,
+    21600,
+    50572,
+    "ee8e1bccad9badd18a"
+   ],
+   "I saw you move the glass.": [
+    5,
+    1496880,
+    17760,
+    41186,
+    "aa6cdf0e08f16c472a"
+   ],
+   "We’ve crossed paths twice now.": [
+    5,
+    1514640,
+    20880,
+    48510,
+    "1acbf666d487024f68"
+   ],
+   "I saw you near the desk.": [
+    5,
+    1535520,
+    18960,
+    44063,
+    "c906d68966c1f3a7a6"
+   ],
+   "I saw the watch in your hand.": [
+    5,
+    1554480,
+    22800,
+    53252,
+    "69fe40d16a623025f3"
+   ],
+   "You two have spoken more than once.": [
+    5,
+    1577280,
+    24000,
+    56142,
+    "2cdf5b486655dfecdd"
+   ],
+   "We’ve been over this 3 times. Give me a moment.": [
+    5,
+    1601280,
+    32160,
+    75920,
+    "0ea514470bdfc7212a"
+   ],
+   "That’s 4 times you’ve asked. I’m done with that subject.": [
+    5,
+    1633440,
+    36240,
+    85692,
+    "64f4654a30029b3d5d"
+   ],
+   "We’ve been over this 4 times. Give me a moment.": [
+    5,
+    1669680,
+    30720,
+    72557,
+    "d0ca68d7e3d1fe6eae"
+   ],
+   "That’s 5 times you’ve asked. I’m done with that subject.": [
+    5,
+    1700400,
+    37440,
+    88482,
+    "453b4a078e0a7ba751"
+   ],
+   "We’ve been over this 5 times. Give me a moment.": [
+    5,
+    1737840,
+    32400,
+    76465,
+    "fdd6875f22d3044b84"
+   ],
+   "That’s 6 times you’ve asked. I’m done with that subject.": [
+    6,
+    0,
+    36240,
+    85510,
+    "29e342f85474010751"
+   ],
+   "We’ve been over this 6 times. Give me a moment.": [
+    6,
+    36240,
+    31200,
+    73269,
+    "ab65cca5cbd315ff72"
+   ],
+   "That’s 7 times you’ve asked. I’m done with that subject.": [
+    6,
+    67440,
+    37440,
+    88539,
+    "da0f6b2dccdc081c8e"
+   ],
+   "We’ve been over this 7 times. Give me a moment.": [
+    6,
+    104880,
+    32880,
+    77329,
+    "98d4aa50501db99c05"
+   ],
+   "That’s 8 times you’ve asked. I’m done with that subject.": [
+    6,
+    137760,
+    36000,
+    84831,
+    "9085211164b296a8e0"
+   ],
+   "We’ve been over this 8 times. Give me a moment.": [
+    6,
+    173760,
+    32400,
+    76329,
+    "179ba1f96ee0831474"
+   ],
+   "That’s 9 times you’ve asked. I’m done with that subject.": [
+    6,
+    206160,
+    37440,
+    88458,
+    "db80b4bed3efba64e4"
+   ],
+   "We’ve been over this 9 times. Give me a moment.": [
+    6,
+    243600,
+    32640,
+    76864,
+    "6043fb525b695e397c"
+   ],
+   "That’s 10 times you’ve asked. I’m done with that subject.": [
+    6,
+    276240,
+    36480,
+    86269,
+    "4a1c9be2150d27f021"
+   ],
+   "We’ve been over this 10 times. Give me a moment.": [
+    6,
+    312720,
+    33120,
+    78167,
+    "a6b19b28f41073a7c5"
    ]
   }
  },
@@ -6443,7 +9952,9 @@
   "files": [
    "dialogue-4-d81e07d5409c24.bin",
    "dialogue-4-59a6c924fa982c.bin",
-   "dialogue-4-daa88c9479734d.bin"
+   "dialogue-4-daa88c9479734d.bin",
+   "dialogue-4-3cf3d19a9e666f.bin",
+   "dialogue-4-a14e316bbcdae5.bin"
   ],
   "rows": {
    "Let me see the register. In return I’ll admit who I meant to meet.": [
@@ -7964,6 +11475,881 @@
     12480,
     28586,
     "0f208ec15b7ef35e29"
+   ],
+   "I saw you in the dining room. I can’t say how long you stayed.": [
+    3,
+    0,
+    34800,
+    82325,
+    "9120db75e86bdb6116"
+   ],
+   "I can place them in the dining room. I can’t tell you where they went afterwards.": [
+    3,
+    34800,
+    43680,
+    103628,
+    "14bfece7c333025633"
+   ],
+   "I saw Inez in the dining room. That was a while ago.": [
+    3,
+    78480,
+    30720,
+    72159,
+    "a5e4a02372afb5e4c8"
+   ],
+   "I saw Vera in the dining room. That was a while ago.": [
+    3,
+    109200,
+    30480,
+    71568,
+    "58e7b163a60648e55d"
+   ],
+   "I saw Ada in the dining room. That was a while ago.": [
+    3,
+    139680,
+    30000,
+    70425,
+    "c77f737c06ef96facf"
+   ],
+   "I saw Bram in the dining room. That was a while ago.": [
+    3,
+    169680,
+    29280,
+    68561,
+    "3e96b3c1ce0185e0b4"
+   ],
+   "I saw Nell in the dining room. That was a while ago.": [
+    3,
+    198960,
+    29760,
+    69762,
+    "5704c6d9ffb6e3117f"
+   ],
+   "I’m here in the gallery. Why do you ask?": [
+    3,
+    228720,
+    19680,
+    45936,
+    "7402887c035dd05d6c"
+   ],
+   "I saw you in the gallery. I can’t say how long you stayed.": [
+    3,
+    248400,
+    30240,
+    70983,
+    "b1bb3a44cc59fdca6f"
+   ],
+   "I can place them in the gallery. I can’t tell you where they went afterwards.": [
+    3,
+    278640,
+    40080,
+    94772,
+    "f88754e99b2524d3a5"
+   ],
+   "I saw Inez in the gallery. That was a while ago.": [
+    3,
+    318720,
+    27120,
+    63393,
+    "e5eb976762aa21329b"
+   ],
+   "I saw Vera in the gallery. That was a while ago.": [
+    3,
+    345840,
+    27120,
+    63432,
+    "cc9d086439fb9620c0"
+   ],
+   "I saw Ada in the gallery. That was a while ago.": [
+    3,
+    372960,
+    26880,
+    63167,
+    "5c1a2dd87f3f045832"
+   ],
+   "I saw Bram in the gallery. That was a while ago.": [
+    3,
+    399840,
+    26640,
+    62561,
+    "c11db946eeb767ed8a"
+   ],
+   "I saw Nell in the gallery. That was a while ago.": [
+    3,
+    426480,
+    25200,
+    59184,
+    "14f9bbdbaa40dda7b4"
+   ],
+   "I’m here in the pantry. Why do you ask?": [
+    3,
+    451680,
+    19200,
+    44736,
+    "13bd6cddd726552bc8"
+   ],
+   "I saw you in the pantry. I can’t say how long you stayed.": [
+    3,
+    470880,
+    30480,
+    71566,
+    "42a8d14129051a8d01"
+   ],
+   "I can place them in the pantry. I can’t tell you where they went afterwards.": [
+    3,
+    501360,
+    41040,
+    97046,
+    "2df2afa49eeae54e33"
+   ],
+   "I saw Inez in the pantry. That was a while ago.": [
+    3,
+    542400,
+    27120,
+    63659,
+    "77bdfa6f6bfc19d5d1"
+   ],
+   "I saw Vera in the pantry. That was a while ago.": [
+    3,
+    569520,
+    27120,
+    63391,
+    "a6c2f6614f45e7322e"
+   ],
+   "I saw Ada in the pantry. That was a while ago.": [
+    3,
+    596640,
+    27120,
+    63457,
+    "0343e6f4a46f5e6b31"
+   ],
+   "I saw Bram in the pantry. That was a while ago.": [
+    3,
+    623760,
+    25680,
+    60430,
+    "6d04a7e7d7d7de6dfd"
+   ],
+   "I saw Nell in the pantry. That was a while ago.": [
+    3,
+    649440,
+    25920,
+    60954,
+    "1fcf7e0ed307370d08"
+   ],
+   "I’m here in the music room. Why do you ask?": [
+    3,
+    675360,
+    21360,
+    49773,
+    "c18080c8a09761fb4f"
+   ],
+   "I saw you in the music room. I can’t say how long you stayed.": [
+    3,
+    696720,
+    34320,
+    81109,
+    "c18fe40d3ed6313d75"
+   ],
+   "I can place them in the music room. I can’t tell you where they went afterwards.": [
+    3,
+    731040,
+    42000,
+    99443,
+    "a77f26860519c6fd1e"
+   ],
+   "I saw Inez in the music room. That was a while ago.": [
+    3,
+    773040,
+    30000,
+    70637,
+    "17f496810a40f00b1e"
+   ],
+   "I saw Vera in the music room. That was a while ago.": [
+    3,
+    803040,
+    31440,
+    73930,
+    "8e5329ec89c5aa844a"
+   ],
+   "I saw Ada in the music room. That was a while ago.": [
+    3,
+    834480,
+    30000,
+    70356,
+    "ff91a1107e474dd00c"
+   ],
+   "I saw Bram in the music room. That was a while ago.": [
+    3,
+    864480,
+    29280,
+    68561,
+    "822fabeeca641b072c"
+   ],
+   "I saw Nell in the music room. That was a while ago.": [
+    3,
+    893760,
+    30000,
+    70631,
+    "8765fe495e0d65e2e1"
+   ],
+   "I’m here in the office. Why do you ask?": [
+    3,
+    923760,
+    19440,
+    45106,
+    "6cce1138518a6eda43"
+   ],
+   "I saw you in the office. I can’t say how long you stayed.": [
+    3,
+    943200,
+    30240,
+    70887,
+    "9d0886ec24c6a0d6c7"
+   ],
+   "I can place them in the office. I can’t tell you where they went afterwards.": [
+    3,
+    973440,
+    40320,
+    95518,
+    "02135f1ce29fdc7a6f"
+   ],
+   "I saw Inez in the office. That was a while ago.": [
+    3,
+    1013760,
+    26880,
+    63355,
+    "76004fdcc6f5e9e377"
+   ],
+   "I saw Vera in the office. That was a while ago.": [
+    3,
+    1040640,
+    26400,
+    61934,
+    "76bcc6fa6772d24ea6"
+   ],
+   "I saw Ada in the office. That was a while ago.": [
+    3,
+    1067040,
+    26160,
+    61266,
+    "7fdcfd5872edb96eab"
+   ],
+   "I saw Bram in the office. That was a while ago.": [
+    3,
+    1093200,
+    25680,
+    60069,
+    "656a99a29c7359589e"
+   ],
+   "I saw Nell in the office. That was a while ago.": [
+    3,
+    1118880,
+    25680,
+    60030,
+    "e5bb32bcc5af964576"
+   ],
+   "I saw you in the library. I can’t say how long you stayed.": [
+    3,
+    1144560,
+    31200,
+    73285,
+    "2059c3dab9b8a1b8df"
+   ],
+   "I can place them in the library. I can’t tell you where they went afterwards.": [
+    3,
+    1175760,
+    40560,
+    95974,
+    "c03029ed1fad03edeb"
+   ],
+   "I saw Inez in the library. That was a while ago.": [
+    3,
+    1216320,
+    28320,
+    66808,
+    "960fdec0bf2f4b7f2e"
+   ],
+   "I saw Vera in the library. That was a while ago.": [
+    3,
+    1244640,
+    27600,
+    65037,
+    "ccaa0c7b037d8f31c2"
+   ],
+   "I saw Ada in the library. That was a while ago.": [
+    3,
+    1272240,
+    27840,
+    65228,
+    "d6e093e706cfa07413"
+   ],
+   "I saw Bram in the library. That was a while ago.": [
+    3,
+    1300080,
+    27360,
+    64030,
+    "1b2dfdcc405930ad0e"
+   ],
+   "I saw Nell in the library. That was a while ago.": [
+    3,
+    1327440,
+    26640,
+    62714,
+    "9bca23a751bed23a05"
+   ],
+   "I’m here in the west landing. Why do you ask?": [
+    3,
+    1354080,
+    22800,
+    53337,
+    "670d2d3562e064ccd8"
+   ],
+   "I saw you in the west landing. I can’t say how long you stayed.": [
+    3,
+    1376880,
+    36240,
+    85308,
+    "4578685efb66b962f5"
+   ],
+   "I can place them in the west landing. I can’t tell you where they went afterwards.": [
+    3,
+    1413120,
+    44400,
+    104993,
+    "e37c184e055d65f402"
+   ],
+   "I saw Inez in the west landing. That was a while ago.": [
+    3,
+    1457520,
+    30960,
+    73028,
+    "6101e872d89681bb3d"
+   ],
+   "I saw Vera in the west landing. That was a while ago.": [
+    3,
+    1488480,
+    30960,
+    72877,
+    "42f76c5a0039b423f0"
+   ],
+   "I saw Ada in the west landing. That was a while ago.": [
+    3,
+    1519440,
+    30240,
+    71235,
+    "e83e186947770c1e5a"
+   ],
+   "I saw Bram in the west landing. That was a while ago.": [
+    3,
+    1549680,
+    30000,
+    70360,
+    "9a4e2677b1e457724a"
+   ],
+   "I saw Nell in the west landing. That was a while ago.": [
+    3,
+    1579680,
+    29280,
+    68612,
+    "6616a66e22e16a3a5a"
+   ],
+   "I’m here in the winter garden. Why do you ask?": [
+    3,
+    1608960,
+    22800,
+    53314,
+    "38533f4f7f456d6d54"
+   ],
+   "I saw you in the winter garden. I can’t say how long you stayed.": [
+    3,
+    1631760,
+    36000,
+    84730,
+    "1b1c8f7739d48e516c"
+   ],
+   "I can place them in the winter garden. I can’t tell you where they went afterwards.": [
+    3,
+    1667760,
+    43920,
+    103838,
+    "ea50924924a1f11cfc"
+   ],
+   "I saw Inez in the winter garden. That was a while ago.": [
+    3,
+    1711680,
+    31200,
+    73383,
+    "43f7828fc96e755045"
+   ],
+   "I saw Vera in the winter garden. That was a while ago.": [
+    3,
+    1742880,
+    31440,
+    74252,
+    "6b2f004b54525cfc90"
+   ],
+   "I saw Ada in the winter garden. That was a while ago.": [
+    4,
+    0,
+    29760,
+    69827,
+    "d55cce48231375b9ab"
+   ],
+   "I saw Bram in the winter garden. That was a while ago.": [
+    4,
+    29760,
+    30240,
+    71254,
+    "9543b330e4c7436b13"
+   ],
+   "I saw Nell in the winter garden. That was a while ago.": [
+    4,
+    60000,
+    29520,
+    69454,
+    "fe7a5331109842f667"
+   ],
+   "I’m here in the east landing. Why do you ask?": [
+    4,
+    89520,
+    22800,
+    53136,
+    "cf8a5b90ff2807f1cc"
+   ],
+   "I saw you in the east landing. I can’t say how long you stayed.": [
+    4,
+    112320,
+    36480,
+    85961,
+    "a03868cf9530071164"
+   ],
+   "I can place them in the east landing. I can’t tell you where they went afterwards.": [
+    4,
+    148800,
+    44400,
+    104994,
+    "d4ab9cea436eb8b3ba"
+   ],
+   "I saw Inez in the east landing. That was a while ago.": [
+    4,
+    193200,
+    31680,
+    74791,
+    "be47af4491fe69543a"
+   ],
+   "I saw Vera in the east landing. That was a while ago.": [
+    4,
+    224880,
+    31440,
+    74236,
+    "43ed81385c2dbc818b"
+   ],
+   "I saw Ada in the east landing. That was a while ago.": [
+    4,
+    256320,
+    30480,
+    71850,
+    "977e1363bdb706e4d7"
+   ],
+   "I saw Bram in the east landing. That was a while ago.": [
+    4,
+    286800,
+    30240,
+    71232,
+    "58bfbf331ca60a06d4"
+   ],
+   "I saw Nell in the east landing. That was a while ago.": [
+    4,
+    317040,
+    30000,
+    70635,
+    "a68420087a2a46b2e7"
+   ],
+   "Inez confirms it.": [
+    4,
+    347040,
+    10320,
+    23340,
+    "a761efd9b9484514c0"
+   ],
+   "Inez says you weren’t together.": [
+    4,
+    357360,
+    13200,
+    30101,
+    "6c61af00e404b1d344"
+   ],
+   "Inez can’t confirm that.": [
+    4,
+    370560,
+    13680,
+    31286,
+    "eb7f55e10f9c1e01ef"
+   ],
+   "Inez told me,": [
+    4,
+    384240,
+    9600,
+    21343,
+    "0c21a7bb9636e18dcb"
+   ],
+   "Ask Inez about this.": [
+    4,
+    393840,
+    12000,
+    27345,
+    "cf6f044f3d434db999"
+   ],
+   "Vera confirms it.": [
+    4,
+    405840,
+    11520,
+    26278,
+    "d56433587808ae43f7"
+   ],
+   "Vera says you weren’t together.": [
+    4,
+    417360,
+    13680,
+    31387,
+    "684f3d5a1f438f5aa1"
+   ],
+   "Vera can’t confirm that.": [
+    4,
+    431040,
+    13440,
+    30996,
+    "f1d2aca406df10b6ca"
+   ],
+   "Vera told me,": [
+    4,
+    444480,
+    9600,
+    21602,
+    "b234bcd949d1bcf4b4"
+   ],
+   "Ask Vera about this.": [
+    4,
+    454080,
+    12240,
+    27697,
+    "f4082737321af23cd9"
+   ],
+   "Ada confirms it.": [
+    4,
+    466320,
+    10320,
+    23157,
+    "cf7fbb7aa32c46a722"
+   ],
+   "Ada says you weren’t together.": [
+    4,
+    476640,
+    13680,
+    31512,
+    "9aa95338d31cfba48a"
+   ],
+   "Ada can’t confirm that.": [
+    4,
+    490320,
+    13440,
+    30928,
+    "6f6c50d465ed970de1"
+   ],
+   "Ada told me,": [
+    4,
+    503760,
+    9360,
+    21242,
+    "c7349d00bcd381902d"
+   ],
+   "Ask Ada about this.": [
+    4,
+    513120,
+    11760,
+    27020,
+    "2b5217fd8b6351980f"
+   ],
+   "Bram confirms it.": [
+    4,
+    524880,
+    11040,
+    24976,
+    "4e273ce7ddc3ba490c"
+   ],
+   "Bram says you weren’t together.": [
+    4,
+    535920,
+    13440,
+    31059,
+    "add96b0fd631f4a40f"
+   ],
+   "Bram can’t confirm that.": [
+    4,
+    549360,
+    13680,
+    31334,
+    "2ac88e25a7d0e1af7e"
+   ],
+   "Bram told me,": [
+    4,
+    563040,
+    9600,
+    21435,
+    "a1f864e25c842b8877"
+   ],
+   "Ask Bram about this.": [
+    4,
+    572640,
+    12480,
+    28261,
+    "56739536891560542d"
+   ],
+   "Nell confirms it.": [
+    4,
+    585120,
+    10800,
+    24355,
+    "ac3644d50088616c53"
+   ],
+   "Nell says you weren’t together.": [
+    4,
+    595920,
+    12960,
+    29719,
+    "ba441bae21ea616ccb"
+   ],
+   "Nell can’t confirm that.": [
+    4,
+    608880,
+    13200,
+    30057,
+    "4516fe90dbe08f21f0"
+   ],
+   "Nell told me,": [
+    4,
+    622080,
+    9120,
+    20353,
+    "5c9d73fc7d678d9398"
+   ],
+   "Ask Nell about this.": [
+    4,
+    631200,
+    11280,
+    25361,
+    "b230e404477ac63aea"
+   ],
+   "You asked me,": [
+    4,
+    642480,
+    8400,
+    18654,
+    "dd46dc8e889c40a961"
+   ],
+   "You said,": [
+    4,
+    650880,
+    6720,
+    14420,
+    "0f7dc66852370ea233"
+   ],
+   "You heard me.": [
+    4,
+    657600,
+    8160,
+    18005,
+    "e3643b20f2992ba529"
+   ],
+   "Last time you said,": [
+    4,
+    665760,
+    10320,
+    23544,
+    "e4414e72d25c182417"
+   ],
+   "Is that still your account?": [
+    4,
+    676080,
+    11760,
+    26630,
+    "b254f8dec5858d3701"
+   ],
+   "That changes things.": [
+    4,
+    687840,
+    11520,
+    26059,
+    "c8b0fd9508a3b6514d"
+   ],
+   "I saw you open the private drawer.": [
+    4,
+    699360,
+    17520,
+    40422,
+    "1b556a22f9dfcbc1db"
+   ],
+   "I saw you tear up a paper.": [
+    4,
+    716880,
+    14160,
+    32625,
+    "a791467709fc6b5ce6"
+   ],
+   "You slipped something into your pocket.": [
+    4,
+    731040,
+    16560,
+    38517,
+    "21c0d4448a7efce075"
+   ],
+   "You stopped to listen at the door.": [
+    4,
+    747600,
+    15120,
+    34813,
+    "26b82fb66c5e27a9e3"
+   ],
+   "I saw you move the glass.": [
+    4,
+    762720,
+    12720,
+    28847,
+    "a47cbd89bad88176c3"
+   ],
+   "We’ve crossed paths twice now.": [
+    4,
+    775440,
+    15360,
+    35407,
+    "6fa6971b8b63f30590"
+   ],
+   "I saw you near the desk.": [
+    4,
+    790800,
+    12240,
+    27745,
+    "8ef6fd93bff428fa45"
+   ],
+   "I saw the watch in your hand.": [
+    4,
+    803040,
+    14400,
+    33395,
+    "c51cb5ebd56adda7fb"
+   ],
+   "You two have spoken more than once.": [
+    4,
+    817440,
+    16800,
+    38858,
+    "5322e6de9f50eef6f2"
+   ],
+   "We’ve been over this 3 times. Give me a moment.": [
+    4,
+    834240,
+    25680,
+    60146,
+    "05ff887901219693df"
+   ],
+   "That’s 4 times you’ve asked. I’m done with that subject.": [
+    4,
+    859920,
+    29520,
+    69669,
+    "2e4f5ccb64397afdcf"
+   ],
+   "We’ve been over this 4 times. Give me a moment.": [
+    4,
+    889440,
+    25440,
+    59506,
+    "a8df9fc0d8c8b18558"
+   ],
+   "That’s 5 times you’ve asked. I’m done with that subject.": [
+    4,
+    914880,
+    30480,
+    71505,
+    "5830130f26fbfb9ddd"
+   ],
+   "We’ve been over this 5 times. Give me a moment.": [
+    4,
+    945360,
+    26400,
+    61884,
+    "efc8fa05d42594b286"
+   ],
+   "That’s 6 times you’ve asked. I’m done with that subject.": [
+    4,
+    971760,
+    29760,
+    70230,
+    "1a332b771e00ad8200"
+   ],
+   "We’ve been over this 6 times. Give me a moment.": [
+    4,
+    1001520,
+    26400,
+    61905,
+    "c78b8f21ea855002a6"
+   ],
+   "That’s 7 times you’ve asked. I’m done with that subject.": [
+    4,
+    1027920,
+    30960,
+    73080,
+    "a471f62b9b86b2cf18"
+   ],
+   "We’ve been over this 7 times. Give me a moment.": [
+    4,
+    1058880,
+    27360,
+    64221,
+    "5550f913d032fb530c"
+   ],
+   "That’s 8 times you’ve asked. I’m done with that subject.": [
+    4,
+    1086240,
+    29520,
+    69579,
+    "285d85bbbd3d2769b9"
+   ],
+   "We’ve been over this 8 times. Give me a moment.": [
+    4,
+    1115760,
+    26640,
+    62542,
+    "c52f98fe6ed9537d56"
+   ],
+   "That’s 9 times you’ve asked. I’m done with that subject.": [
+    4,
+    1142400,
+    30480,
+    71890,
+    "31640895441f66b10d"
+   ],
+   "We’ve been over this 9 times. Give me a moment.": [
+    4,
+    1172880,
+    26880,
+    63082,
+    "3b39202ace5c828535"
+   ],
+   "That’s 10 times you’ve asked. I’m done with that subject.": [
+    4,
+    1199760,
+    29520,
+    69624,
+    "fc4fdde5537dcfcdae"
+   ],
+   "We’ve been over this 10 times. Give me a moment.": [
+    4,
+    1229280,
+    26640,
+    62488,
+    "05893de55facb06d07"
    ]
   }
  },
@@ -7986,7 +12372,9 @@
   "files": [
    "dialogue-5-a87665d18e4845.bin",
    "dialogue-5-570707dd2a7df5.bin",
-   "dialogue-5-d37c6fdf3d898f.bin"
+   "dialogue-5-d37c6fdf3d898f.bin",
+   "dialogue-5-25af421899f375.bin",
+   "dialogue-5-3c526da7c2f390.bin"
   ],
   "rows": {
    "Mind the step into the pantry. It comes as a surprise even when you know it’s there.": [
@@ -9535,6 +13923,881 @@
     17280,
     40014,
     "2d5ec9c9f2241bbe4e"
+   ],
+   "I saw you in the dining room. I can’t say how long you stayed.": [
+    3,
+    0,
+    34560,
+    81677,
+    "b555fac2f0601a14ae"
+   ],
+   "I can place them in the dining room. I can’t tell you where they went afterwards.": [
+    3,
+    34560,
+    42960,
+    101546,
+    "fa1333cb1876d38426"
+   ],
+   "I saw Inez in the dining room. That was a while ago.": [
+    3,
+    77520,
+    31920,
+    75092,
+    "8c2428ca4e69d1a704"
+   ],
+   "I saw Vera in the dining room. That was a while ago.": [
+    3,
+    109440,
+    31680,
+    74579,
+    "f929f1292863826ea5"
+   ],
+   "I saw Ada in the dining room. That was a while ago.": [
+    3,
+    141120,
+    30960,
+    73140,
+    "f975984c04cb24f46d"
+   ],
+   "I saw Bram in the dining room. That was a while ago.": [
+    3,
+    172080,
+    31440,
+    74231,
+    "ed2325f30f489a7f90"
+   ],
+   "I saw Luc in the dining room. That was a while ago.": [
+    3,
+    203520,
+    31200,
+    73368,
+    "f41a772a5a1327f0fa"
+   ],
+   "I’m here in the gallery. Why do you ask?": [
+    3,
+    234720,
+    21360,
+    50010,
+    "2e991c3fe6e5342d3f"
+   ],
+   "I saw you in the gallery. I can’t say how long you stayed.": [
+    3,
+    256080,
+    31200,
+    73577,
+    "637b56fc260976459a"
+   ],
+   "I can place them in the gallery. I can’t tell you where they went afterwards.": [
+    3,
+    287280,
+    39600,
+    93771,
+    "ebb9a7750d68b631a0"
+   ],
+   "I saw Inez in the gallery. That was a while ago.": [
+    3,
+    326880,
+    28320,
+    66446,
+    "c6ff795410806615e4"
+   ],
+   "I saw Vera in the gallery. That was a while ago.": [
+    3,
+    355200,
+    29520,
+    69237,
+    "1da84c967d5dfae7b5"
+   ],
+   "I saw Ada in the gallery. That was a while ago.": [
+    3,
+    384720,
+    28800,
+    67457,
+    "b4074cccbce7f5477f"
+   ],
+   "I saw Bram in the gallery. That was a while ago.": [
+    3,
+    413520,
+    27840,
+    65299,
+    "b389991460f8d73ead"
+   ],
+   "I saw Luc in the gallery. That was a while ago.": [
+    3,
+    441360,
+    26880,
+    63132,
+    "5e373c4a8d62bcbb2d"
+   ],
+   "I’m here in the pantry. Why do you ask?": [
+    3,
+    468240,
+    21840,
+    50977,
+    "d1408ce829e6cd8327"
+   ],
+   "I saw you in the pantry. I can’t say how long you stayed.": [
+    3,
+    490080,
+    32160,
+    75981,
+    "50f4cac8d860e6ac26"
+   ],
+   "I can place them in the pantry. I can’t tell you where they went afterwards.": [
+    3,
+    522240,
+    40080,
+    94934,
+    "607b3287d8a6e64af2"
+   ],
+   "I saw Inez in the pantry. That was a while ago.": [
+    3,
+    562320,
+    28320,
+    66698,
+    "a0d2c2a78c01c2f5da"
+   ],
+   "I saw Vera in the pantry. That was a while ago.": [
+    3,
+    590640,
+    29760,
+    69779,
+    "7cd619b4445c6b3372"
+   ],
+   "I saw Ada in the pantry. That was a while ago.": [
+    3,
+    620400,
+    29040,
+    68377,
+    "9eac1478fc0d5469c6"
+   ],
+   "I saw Bram in the pantry. That was a while ago.": [
+    3,
+    649440,
+    27600,
+    64971,
+    "5376356fc311aa4217"
+   ],
+   "I saw Luc in the pantry. That was a while ago.": [
+    3,
+    677040,
+    27600,
+    64776,
+    "b8b2a9823afd075a2c"
+   ],
+   "I’m here in the music room. Why do you ask?": [
+    3,
+    704640,
+    24240,
+    56709,
+    "bba84bb1497a516838"
+   ],
+   "I saw you in the music room. I can’t say how long you stayed.": [
+    3,
+    728880,
+    34080,
+    80110,
+    "5c29ae695e4a24f276"
+   ],
+   "I can place them in the music room. I can’t tell you where they went afterwards.": [
+    3,
+    762960,
+    42720,
+    100916,
+    "92138519d7f89e6439"
+   ],
+   "I saw Inez in the music room. That was a while ago.": [
+    3,
+    805680,
+    31200,
+    73285,
+    "d9e80577b4c30899b2"
+   ],
+   "I saw Vera in the music room. That was a while ago.": [
+    3,
+    836880,
+    32160,
+    75702,
+    "a7e7a99d6e1573f0e5"
+   ],
+   "I saw Ada in the music room. That was a while ago.": [
+    3,
+    869040,
+    30960,
+    73044,
+    "9c4a3308500817b7d3"
+   ],
+   "I saw Bram in the music room. That was a while ago.": [
+    3,
+    900000,
+    30960,
+    72721,
+    "00b2705b298887a693"
+   ],
+   "I saw Luc in the music room. That was a while ago.": [
+    3,
+    930960,
+    30720,
+    72155,
+    "f86daf7756a72cd68e"
+   ],
+   "I’m here in the office. Why do you ask?": [
+    3,
+    961680,
+    22560,
+    52520,
+    "3073cacb66f22bbdec"
+   ],
+   "I saw you in the office. I can’t say how long you stayed.": [
+    3,
+    984240,
+    32640,
+    76867,
+    "05c61ab9e249abc2df"
+   ],
+   "I can place them in the office. I can’t tell you where they went afterwards.": [
+    3,
+    1016880,
+    39840,
+    93989,
+    "03a4aff08fa7e2de18"
+   ],
+   "I saw Inez in the office. That was a while ago.": [
+    3,
+    1056720,
+    28800,
+    67659,
+    "2383533ea2569b7326"
+   ],
+   "I saw Vera in the office. That was a while ago.": [
+    3,
+    1085520,
+    28320,
+    66414,
+    "8179a06ecea9f5d6e7"
+   ],
+   "I saw Ada in the office. That was a while ago.": [
+    3,
+    1113840,
+    28800,
+    67886,
+    "bc0ac900ee1da450ef"
+   ],
+   "I saw Bram in the office. That was a while ago.": [
+    3,
+    1142640,
+    27840,
+    65583,
+    "8d1de3d9f5e4dfa281"
+   ],
+   "I saw Luc in the office. That was a while ago.": [
+    3,
+    1170480,
+    26880,
+    63258,
+    "5f7117cd76b09bcfb4"
+   ],
+   "I saw you in the library. I can’t say how long you stayed.": [
+    3,
+    1197360,
+    32160,
+    75883,
+    "69b863212c7c4a887c"
+   ],
+   "I can place them in the library. I can’t tell you where they went afterwards.": [
+    3,
+    1229520,
+    41040,
+    97293,
+    "100b740821e3fc20b2"
+   ],
+   "I saw Inez in the library. That was a while ago.": [
+    3,
+    1270560,
+    30240,
+    70881,
+    "8b35445c578cb21ac4"
+   ],
+   "I saw Vera in the library. That was a while ago.": [
+    3,
+    1300800,
+    29280,
+    68595,
+    "ec6cd963bfe4f22a32"
+   ],
+   "I saw Ada in the library. That was a while ago.": [
+    3,
+    1330080,
+    29520,
+    69509,
+    "aaf7aa07dd3a9263fe"
+   ],
+   "I saw Bram in the library. That was a while ago.": [
+    3,
+    1359600,
+    29280,
+    69098,
+    "fa44032a161473ad8e"
+   ],
+   "I saw Luc in the library. That was a while ago.": [
+    3,
+    1388880,
+    28800,
+    67737,
+    "3588a81c4d7f90b031"
+   ],
+   "I’m here in the west landing. Why do you ask?": [
+    3,
+    1417680,
+    24480,
+    57192,
+    "c86b83f3c15dbe78d4"
+   ],
+   "I saw you in the west landing. I can’t say how long you stayed.": [
+    3,
+    1442160,
+    36960,
+    87025,
+    "c5d81c8e6336df2d11"
+   ],
+   "I can place them in the west landing. I can’t tell you where they went afterwards.": [
+    3,
+    1479120,
+    44400,
+    105095,
+    "d5a30c88efe2f0cd63"
+   ],
+   "I saw Inez in the west landing. That was a while ago.": [
+    3,
+    1523520,
+    33600,
+    79247,
+    "69e28eac19125d7cc0"
+   ],
+   "I saw Vera in the west landing. That was a while ago.": [
+    3,
+    1557120,
+    32160,
+    76030,
+    "782e1ac3e28b4234cb"
+   ],
+   "I saw Ada in the west landing. That was a while ago.": [
+    3,
+    1589280,
+    32880,
+    77261,
+    "4e4f34177eeb66521d"
+   ],
+   "I saw Bram in the west landing. That was a while ago.": [
+    3,
+    1622160,
+    32880,
+    77234,
+    "1aecec9b0e2aa9688f"
+   ],
+   "I saw Luc in the west landing. That was a while ago.": [
+    3,
+    1655040,
+    31440,
+    74256,
+    "4a4087bf923840ff05"
+   ],
+   "I’m here in the winter garden. Why do you ask?": [
+    3,
+    1686480,
+    24720,
+    57877,
+    "0495b524d965024bbe"
+   ],
+   "I saw you in the winter garden. I can’t say how long you stayed.": [
+    3,
+    1711200,
+    35520,
+    83734,
+    "f6a8c48fb37e6b0ebe"
+   ],
+   "I can place them in the winter garden. I can’t tell you where they went afterwards.": [
+    3,
+    1746720,
+    44400,
+    105145,
+    "c997d8401f6cf5612e"
+   ],
+   "I saw Inez in the winter garden. That was a while ago.": [
+    4,
+    0,
+    32400,
+    76270,
+    "da043c90c58a4abb63"
+   ],
+   "I saw Vera in the winter garden. That was a while ago.": [
+    4,
+    32400,
+    32880,
+    77381,
+    "c794bdcc4636d7ecaa"
+   ],
+   "I saw Ada in the winter garden. That was a while ago.": [
+    4,
+    65280,
+    31680,
+    74860,
+    "823feeeb4553a64845"
+   ],
+   "I saw Bram in the winter garden. That was a while ago.": [
+    4,
+    96960,
+    32400,
+    76366,
+    "492976e4a7a372b700"
+   ],
+   "I saw Luc in the winter garden. That was a while ago.": [
+    4,
+    129360,
+    30960,
+    72812,
+    "161c2799b7f6970cf8"
+   ],
+   "I’m here in the east landing. Why do you ask?": [
+    4,
+    160320,
+    25440,
+    59607,
+    "e7207da83462368c44"
+   ],
+   "I saw you in the east landing. I can’t say how long you stayed.": [
+    4,
+    185760,
+    36240,
+    85459,
+    "7b3a1cbc1c0876e2c3"
+   ],
+   "I can place them in the east landing. I can’t tell you where they went afterwards.": [
+    4,
+    222000,
+    44640,
+    105654,
+    "e37bcf53ecbfd1ec4a"
+   ],
+   "I saw Inez in the east landing. That was a while ago.": [
+    4,
+    266640,
+    33360,
+    78426,
+    "5f4a395120e89f9b24"
+   ],
+   "I saw Vera in the east landing. That was a while ago.": [
+    4,
+    300000,
+    33360,
+    78660,
+    "0226cf6d08f1dcc8db"
+   ],
+   "I saw Ada in the east landing. That was a while ago.": [
+    4,
+    333360,
+    32400,
+    76320,
+    "1f0ff39ac072714e95"
+   ],
+   "I saw Bram in the east landing. That was a while ago.": [
+    4,
+    365760,
+    32880,
+    77457,
+    "5cf279fdd62752e43b"
+   ],
+   "I saw Luc in the east landing. That was a while ago.": [
+    4,
+    398640,
+    32160,
+    75598,
+    "845de16653bbdd4f46"
+   ],
+   "Inez confirms it.": [
+    4,
+    430800,
+    15600,
+    35806,
+    "d6c96e46dfb4dec857"
+   ],
+   "Inez says you weren’t together.": [
+    4,
+    446400,
+    18000,
+    41905,
+    "a6a12ecfe84b2e1677"
+   ],
+   "Inez can’t confirm that.": [
+    4,
+    464400,
+    17520,
+    40688,
+    "b5d7ec254c25f7aa7f"
+   ],
+   "Inez told me,": [
+    4,
+    481920,
+    13920,
+    31692,
+    "1ed206b468eeca91a5"
+   ],
+   "Ask Inez about this.": [
+    4,
+    495840,
+    16560,
+    38366,
+    "d7831afd781372623d"
+   ],
+   "Vera confirms it.": [
+    4,
+    512400,
+    15840,
+    36317,
+    "8c248accaf2d6f07c4"
+   ],
+   "Vera says you weren’t together.": [
+    4,
+    528240,
+    17520,
+    40856,
+    "f51e117e68b2417603"
+   ],
+   "Vera can’t confirm that.": [
+    4,
+    545760,
+    18240,
+    42228,
+    "d32b61cc1e96014999"
+   ],
+   "Vera told me,": [
+    4,
+    564000,
+    13680,
+    31436,
+    "435f030f54273a6a61"
+   ],
+   "Ask Vera about this.": [
+    4,
+    577680,
+    16560,
+    38223,
+    "1c29bd6464b947997b"
+   ],
+   "Ada confirms it.": [
+    4,
+    594240,
+    15120,
+    34848,
+    "187ce2efd79e0e5267"
+   ],
+   "Ada says you weren’t together.": [
+    4,
+    609360,
+    17280,
+    40259,
+    "9be7137742f994db32"
+   ],
+   "Ada can’t confirm that.": [
+    4,
+    626640,
+    17280,
+    39805,
+    "b7b32f8fff2ca85a17"
+   ],
+   "Ada told me,": [
+    4,
+    643920,
+    13920,
+    31742,
+    "7054601bf9d0b52d85"
+   ],
+   "Ask Ada about this.": [
+    4,
+    657840,
+    17280,
+    39819,
+    "4c6c24f2b95826ae2f"
+   ],
+   "Bram confirms it.": [
+    4,
+    675120,
+    15120,
+    34668,
+    "c2ca45caa991915bd5"
+   ],
+   "Bram says you weren’t together.": [
+    4,
+    690240,
+    17520,
+    40352,
+    "9071ce1c670941d28d"
+   ],
+   "Bram can’t confirm that.": [
+    4,
+    707760,
+    17280,
+    40225,
+    "a3ee59fcf885e675a1"
+   ],
+   "Bram told me,": [
+    4,
+    725040,
+    13440,
+    30721,
+    "423d6c6d2641f9a3cd"
+   ],
+   "Ask Bram about this.": [
+    4,
+    738480,
+    16320,
+    37741,
+    "8b40d466d8e411c184"
+   ],
+   "Luc confirms it.": [
+    4,
+    754800,
+    14880,
+    34256,
+    "43020b0eb2258099a4"
+   ],
+   "Luc says you weren’t together.": [
+    4,
+    769680,
+    17280,
+    39931,
+    "ef069b76251c33aafa"
+   ],
+   "Luc can’t confirm that.": [
+    4,
+    786960,
+    17040,
+    39631,
+    "6d866cc044c4081f34"
+   ],
+   "Luc told me,": [
+    4,
+    804000,
+    12240,
+    28068,
+    "c642b95404cf606828"
+   ],
+   "Ask Luc about this.": [
+    4,
+    816240,
+    16320,
+    37454,
+    "fdd02c7bf236228d9b"
+   ],
+   "You asked me,": [
+    4,
+    832560,
+    12240,
+    27890,
+    "158b21f6a9a791ed1a"
+   ],
+   "You said,": [
+    4,
+    844800,
+    8640,
+    19560,
+    "1256dcb4ee2f27b372"
+   ],
+   "You heard me.": [
+    4,
+    853440,
+    12000,
+    27568,
+    "751ee09943fccde80d"
+   ],
+   "Last time you said,": [
+    4,
+    865440,
+    14640,
+    33449,
+    "722a448745c9f5247f"
+   ],
+   "Is that still your account?": [
+    4,
+    880080,
+    18000,
+    41705,
+    "b3e6ca5ab78df9cedf"
+   ],
+   "That changes things.": [
+    4,
+    898080,
+    16320,
+    37497,
+    "529c5c9eb1950f7773"
+   ],
+   "I saw you open the private drawer.": [
+    4,
+    914400,
+    20880,
+    48947,
+    "56e24c688c9651d0eb"
+   ],
+   "I saw you tear up a paper.": [
+    4,
+    935280,
+    18240,
+    42103,
+    "6060bfea470f701169"
+   ],
+   "You slipped something into your pocket.": [
+    4,
+    953520,
+    21120,
+    49512,
+    "0b550a54c24376d481"
+   ],
+   "You stopped to listen at the door.": [
+    4,
+    974640,
+    18960,
+    44017,
+    "1b8bcc934bac218bc0"
+   ],
+   "I saw you move the glass.": [
+    4,
+    993600,
+    16320,
+    37969,
+    "6d78515428aa1f50b6"
+   ],
+   "We’ve crossed paths twice now.": [
+    4,
+    1009920,
+    19680,
+    45722,
+    "b09b205012754ea390"
+   ],
+   "I saw you near the desk.": [
+    4,
+    1029600,
+    17040,
+    39430,
+    "8e96e984ae851d80c0"
+   ],
+   "I saw the watch in your hand.": [
+    4,
+    1046640,
+    19200,
+    44745,
+    "fe24c4f0629333cbaf"
+   ],
+   "You two have spoken more than once.": [
+    4,
+    1065840,
+    20640,
+    48112,
+    "6795cd410e34ef9667"
+   ],
+   "We’ve been over this 3 times. Give me a moment.": [
+    4,
+    1086480,
+    27600,
+    64642,
+    "cee557665bba53a734"
+   ],
+   "That’s 4 times you’ve asked. I’m done with that subject.": [
+    4,
+    1114080,
+    31920,
+    75165,
+    "cc68b3468c8ff22e51"
+   ],
+   "We’ve been over this 4 times. Give me a moment.": [
+    4,
+    1146000,
+    25920,
+    60804,
+    "9c41f844c5a00ad221"
+   ],
+   "That’s 5 times you’ve asked. I’m done with that subject.": [
+    4,
+    1171920,
+    32640,
+    76844,
+    "4a3b61fa2aae0b66da"
+   ],
+   "We’ve been over this 5 times. Give me a moment.": [
+    4,
+    1204560,
+    26400,
+    61698,
+    "c42ff37e43cc9647cf"
+   ],
+   "That’s 6 times you’ve asked. I’m done with that subject.": [
+    4,
+    1230960,
+    31920,
+    75276,
+    "4a63cd64434c18c72d"
+   ],
+   "We’ve been over this 6 times. Give me a moment.": [
+    4,
+    1262880,
+    26880,
+    63316,
+    "d6671e866151379844"
+   ],
+   "That’s 7 times you’ve asked. I’m done with that subject.": [
+    4,
+    1289760,
+    34080,
+    80269,
+    "fe114f4edc2e96001e"
+   ],
+   "We’ve been over this 7 times. Give me a moment.": [
+    4,
+    1323840,
+    27840,
+    65529,
+    "0191047745e13cb05d"
+   ],
+   "That’s 8 times you’ve asked. I’m done with that subject.": [
+    4,
+    1351680,
+    31920,
+    75114,
+    "32e07bc48c8e670e8a"
+   ],
+   "We’ve been over this 8 times. Give me a moment.": [
+    4,
+    1383600,
+    26880,
+    63255,
+    "dde49b568bb192266f"
+   ],
+   "That’s 9 times you’ve asked. I’m done with that subject.": [
+    4,
+    1410480,
+    33360,
+    78786,
+    "963c02400ca4c88441"
+   ],
+   "We’ve been over this 9 times. Give me a moment.": [
+    4,
+    1443840,
+    27600,
+    64585,
+    "e63f5f558a325e06a7"
+   ],
+   "That’s 10 times you’ve asked. I’m done with that subject.": [
+    4,
+    1471440,
+    32640,
+    76918,
+    "7f2842dc8525453feb"
+   ],
+   "We’ve been over this 10 times. Give me a moment.": [
+    4,
+    1504080,
+    26400,
+    61644,
+    "228a17070312d4e9cc"
    ]
   }
  },

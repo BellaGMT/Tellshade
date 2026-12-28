@@ -1,6 +1,14 @@
 # Listening and timing report
 
-## Episode one · provisional Kokoro cast
+## Fast interviews · public build
+
+There are now 2,119 role-specific recordings in 33 banks, including 750 new lines for locations, witnesses and follow-ups. Chromium successfully decoded all 2,119 with zero missing or silent entries. Together they contain 81 minutes 39 seconds of audio and take 50,352,240 bytes. A full sweep on localhost measured 12.6 ms p95 retrieval and decode and 156.6 ms at worst.
+
+With the local server running, use `node tools/check-interviews.mjs` and `node tools/check-interviews.mjs --recall` after the setup below. In Chromium on Linux, 30 questions typed as Inez across five computer guests returned the expected voice. The median time between Enter and the first audio sample over the detector threshold was 15 ms, p95 was 18 ms and the slowest was 26 ms. The test left a 330 ms typing pause before Enter for prediction, checked that the draft did not change game state and measured the actual reply through the dialogue output. These are local, warmed measurements. They exclude network transfer, physical speaker latency and Bluetooth buffering.
+
+In two separate recall tests, Vera began the recorded words introducing the player's question within 15 ms. The actual custom quotation began 3.5–4.5 seconds after Enter, leaving an audible pause on this CPU. Fully novel speech can still take several seconds, especially without time to prepare. Recasting a character may require new synthesis until that role is prepared. The offline single-file edition supports the released recordings and captions for unrecorded lines. The live and server versions support the optional speech engine.
+
+## Earlier baseline · episode one
 
 The build includes 1,369 distinct role and line combinations in 20 compressed banks (30,636,480 bytes). Headless desktop Chromium on Linux decoded all of them through the game, totaling 49 minutes 35 seconds of speech. All produced non-silent audio and mouth curves. No lines were missing from the release manifest. The latest measured first sample above 0.008 amplitude arrived at 38.7 ms. The studio archive and nonverbal sounds are separate from spoken lines.
 

@@ -31,3 +31,11 @@ Public scripted auditions can use a persistent cache capped at 8, 24 or 48 clips
 game/production.js resolves exact role, text, rate, spacing and pronunciation matches. It holds up to ten compressed banks and 36 decoded lines in memory, with two concurrent speculative reads. game/performance.js owns the current line, subtitle gate, transport and cancellation token. game/curve.js measures short speech windows. Speech is routed separately from the ducked environmental bus. The recorded cast can be saved in Voice setup. The server still handles shared sessions.
 
 Recasting changes the lookup key. The client drops the affected memory entries and browser role cache. Installed speech prepares new lines on demand or through the Cast sheet. Public role caches hold scripted responses. Custom text uses memory only. Changing the release version starts a new cast draft.
+
+## Fast interviews
+
+Opening a conversation starts fetching that speaker's banks. While a solo player types, the game checks a disposable snapshot after 140 ms of inactivity. This step cannot publish a message, display an answer, advance the investigation or play a sound. Multiplayer drafts stay on the device. Only the final accepted reply is played. The approval and testimony rules in the simulation are unchanged.
+
+The phrase planner prefers an exact whole take. It can also start a quoted statement with the recorded words introducing that actual quotation. A loaded Kokoro worker can prepare a previous question for recall and share up to eight recent sentence results in memory. No user recordings are added to the public banks. A changed assignment that does not match the original take uses its own prepared audio or requires local generation.
+
+For new authored variants, run `node tools/interview-lines.mjs` then `python tools/dialogue.py --append --jobs 4` with the dependencies from VOICE_CASTING.md. Append mode requires unchanged voice profiles and preserves previous banks. Use a full role build for a changed script, directed replacement, or recast.

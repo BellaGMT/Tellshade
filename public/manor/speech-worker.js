@@ -88,17 +88,41 @@ function curve(wav,text,rate=24000){
  }
  return ['',wav.length/rate,mask,syllables,env]
 }
+// Share the same synthesis promise when Submit arrives during preparation.
+// Keep only a few recent sentences, in this worker's memory, never on disk.
+const recent=new Map()
+function segments(t){
+ return (t.match(/[^.!?;\n]{1,200}(?:[.!?;]+|\s|$)|\S{1,200}/g)||[t]).map(x=>x.trim()).filter(Boolean)
+}
+function infer(m,text){
+ const key=JSON.stringify([m.voice,m.speed,text])
+ if(recent.has(key))return recent.get(key)
+ const work=tts.generate(text,{voice:m.voice,speed:m.speed})
+ recent.set(key,work)
+ if(recent.size>8)recent.delete(recent.keys().next().value)
+ work.catch(()=>recent.delete(key))
+ return work
+}
+let ahead=0
 self.onmessage=async({data:m})=>{
  try{
   if(m.type==='boot'){install=start(m);await install;return}
-  if(m.type==='cancel'){active=0;return}
+  if(m.type==='cancel'){active=0;ahead++;return}
+  if(m.type==='ahead'){
+   const token=++ahead
+   await install
+   const first=segments(m.text)[0]
+   if(first&&token===ahead)await infer(m,first).catch(()=>{})
+   return
+  }
+  ahead++
   active=m.id;await install
   const startAt=performance.now(),parts=[]
-  const chunks=m.text.match(/[^.!?;\n]{1,200}(?:[.!?;]+|\s|$)|\S{1,200}/g)||[m.text]
+  const chunks=segments(m.text)
   for(let i=0;i<chunks.length;i++){
    const text=chunks[i].trim()
    if(!text)continue
-   const result=await tts.generate(text,{voice:m.voice,speed:m.speed})
+   const result=await infer(m,text)
    if(active!==m.id)return
    if(!result.audio.length||!result.audio.every(Number.isFinite))throw Error('Empty voice take')
    const raw=result.audio
