@@ -252,6 +252,98 @@ footer .planFloors{display:none}
 .takes{display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap;margin:7px 0}
 .takes button{margin:0;font-size:16px;padding:7px 12px;min-height:34px}
 .listening p{font-size:16px;margin:6px 0}
+/* The control room and the booth share a proscenium. */
+#modal.studio{inset:0;margin:0;width:100vw;max-width:none;height:100dvh;max-height:none;padding:0;border:none;color:#f6e6c8;background:#0e171a;overflow:auto;--trim:#ad864854;--ink:#101819;--brass:#edc17c;--paper:#fff0d5;font:16px/1.32 body,Arial,sans-serif;scrollbar-color:#755137 #121719}
+.studioBody{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%;min-height:695px;background:radial-gradient(ellipse at top,#263331,#11191a 75%)}
+.studio button{margin:0;border:1px solid transparent;padding:7px 10px;border-radius:3px;background:transparent;color:#eadcc4;box-shadow:none;font:500 15px/1.25 body,sans-serif;min-height:30px;letter-spacing:.015em;white-space:normal}
+.studio button:hover:not(:disabled),.studio button:focus-visible{color:#ffda8e;background:#ecc69212;border-color:#e3b86677}
+.studio :is(input,textarea,select){font:inherit;background:#111819;border:1px solid var(--trim);border-radius:3px;color:var(--paper);padding:7px 9px;min-width:0}
+.studio :focus-visible{outline:2px solid #e6a34b;outline-offset:-2px}
+.studio h3,.studio h2{color:var(--paper);font-family:theatre,Georgia,serif;display:flex;align-items:center;justify-content:space-between;margin:0}
+.studio h3{font-size:24px}
+.studio small{display:block;color:#d3b17d;font:500 12px/1.35 body,sans-serif;letter-spacing:.1em}
+.studio p{font-size:16px;margin:.55em 0}
+.mast,.sill,.marque,.mast nav,.studio .people button,.candidate,.railTabs,.filters,.commit>div,.studio .scriptHead,.studio .ab,.studio #transport,.studio .savedRow,.mobilebar{display:flex;align-items:center;gap:10px}
+.mast,.sill{justify-content:space-between;padding:13px clamp(16px,2.25vw,42px);background:#0e1618;border-bottom:1px solid #a7834c9e}
+.marque{margin-right:auto;font:25px/1.14 theatre,Georgia,serif;color:#fbd594;white-space:nowrap;gap:12px}
+.marque small{font-size:10px;letter-spacing:.35em;margin-bottom:2px}
+.marque svg{width:39px;height:46px}
+.mast .exit{border-right-color:var(--trim);padding:9px 19px 9px 0;margin-right:8px;color:#d6bc92}
+.studio .sheet,.studio .unlock{color:var(--brass);border-color:#b99152a6;padding:9px 15px;margin-left:1vw}
+.mast nav button,.railTabs button{color:#ccbda8;padding:12px 13px}
+.mast nav .on,.railTabs .on{color:#ffd890;border-bottom-color:#f4c47b;background:linear-gradient(0deg,#e3b8800e,transparent)}
+.studio .console{width:100%;min-height:0;display:grid;grid-template-columns:clamp(224px,19vw,320px) minmax(0,1fr) clamp(275px,23vw,375px);margin:auto;height:100%;max-width:1900px}
+.studio aside{padding:18px 16px;min-height:0;background:#101b1bba;overflow:auto}
+.studio .company{border-right:1px solid var(--trim);display:flex;flex-direction:column}
+.company h3{padding:0 8px 12px;border-bottom:1px solid var(--trim)}
+.company h3 small{font-size:15px}
+.studio .people{margin:7px -4px 0}
+.studio .people button{width:100%;justify-content:flex-start;text-align:left;padding:clamp(4px, .83vh,14px) 8px;gap:12px}
+.studio .people canvas{width:clamp(38px,5.9vh,62px);aspect-ratio:1;height:auto;border:1px solid #bd914f;border-radius:50%;background:radial-gradient(#aa583e,#491f25);flex:none}
+.studio .people b{color:#f7e8d0;font:clamp(15px,1.28vw,21px) theatre,Georgia,serif}
+.studio .people small{letter-spacing:.01em;font-size:14px;color:#c0afa0;margin-top:4px}
+.studio .people .chosen,.studio .candidate.picked{background:linear-gradient(100deg,#712d2b,#471e22);border:1px solid #c69051;box-shadow:inset 0 0 0 3px #311a1c}
+.bio{border-top:1px solid var(--trim);padding:15px 5px 0;margin-top:auto;color:#cbbaa8;font-size:14px}
+.bio p{font:italic 16px/1.36 Georgia,serif;color:#ffe2b6}
+.studio .booth{min-width:0;min-height:0;padding:clamp(12px,1.4vw,26px);display:flex;flex-direction:column;justify-content:center}
+.studio .live{position:relative;background:#211113;overflow:hidden;border:1px solid #a67843;box-shadow:inset 0 0 0 4px #100f13,0 16px 44px #0006;flex:1;max-height:38vw;min-height:225px}
+#boothArt{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 16%}
+.studio .live:after{content:"";position:absolute;inset:6px;border:1px solid #edd09942;pointer-events:none}
+.studioFlag,#air{position:absolute;top:18px;font:12px body,sans-serif;letter-spacing:.16em;background:#160e13cb;border:1px solid #865935;color:#f5c987;padding:4px 9px}
+.studioFlag{left:18px}#air{right:18px;color:#e2c29d}#air.hot{color:#fff1c9;background:#922e22;box-shadow:0 0 18px #ee5c3977}
+#performer{position:absolute;text-align:center;bottom:17px;width:100%;text-shadow:0 2px 4px #100707,0 1px 11px #000}
+#performer strong,#performer b{display:block;color:#ffefd3;font:clamp(22px,2.3vw,40px) theatre,serif}
+#performer span{display:block;color:#fdd089;letter-spacing:.1em;font-size:14px}
+.studio .deck{padding:11px 4% 10px;background:repeating-linear-gradient(0deg,#260e0800 0 3px,#1d0e0f22 4px 5px),linear-gradient(90deg,#321917,#583125,#301818);border:1px solid #956543;border-top:3px double #b98248;box-shadow:inset 0 0 14px #0604068a}
+#signal{display:block;width:100%;max-height:60px;background:#100f10;border:2px solid #130f12;outline:1px solid #785138;box-shadow:0 4px 1px #10080a66;border-radius:3px}
+.studio #transport{justify-content:center;margin:10px auto 0;gap:7px}
+.studio #transport button{background:#191a1b;min-width:42px;border:1px solid #936a45;box-shadow:0 3px 0 #150d0c;font-size:17px}
+.studio button.go,.studio #transport .go{color:#241311;background:linear-gradient(#f6d599,#dca057);border:1px solid #ffd99b;text-shadow:0 1px #ffffff3d;font-weight:600}
+.studio button.go:hover:not(:disabled){color:#2a1811;background:#ffe3a9}
+.studio #transport .go{width:30%;font-size:16px}
+.studio .copy{margin-top:10px}
+.scriptHead{justify-content:space-between}
+.scriptHead select,.copy #session{width:auto;flex:1;max-width:255px;margin-right:auto}
+.studio #scriptText{width:100%;font:italic clamp(16px,1.28vw,22px)/1.32 Georgia,serif;background:#131c1c;color:#f6e9ce;padding:12px 16px;margin-top:7px;resize:vertical;display:block;min-height:74px}
+.feedback{font-size:14px;color:#efc079;min-height:20px;text-align:center;margin-top:5px}
+.studio .shelf{border-left:1px solid var(--trim);display:flex;flex-direction:column;gap:10px;padding-top:9px}
+.railTabs button{flex:1;font-size:17px;padding:12px 4px}
+.filters{gap:6px}.filters select{width:50%;font-size:14px}.studio #vQuery{font-size:14px}
+#candidates,.studio .order,.studio .faders{min-height:0;overflow:auto;flex:auto;scrollbar-width:thin;scrollbar-color:#875b36 #131617}
+.studio .candidate{padding:5px 6px;border:1px solid transparent;border-bottom-color:#d3ad6a25;gap:4px;min-height:61px}
+.studio .pickVoice{display:block;flex:1;text-align:left;padding:4px 6px;line-height:1.3}
+.studio .pickVoice small{color:#c6b9aa;letter-spacing:.02em;font-size:13px}
+.studio .pickVoice b{font-size:17px;color:#fff0d9;font-weight:500}
+.studio em{font:11px body;letter-spacing:.03em;color:#e6bf85;white-space:nowrap;margin-left:4px}
+.studio .mini{border-radius:50%;border-color:#997244;min-width:29px;min-height:29px;padding:4px 3px 4px 5px;color:#f0c377;font:12px sans-serif}
+.studio button.heart{font:21px Georgia,serif;color:#efbf74;padding:4px}
+.studio .commit{border-top:1px solid var(--trim);padding-top:7px;margin-top:auto;text-align:center}
+.studio .commit>div{justify-content:space-between;gap:3px;margin:0 0 6px}
+.studio .commit button{border-color:#94714669}
+.studio .commit>div button,.studio .commit small button{border:0;font-size:14px;padding:2px 4px;color:#eec98b}
+.studio .commit .heart{font-size:19px}
+.studio .commit .go{margin-left:6px;min-width:52%}
+.studio .commit small{letter-spacing:0;font-size:13px;color:#bba893;margin-top:6px}
+.studio .sill{color:#bc9562;border-top:1px solid #9165347a;padding:4px 2vw;font-size:11px;letter-spacing:.25em}
+.sill button{font-size:14px;letter-spacing:.045em;color:#dcb786}
+.studio .faders label{margin:12px 0 0}
+.studio input[type=range]{accent-color:#e3ac69;display:block;width:100%;padding:0;margin:4px 0}
+.studio .faders output{float:right;color:var(--brass)}
+.studio .faders p{color:#c4b4a0;font-size:14px}
+.studio .ab{margin-bottom:5px}.studio .ab button,.studio .choices button,.studioOverlay button,.faders button{border-color:var(--trim)}
+.studio .choices{display:flex;flex-wrap:wrap;gap:5px;margin:5px 0}
+.studio .order p{padding:9px;border-left:2px solid #4b3832;line-height:1.4}
+.studio .current{background:#612a2c;color:#ffdfaa}
+#caption{font:italic 19px/1.45 Georgia,serif}
+.studioOverlay{position:fixed;inset:0;background:#040d10bc;display:grid;place-items:center;z-index:20}
+.studioOverlay section{position:relative;width:min(560px,94vw);max-height:88dvh;overflow:auto;padding:28px;background:#172424;border:1px solid #ce9c60}
+.studioOverlay button.dismiss{position:absolute;top:12px;right:12px;font-size:22px}
+.studio .savedRow{justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--trim)}
+.studio .savedRow b{flex:1}
+.mobilebar{display:none}
+@media(max-width:1140px){.mast{padding:10px 12px;gap:6px}.marque{font-size:21px}.mast nav{gap:0}.mast nav button{padding:10px 7px}.mast .exit span{display:none}.studio .sheet{margin:0;padding:8px}.studio .console{grid-template-columns:212px 1fr 253px}.studio aside{padding:12px 9px}.studio .booth{padding:10px}.studio #transport{gap:4px}.studio #transport button{min-width:35px;padding:7px}.studio .people button{gap:7px}.studio .commit>div button{font-size:13px}}
+@media(max-height:810px){.studio .people canvas{width:39px}.studio .people button{padding:5px}.bio{font-size:13px;padding-top:6px}.bio p{font-size:14px}.studio .mast{padding-block:7px}.studio .deck{padding-block:8px}.studio #signal{max-height:42px}.studio .booth{padding-block:10px}.studio .copy{margin-top:6px}}
+@media(max-width:930px){.studioBody{min-height:0;display:block;height:auto;min-height:100dvh}.studio .mast{display:flex;flex-wrap:wrap;padding:8px 12px}.mast nav{width:100%;justify-content:space-between;order:5}.mast nav button{font-size:14px;padding:7px 4px}.marque{font-size:19px;gap:5px}.marque svg{width:25px;height:33px}.marque small{font-size:9px}.studio .mast .exit{font-size:20px;padding:3px 8px;margin:0}.studio .sheet{font-size:13px}.studio .console{display:flex;flex-direction:column;gap:0}.studio .booth{order:0;padding:7px 12px;width:100%}.studio .company,.studio .shelf{order:1;display:none;width:100%;height:auto;max-height:78dvh;padding:12px 18px}.studio .shelf{display:flex;max-height:720px}.studio .open-cast .company{display:block}.studio .open-cast .shelf{display:none}.studio .open-voices .shelf,.studio .open-cast .company{order:-1;max-height:58dvh}.mobilebar{display:flex;justify-content:space-between}.mobilebar button{color:var(--brass);padding:5px}.studio .live{flex:none;min-height:0;height:clamp(190px,60vw,415px);max-height:none}.studio .deck{padding-inline:8px}.studio #signal{max-height:45px}.studio #transport .go{min-width:88px}.studio #transport button{padding:5px;min-width:31px}.studio .sill span:not(#studioPack){display:none}.studio .sill button{font-size:12px}.studio #scriptText{font-size:16px;min-height:84px}.studioFlag,#air{font-size:10px;top:10px}.studioFlag{left:10px}#air{right:10px}.studio #performer{bottom:10px}.studio #performer span{font-size:12px}.scriptHead small{display:none}.studio .ab button{font-size:14px}.studio .people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.studio .people canvas{width:34px}.studio .people b{font-size:14px}.studio .people small{font-size:11px}.studio .bio{margin-top:15px}}
 
 /* Leave room below the portrait for the caption and above it for the cuffs. */
 .play .stage{min-height:0;height:auto;justify-content:center}
@@ -6532,7 +6624,490 @@ const secret=()=>Array.from(crypto.getRandomValues(new Uint8Array(20)),x=>x.toSt
 let page='home',mode='sleuth',seat=0,local=null,s=null,key='',tab='',guest=-1,focus=-1,question='',speaking=0,loading=false,lastNotice=0,toastTimer,draft={},saved=storeKV('session'),sound=storeKV('fx')??true,calm=storeKV('calm')??matchMedia('(prefers-reduced-motion: reduce)').matches
 let testPair=0,ac,voice=new Audio('line.mp3'),musicOff=false
 function toast(t){el('notice').textContent=t;el('notice').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el('notice').hidden=true,3900)}
-// Indexes into the half-second takes in the local recording bank.
+// The casting draft is local. Production profiles are compiled from versioned JSON.
+const voiceDesk=(()=>{
+ const catalog={
+ "voices": [
+  {
+   "id": "af_heart",
+   "name": "Heart",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_alloy",
+   "name": "Alloy",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_aoede",
+   "name": "Aoede",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_bella",
+   "name": "Bella",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_jessica",
+   "name": "Jessica",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_kore",
+   "name": "Kore",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_nicole",
+   "name": "Nicole",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_nova",
+   "name": "Nova",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_river",
+   "name": "River",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_sarah",
+   "name": "Sarah",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_sky",
+   "name": "Sky",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "am_adam",
+   "name": "Adam",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_echo",
+   "name": "Echo",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_eric",
+   "name": "Eric",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_fenrir",
+   "name": "Fenrir",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_liam",
+   "name": "Liam",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_michael",
+   "name": "Michael",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_onyx",
+   "name": "Onyx",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_puck",
+   "name": "Puck",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_santa",
+   "name": "Santa",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "bf_emma",
+   "name": "Emma",
+   "language": "en-gb",
+   "gender": "Female"
+  },
+  {
+   "id": "bf_isabella",
+   "name": "Isabella",
+   "language": "en-gb",
+   "gender": "Female"
+  },
+  {
+   "id": "bm_george",
+   "name": "George",
+   "language": "en-gb",
+   "gender": "Male"
+  },
+  {
+   "id": "bm_lewis",
+   "name": "Lewis",
+   "language": "en-gb",
+   "gender": "Male"
+  },
+  {
+   "id": "bf_alice",
+   "name": "Alice",
+   "language": "en-gb",
+   "gender": "Female"
+  },
+  {
+   "id": "bf_lily",
+   "name": "Lily",
+   "language": "en-gb",
+   "gender": "Female"
+  },
+  {
+   "id": "bm_daniel",
+   "name": "Daniel",
+   "language": "en-gb",
+   "gender": "Male"
+  },
+  {
+   "id": "bm_fable",
+   "name": "Fable",
+   "language": "en-gb",
+   "gender": "Male"
+  }
+ ],
+ "parts": [
+  [
+   "config.json",
+   44,
+   "df34b4f930b23447cd4dc410fabfb42eb3f24e803e6c3f97d618fb359380a36f"
+  ],
+  [
+   "tokenizer.json",
+   3497,
+   "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34"
+  ],
+  [
+   "tokenizer_config.json",
+   113,
+   "be1cb066d6ef6b074b3f15e6a6dd21ac88ff3cdaedf325f0aaed686c70f75d20"
+  ],
+  [
+   "graph0.bin",
+   8000000,
+   "3f058b88d2b6a95c1ad1b3c4ece72f6a824056c7299252a6097a1418c589cd5a"
+  ],
+  [
+   "graph1.bin",
+   8000000,
+   "f89a3471ac310bde22b25875c7599bc156cbbd3ee65476b8bb06f0a7f47634c7"
+  ],
+  [
+   "graph2.bin",
+   8000000,
+   "a190d1b5bf3c70f93ad2588a961a4b85411c46d5ead089daec062a3200902cc2"
+  ],
+  [
+   "graph3.bin",
+   8000000,
+   "62af6b58adae3546147f922f619ed7c8902c26ab46815bd9560b4d95ba61421f"
+  ],
+  [
+   "graph4.bin",
+   8000000,
+   "f9c6cf82af735e216b8a5c36090b607ab349ca5dfce4556f3047343e248a530a"
+  ],
+  [
+   "graph5.bin",
+   8000000,
+   "31c250da3a1f0cf697987539ef66316cbfd2d67d80ec5e8f3c3623550f756f46"
+  ],
+  [
+   "graph6.bin",
+   8000000,
+   "ce990c0f9b7b5d97d81d6c5423cdecdce20326b801ba640718db264c6f062c2e"
+  ],
+  [
+   "graph7.bin",
+   8000000,
+   "2f12e30783a5940678048c5710976e1b44e22239437ee2a818438c56b2d09314"
+  ],
+  [
+   "graph8.bin",
+   8000000,
+   "6557e0a4bf142f5729fe752cc998732b741448423198491657475bdb18df3026"
+  ],
+  [
+   "graph9.bin",
+   8000000,
+   "a90b90dcd3b0c4369b9cbf131775f60073027ec8eb95108e3a95d8c8e424933c"
+  ],
+  [
+   "graph10.bin",
+   8000000,
+   "19bcff910d215f56e23e0bcfece2f4c9c34c039a464be2ce9781de2e3a40aa80"
+  ],
+  [
+   "graph11.bin",
+   4361116,
+   "af24ece114276318b28c40337255bb34171893358db30ec1d503e4b5bdd37d9b"
+  ],
+  [
+   "kernel0.bin",
+   8000000,
+   "6914a03fbd47e04f4ecbe12793350b39bbc326b6121adda990d14c2bf79bb317"
+  ],
+  [
+   "kernel1.bin",
+   8000000,
+   "e568be6e4906bbd1db6c4dc82fb60ba3874ffaf941e7aab3467cfae49d13439a"
+  ],
+  [
+   "kernel2.bin",
+   5596019,
+   "f7a9670d5d48ccfb3045ece46b18a73d92e29abe45e27135f478216e64d5565c"
+  ],
+  [
+   "engine.js",
+   2135212,
+   "9f11b49981f9792bbde1e06dd018eca2ac219194b4d33430429d59759da33647"
+  ],
+  [
+   "bank0.bin",
+   8000000,
+   "5cf754f68b5cdedfc2d656dd573e07f410884f0c22cf66fe7b5b98467e492a5b"
+  ],
+  [
+   "bank1.bin",
+   6622720,
+   "6e538fa691311fc72873143ab71ffbdff1bbbe5a2a3c0cabb2266f487ed9f677"
+  ]
+ ],
+ "size": 130718721
+}
+,release={
+ "provider":"kokoro","modelVersion":"1.0","profileVersion":1,"status":"provisional",
+ "cast":[
+  {"characterId":"inez_rios","characterName":"Inez Rios","voiceId":"af_heart","speed":1.06,"locked":false},
+  {"characterId":"vera_blackwood","characterName":"Vera Blackwood","voiceId":"bf_emma","speed":0.98,"locked":false},
+  {"characterId":"ada_finch","characterName":"Ada Finch","voiceId":"bf_lily","speed":1.10,"locked":false},
+  {"characterId":"bram_vale","characterName":"Bram Vale","voiceId":"bm_george","speed":0.96,"locked":false},
+  {"characterId":"luc_march","characterName":"Luc March","voiceId":"am_fenrir","speed":1.02,"locked":false},
+  {"characterId":"nell_pike","characterName":"Nell Pike","voiceId":"bf_alice","speed":1.01,"locked":false},
+  {"characterId":"gideon_blackwood","characterName":"Gideon Blackwood","voiceId":"bm_fable","speed":0.92,"locked":false}
+ ]
+}
+,lines={
+"common":"I thought I heard someone in the library, but when I opened the door, there was nobody there.",
+"scenes":{
+"Dinner at Blackwood":[[6,"I invited each of you because I trust your discretion."],[1,"How unusually optimistic of you, Father."],[3,"Perhaps we should hear what he has to say."],[4,"Oh, I've been looking forward to this."],[2,"Are we certain this is the appropriate time?"],[5,"Shall I bring another bottle, sir?"],[0,"Something tells me I should be taking notes."]],
+"Private questioning":[[0,"When did you last see him, Miss Blackwood?"],[1,"I was in the drawing room when the lights went out."],[0,"That wasn't quite my question."],[1,"No. I rather hoped you wouldn't notice."]],
+"The discovery":[[5,"Help! Somebody, please! Mr. Blackwood isn't breathing!"],[3,"Stand back. Nell, give me the lamp."],[2,"But he was just here. We were talking."],[1,"Father? Please... Say something."]],
+"The confrontation":[[3,"You have made a rather serious mistake, Miss Rios."],[0,"Which one? I keep a list."],[4,"She was with me. Ask anyone."],[2,"I was there. You never came in."]],
+"Final accusations":[[0,"You had the key all evening."],[2,"A key, yes. To the little cash box."],[1,"Give it to her, Ada."],[5,"If that's a cash box key, I'm the Queen of Spain."]]
+}}
+,previews={"cast00":{"voice":"bm_fable","text":"I invited each of you because I trust your discretion.","speed":0.92,"clip":["",4.275,"00000000111111111111111111101111111111111111011111111111111111111111111111111111111101111101011011110000000","--------EEEEAAAAEEAAEEFFEEC-AACCFFOCFEEOOOOB-BEECCFFOAAEFFEACFFOFCCCCEFFOOOACFFEECCC-CCCEE-C-CE-EOOC-------","00000022499999996999957685327863777535776653225657899983565979933675469934985664555323322322232223322100000"],"ms":11289.5,"src":"cast00.mp3"},"cast01":{"voice":"bf_emma","text":"How unusually optimistic of you, Father.","speed":0.98,"clip":["",3.15,"0000001111111111111111111111101111111111111111111111111111111000000000000000000","------FFOOOOOAAOAAOOFFAAEEOOA-FFFEAEFFFFEFAFOAAEFFFOAAACFAEEC------------------","0000003599999999999998989949923779996948458378874449999669864200000000000000000"],"ms":7578.099999997765,"src":"cast01.mp3"},"cast02":{"voice":"bm_george","text":"Perhaps we should hear what he has to say.","speed":0.96,"clip":["",3.4,"0000000111111111111111111111111111111100000011111111111011111111111111110000000000000","-------AAEEAAACCFFFAOOEFAAAOOOAAAAAAEC------AAAOOAAAAAF-FEFFFFAAAOOCCCCE-------------","0000001999999953664999979999799999998510000199999999997249976799998766531000000000000"],"ms":9314.10000000149,"src":"cast02.mp3"},"cast03":{"voice":"am_fenrir","text":"Oh, I've been looking forward to this.","speed":1.02,"clip":["",2.4,"000001111111111111111111111111111111111111111111000000000000","-----FOAEEAEEAEEEAAAOOOFFEAFFFAOAAOACCFACOOFFFFF------------","000006999993699969999984899444999999646767646664100000000000"],"ms":8637.300000000745,"src":"cast03.mp3"},"cast04":{"voice":"bf_lily","text":"Are we certain this is the appropriate time?","speed":1.1,"clip":["",3.025,"0000001111111111111111111111110111111111011111011111011111111111100000000000","------AAAAEOFFFFEAACFAEAAAAFFF-CEFFFAAEE-FAAAA-COAAC-FEAAAECCECBE-----------","0000009999996557999549998986542697439994147997248974178999877876310000000000"],"ms":8904.699999999255,"src":"cast04.mp3"},"cast05":{"voice":"bf_alice","text":"Shall I bring another bottle, sir?","speed":1.01,"clip":["",2.5,"000001111111111111111111111111111111111111111111110000000000000","-----FFFAAAAAAEAAAAEAAAAAFAOOCACEFFAAOFFFFAAEAAEEC-------------","000003679999983999899899849637975469885655999987542110000000000"],"ms":6533.20000000298,"src":"cast05.mp3"},"cast06":{"voice":"af_heart","text":"Something tells me I should be taking notes.","speed":1.06,"clip":["",2.95,"00000001111111111111111111111100000111111111111111111111111001110000000000","-------FFOAAEAAAEFAAAEFFCACBEE-----EAAFFOOAABFEAACFEEAAACOC--FFF----------","00000015699749996579998678766611111499779689357973788898763127651000000000"],"ms":8279.79999999702,"src":"cast06.mp3"},"cast07":{"voice":"af_heart","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1.06,"clip":["",5.3,"0000000111011111111111111111111111111111111111111110000000000111111110111101111111111111000000111111111111111111111111110000000000000","-------FEF-FOOOAAAFFAEECFFFAOAEEOAEEEAAAAECEEBCCCCE----------AOOAOAEE-AEOO-FEAEECFAAEAOO------OAAAAFFFOOAAACOAOCCEFCFECE-------------","0000000899299989995499979999999999978999984766555552111111111999999991999719999979988876211002999899999999969987664765442100000000000"],"ms":14495.5,"src":"cast07.mp3"},"cast08":{"voice":"bf_emma","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":0.98,"clip":["",5.525,"0000000111111111111111111111111111111111111111111100000000000111111111111111011111101111111101111111111111111111111111100000000000000000000","-------FEAFFFOAFFAEFFEAACFFFOAEEOAEEEAAAAEACEAAACC-----------FEFOAAOAAEFFEOA-FEAECA-FAEEAOOF-FAACEFFFOAAACFAFOCFFAAEECF--------------------","0000001799549989799569997799888888898999997369887520011000000785699999968999236986728999998518995879799994695773898765421000000000000000000"],"ms":15816.099999997765,"src":"cast08.mp3"},"cast09":{"voice":"bf_lily","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1.1,"clip":["",5.05,"0000001111111111111111111111111111111111111111111111000111111111101111011111101111111001111111111111111111111111110000000000000","------FEAFFOOAFAAEEFEEAAFFFFAAEOOAEEEAAAAEAEEAACCCEE---AOCAOAAEAE-EOAE-EFEEAC-FAEAOOO--FAAAEEFFOOAAACOBFOCEEAAEECE-------------","0000006993599988997699994669898899999999998368766653110864999999726998237999629998875213998897699998386776498766641100000000000"],"ms":15954.10000000149,"src":"cast09.mp3"},"cast10":{"voice":"bm_george","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":0.96,"clip":["",6.175,"00000001111111111111111111111111111111111111111111111111110000000001111111111001111011111111111111111000000001111111111111111111111111111111000000000000000","-------EEAFFFOOFAAAAEAAEEFFFFAAOAAEOOCEEEEAAAAEEAEEAAAAACE---------EAOOAOOAEE--AEEO-OAEEAEEFAAAEEAOOO--------FAAAAEEFEEOAAAAAOOAOOCEEAACEFFF---------------","00000009996499989999799997877999999856999999999998798777751111110009879999997219996189999975999999885100000004999999989999999989997999876553210000000000000"],"ms":19929.39999999851,"src":"cast10.mp3"},"cast11":{"voice":"am_fenrir","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1.02,"clip":["",5.35,"00000111101111111111111111111111111111111111111111111111011111111111011110111111111111111001111111111111111111110111111000000000000000","-----FEAF-FOOOAAACFFAEECFFFFOOAEEOAAEEECAAAEEAEEAACCCEEB-OOCOOAEEAEE-FAAE-CEEAAACFEAOOOCC--FAAEAAFFAAAAAOBAOACEC-CCEECE---------------","00000378523999999655999569989999999999878999994698766543159659999996159991499898379999874217997987599999648875652765443210000000000000"],"ms":16942.699999999255,"src":"cast11.mp3"},"cast12":{"voice":"bf_alice","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1.01,"clip":["",5.375,"000000011111111111111111111111111111111111111111111101000111111111111111011111110111111110011111111111111111111111111111100000000000000","-------EEFFFFOFFAAAFFAEAAFFFAOOAEEOAAEEAAAAAECAEAAAC-F---AEBAOAAOAAEAAEO-BAECAEC-FAAAEAAO--FAACAAFFFEOOAACAOFAOFFEAAAEFFF--------------","000001199943998899955999868797999989999979994799999523221994999999938998139869930899999962199969987599998398798499998864211000000000000"],"ms":18009.10000000149,"src":"cast12.mp3"},"cast13":{"voice":"bm_fable","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":0.92,"clip":["",5.75,"000000001111111111111111111111111111111111110111111000000011011111110111101111110111111100000111111111111101101101111100000000000000000000000000","--------EEFFFOOFFCEFFECCCFFFFEEOCEEECCCEECEB-CCCCEB-------OO-COCEECE-OBBE-CECCCC-FCOOOCC-----CCECEFFFCCOBB-OC-EC-CCECE--------------------------","000000224763377677633566469945555555544566542334333211211144236767652366523455432455544322211355445946655423323423444322111212121111122211000000"],"ms":16563.699999999255,"src":"cast13.mp3"},"cast14":{"voice":"af_alloy","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.4,"000000111101111111111111111111111111111111111111111110000111111111011110111111111111110001111111111111111111101111100000000000000000000","------FEAF-FOOAAAAEFFEAACFFFOAEEOAEEECAAAEAAEBACCCEEB----OCCOAAEAE-EOAE-EAEAACFEEAOOOC---CACEAFFOAAAAOBCOCEEC-CEECE--------------------","000000399429999999654999499899999999878899995476655432111364699994069941799995699887652126766778699998477756516553321110111111111000000"],"ms":15524.199999999255,"src":"cast14.mp3"},"cast15":{"voice":"af_aoede","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.45,"00000111101111111111111111111111111111111111111111111100011111111011110111111111111111101111111111111111111110111111100000000000000000000","-----FEAF-FOOOAAAAFFAEACFFFAOAAEOOAEEEAAAAEECEAAACCCEE---AOAAOAAE-FEEO-BAEAAECFAAEEAOOO-FAAAEEFFEOAAAAOOAOOAE-ACCEECE--------------------","00000389623999999943999667799999999977899996399877765310089899999249981599998289999876513998896668999848887762776554310000000000000000000"],"ms":16113.10000000149,"src":"cast15.mp3"},"cast16":{"voice":"af_bella","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.85,"000000000011111111111111111111111111111111111111111111110000000000011111111110111111111111111111100000011111111111111111111101111100000000000000000","----------FEAFFOOAAAAAFFEEACFFFOOAEOOAEEECCAAECFEBBCCCCE-----------FAOAOOAEAC-EOOBFAAEAACFEECOOOC------FAAEAFFFOAAAAOBOOCEEF-CEECE-----------------","000000000099936997999833999689999889999867678973555444442011110000099699999961998339999837987655311100099989989999998776554425543321000000000000000"],"ms":17835.89999999851,"src":"cast16.mp3"},"cast17":{"voice":"af_jessica","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",4.925,"0000000111111111111111111111111111111111111111111110111111111011110111111111111111111111111111111111111111111000000000000000","-------FEFFFOOAAAAFEAEAFFFAAOAAEOAAEEAAACEEAEAAAACC-EACOAOOAE-AAEO-CAEAAEFAAAEAAOFAACAFFFEEOACCAOBBOFEECAEECF---------------","0000001999299989985899857698999999899999649998888761497999997299951789996799999974996997799997799666398776764100000000000000"],"ms":16374.39999999851,"src":"cast17.mp3"},"cast18":{"voice":"af_kore","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.625,"000001111111111111111111111111111111111111111111111111111011111111111001111111111111111111000111111111111111111111111111110000000000000000000","-----FEAFFFOOAAAAAFFAEACFFFFOOAEEOAAEEEAAAAAEAAEBAAAAAEEB-OOAOOAEEAEE--OAAECAEAAACFEEAOOOC---FAAAEAFFOOAAACOOAOOCEFFCCECCE-------------------","000003897349999998549996899899999999999989999995599878776249859999999119993399999569999875211899899869999966877566347543332111111110000000000"],"ms":18079.300000000745,"src":"cast18.mp3"},"cast19":{"voice":"af_nicole","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",8.075,"0000000111111111111111111111011111111111110111111111110111111110000000000000000000000000000011101111111001111011111111111111111100000000000000000000000111111110111111011111110111111110000000000000000000","-------FECCFOOOACCCAEEFFEAAA-FFFFFAEEOCCEE-FAAACCECAEB-ACFFFFFF-----------------------------BOC-COAAEAF--FEOB-AEACECCCAAEECOOFCC-----------------------CCCEEFFF-OAAAAC-OBBOFFF-FFFCFFCE-------------------","0000001586436998755784345998248775998776441799976877772834333332110000000000000000000000000165324999983116995286874663978754433321000000000000000000002754335982699997295555332486544332100000000000000000"],"ms":27401.900000002235,"src":"cast19.mp3"},"cast20":{"voice":"af_nova","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.2,"0000001111011111111111111111111111111111111111111111101111111110111101111111111111100111111111111111111110111110000000000000000000","------EEAC-FOOAAAAFFCEAACFFFOAEEOAEEECAAAEACEACCCCEEB-OCCOAAEAE-EOAE-EAEAACCEEAOOOC--CAAEAFFFAAAAOBBOCEEC-CEECE-------------------","0000006994299989995349993998999999997799999537766555314747999941899318998835987765311687687859999946764651653332111111111111000000"],"ms":18111.10000000149,"src":"cast20.mp3"},"cast21":{"voice":"af_river","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",4.85,"00000001111111111111111111111111111111111111111110000111111111111101111111111111111111111111111111111111111000000000000000","-------EEFFFOOAAAAEFAEACFFFOCAEOAAEEAAAAECAECCCCC----EACOAOOFECAEO-FEEAECFAAEECOOFAACEFFFOOAACOOBOCCFAACECE---------------","00000029992999999954899577777887786699996377765531100797999995499928999768888876369968776899966967746876543100000000000000"],"ms":14937.5,"src":"cast21.mp3"},"cast22":{"voice":"af_sarah","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.775,"0000000000001110111111111111111111111111111111111111111000000000001111111110111011111111111111000001111111111111111111111111100000000000000000000","------------FEF-FOOFAAAFFAEECFFFAOAEEOAEEEAAAAECEEAAACC-----------FAOOAOAEE-AEO-OAEAEEFAAAEAOO-----FAAAAEFFOOAAAAOAOACFAAAECE--------------------","0000000000119992899899943899589888888888789999568988764101111000003979999951999279999489999876210003999999799999798886799874411000000000000000000"],"ms":19241.39999999851,"src":"cast22.mp3"},"cast23":{"voice":"af_sky","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.475,"00000000000111011111111111111111111111111111111011111111100000001111111110111101111111111111000011111111111111111110111111100000000000000","-----------EEF-FOOOAAAFFCAEAFFFAOOAEOAAEEAAAAEE-AEBBCCCCE-------AOOAOAEEC-EOOB-EAAEACAAEAAOO----FAACEAFFOAAACOOAOAC-EACCECE--------------","00000000002996199969994379984999999999997999996277665566311100009859999941999319999859999876210079979997999967995872886544421000000000000"],"ms":16815.5,"src":"cast23.mp3"},"cast24":{"voice":"am_adam","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.575,"00000001111111111111111111111111111111111111111111100000000011111111111111101111111111111111011111111111111111111111111111000000000000000000","-------FEFFFOOOAAACEAAECFFFAAOAAEOOAEEEAAACEEAECBCC---------FAEEAOAAOACEAEE-FAAEAAEFAAAEEAOO-FAAAAEFFEEOAAACOOAOOCEFAAEECE------------------","00000008993999999966999689999999999999999965998766410000000029869999993499813999974999998853139999988999999699767738987544200000000000000000"],"ms":16618.400000002235,"src":"cast24.mp3"},"cast25":{"voice":"am_echo","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.525,"0000001111111111111111111111111111111111111110111111110000001111111100111011111111111111100001111111111111111111110111110000000000000000000","------FEAFFFOAAAAEEFEAAACFFFAAEOAAEEAAAAEEAEC-BCCCCEBB------OCOOAEAA--EOA-BEAAECCFAEACOOC----FAAEEAFFOAAAAOBAOCEEC-CEECE-------------------","0000005995399999996459994998999899998778999972554434331111128569999821999139998737997654311006987878599999657665542654332100000000000000000"],"ms":15904.89999999851,"src":"cast25.mp3"},"cast26":{"voice":"am_eric","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",4.9,"000000011111111111111111111111111111111111111111111011111111111111111111111111110111111111111111111111111110000000000000000","-------EEAFFOOAAAAEEAEAAFFFAOAEEOAEEEAAAAECAEAAAACE-ECOAAOAAECEEOBFEAEACAAEEAOOO-FAAAEAFFOAAAAOAAOAEECAEECE----------------","000000189948999999969999898999999999999999799998765167799999339983899996999998731599999969999999998986998532100000000000000"],"ms":14222.800000000745,"src":"cast26.mp3"},"cast27":{"voice":"am_liam","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.1,"00000011111111111111111111111111111111111111111111000000111111110111101111111111111111111111111111111111111111111000000000000000","------EEAFFOOAAAAEEAEAAFFFAOAAEOAAEEAAAAEEAEABCCCC------EAAOAOOA-EAAE-OAAEAAFAAAAEACOFAAAAEFFEEOAAAAOAAOAEEAAEECE---------------","00000099975999999968999798999999999999999779866553222121999999982899816999987999998753999999899999979989975876442110000000000000"],"ms":16828.800000000745,"src":"cast27.mp3"},"cast28":{"voice":"am_michael","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",6.25,"0000000000111111111111111111111111111111111111111111111111110000000000011111111110011101111111111111111100000011111111111111111111111111111000000000000000000","----------FEAFFFOOAAAAEFFEEACFFFFOCCEOOAEEECCACAEAAEBBCCCCEE-----------BOOCOOAEEC--EEO-FAECCECCCAAEACOOO------FAACEFFEEOAAAACOACOCCECCAEECE------------------","0000000011399655999888744788579977777787777667788887347643332111111111159668998861299923867564469999764311000178857796888897478766654588643211000000000000000"],"ms":19636.89999999851,"src":"cast28.mp3"},"cast29":{"voice":"am_onyx","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.575,"00000001110111111111111111111111111111111111111111111000111111111011110111111111111110000111111111111111111111101111100000000000000000000000","-------EEF-FAOOAAACEEAECFFFAAOAAEOCCEECAAAEECEBBCCCCE---BBOCOOCEC-CEOB-BECCECCAAECCOO----CCCCEFFEEOCACCOBBOCEEC-CEECE-----------------------","00000016972999999956999547688878776666799885366665553211364677774279821677663377766532111665565457777743566445325543321111111111111111000000"],"ms":18271.199999999255,"src":"cast29.mp3"},"cast30":{"voice":"am_puck","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.425,"0000011111111111111111111111111111111111111111111111110111111111111111011111111111111111111111111111111111110111111000000000000000000000","-----FEAFFFOOAAAAFFAEEAFFFFOOAEEOAAEEEAAAAEECEECCCCCEE-BOOCOOAEEAEEOAA-EAEEACCAEEAOOOCCCAAECAFFCAAAAOBAOACEC-CCEECE---------------------","0000038962999999965899849999999999997789999638876655432376489999844998269999648988875423877777768988648875652666443112111111111000000000"],"ms":16470.199999999255,"src":"cast30.mp3"},"cast31":{"voice":"am_santa","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.525,"0000011111111111111111111111111111111111111111111111100000000000011111111110011110111111111111111000000111111111111111111111111111110000000","-----FEAFFFOOFAAAFFAEACFFFFOOAEEOAAEEACCCAEAAEBBCCCCE------------CCOCAOAAEA--AEOB-BECCECCAAAEAAOO------FAACAEFFEOOAAACOAAOCAEFAAEECE-------","0000078843899599744999737879999989999776678999556443322100111111077269999972189941687674399999975122111799799748999995898757637886432100000"],"ms":16308.300000000745,"src":"cast31.mp3"},"cast32":{"voice":"bf_isabella","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.55,"0000000111011111111111111111111111111111111011111100000000000111111111111111011111101111111111111111111111111111111111110000000000000000000","-------EEF-FAOFFCAAFFAEACFFFAOAEEOAEEEAAAAE-CCEBCC-----------CCFEAOAAOACEAEE-OBEECE-FAAAEEAOOFAACCEFFFOAAAAOABFCEFACEECE-------------------","0000001998269959787459997799888778777888998256565511111111000776599999965998146996727999987642787588999999748566457655442000000000000000000"],"ms":14930.800000000745,"src":"cast32.mp3"},"cast33":{"voice":"bm_lewis","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",6.075,"00000000001111111111111111111111111111111111111111111110000000000011111111111111111111111111111110000000011111111111111111111111011111100000000000000000","----------EEFFFOOFAAACFCAEACFFFAOOBEOOAEEEAAAAEEAEEBCCF-----------FAEAOOAOOCEEAEFFAEEAEEFAAAEACOO--------OAAACEFFFOOAAAAOOBOFFEC-FCEEFF-----------------","00000000003975599689954799946879776678887878999883465442100000000049699999659993368868635999976532011100038986866589999974553454256553321000000000000000"],"ms":17104.10000000149,"src":"cast33.mp3"},"cast34":{"voice":"bm_daniel","text":"I thought I heard someone in the library, but when I opened the door, there was nobody there.","speed":1,"clip":["",5.25,"000000011111111111111111111111111111111111111111110000011111111110111111111111111111111001111111111111111111111111111000000000000000","-------FEAFFOOFAAACEAEECFFFAOOAEEOAEEEAAAAEECEEBCC-----CAEEAOAAOA-FEAEEOAAECEEFAAAEACOO--FAAAAEFFEOAAAACOBOOCEEAAEECE---------------","000000289947997998769996567999898888999999957876552100038579999972599934797675699998753103998898599999768667659986554210000000000000"],"ms":17794.599999997765,"src":"cast34.mp3"}}
+ const voices=catalog.voices,byID=id=>voices.find(v=>v.id===id)
+ const limits={speed:[.78,1.24,1],pitchSemitones:[-2,2,0],volume:[.3,1.3,1],spacing:[0,550,110],warmth:[-5,5,0],clarity:[-4,4,0],projection:[0,1,.7],intensity:[0,1,.65]}
+ const defaults=Object.fromEntries(Object.entries(limits).map(([k,v])=>[k,v[2]]))
+ const clean=(x,i)=>{
+  const d=release.cast[i],v=byID(x?.voiceId)
+  if(!v||x.characterId!==d.characterId)throw Error('Check character and speaker IDs.')
+  const profile={...d,voiceId:v.id,locked:x.locked===true,language:v.language==='en-us'?'en-US':'en-GB',provider:'kokoro',modelVersion:release.modelVersion,profileVersion:release.profileVersion}
+  for(const [k,[lo,hi,val]] of Object.entries(limits)){
+   let n=x[k]??val
+   if(!Number.isFinite(n)||n<lo||n>hi)throw Error('Out of range · '+k)
+   profile[k]=n
+  }
+  return profile
+ }
+ const stamp='profiles-'+release.profileVersion
+ let cast=release.cast.map(clean)
+ function validate(o){
+  if(o?.provider!=='kokoro'||o.modelVersion!==release.modelVersion||o.profileVersion!==release.profileVersion||o.cast?.length!==cast.length)throw Error('Expected a Tellshade casting export for Kokoro 1.0.')
+  return o.cast.map(clean)
+ }
+ try{cast=validate(storeKV(stamp))}catch{}
+ function save(){storeKV(stamp,{...release,status:'local',cast})}
+ let worker,boot,ready=false,task=0,pending,backend='',loaded=0,status='',idleTimer
+ let enabled=storeKV('useLocalVoices')===true
+ const use=value=>{enabled=value;storeKV('useLocalVoices',value)}
+ const report=(msg)=>{status=msg;D.dispatchEvent(new CustomEvent('voice-progress',{detail:msg}))}
+ const size=(catalog.size/1e6).toFixed(1)+' MB'
+ const memory=new Map(),cacheName='tellshade-public-takes-1'
+ function remember(key,obj){
+  memory.delete(key);memory.set(key,obj)
+  if(memory.size>18)memory.delete(memory.keys().next().value)
+  return obj
+ }
+ function sleep(){
+  worker?.terminate();worker=boot=null;ready=false;clearTimeout(idleTimer)
+ }
+ function idle(){clearTimeout(idleTimer);idleTimer=setTimeout(()=>{if(!pending){sleep();report('Ready on demand')}},180000)}
+ function cancel(){
+  ++task
+  if(pending){worker?.postMessage({type:'cancel'});pending.reject(new DOMException('Cancelled','AbortError'));pending=null}
+ }
+ function install(gpu=storeKV('voiceGPU')===true){
+  if(boot)return boot
+  if(offline||location.protocol==='file:')throw Error('Open the hosted or local server version to use Kokoro.')
+  if('serviceWorker' in navigator)navigator.serviceWorker.ready.then(reg=>reg.active?.postMessage('saveStudio')).catch(()=>{})
+  loaded=0
+  report('Loading local voices…')
+  boot=new Promise((resolve,reject)=>{
+   let done=false,timeout
+   function fail(reason){
+    if(worker!==w)return
+    clearTimeout(timeout)
+    const saved=pending;pending=null;sleep()
+    if(gpu){
+     report('Switching to CPU…')
+     const retry=install(false)
+     if(!done)retry.then(resolve,reject)
+     else if(saved)retry.then(()=>{if(task!==saved.id)return saved.reject(new DOMException('Cancelled','AbortError'));pending=saved;worker.postMessage(saved.msg)},saved.reject)
+     return
+    }
+    report('Voice unavailable · retry or use subtitles')
+    const err=new Error(reason||status)
+    if(!done)reject(err)
+    saved?.reject(err)
+   }
+   let w
+   try{w=worker=new Worker('speech-worker.js',{type:'module'})}catch(e){return reject(e)}
+   timeout=setTimeout(()=>fail('Installation timed out.'),180000)
+   w.onerror=e=>{e.preventDefault();fail('Worker could not start. Use HTTPS or localhost.')}
+   w.onmessage=({data:d})=>{
+    if(w!==worker)return
+    if(d.type==='progress'){
+     loaded=Math.min(catalog.size,Math.max(loaded,d.loaded))
+     report('Installing · '+Math.floor(loaded/catalog.size*100)+'%')
+    }else if(d.type==='ready'){
+     clearTimeout(timeout);done=ready=true;backend=d.backend
+     storeKV('packCached',d.cached);report((d.cached?'Installed':'Session only')+' · '+backend.toUpperCase());resolve();idle()
+    }else if(d.type==='error')fail(d.reason)
+    else if(d.type==='take'&&pending?.id===d.id){const job=pending;pending=null;idle();job.resolve(d)}
+   }
+   w.postMessage({type:'boot',pack:catalog,gpu})
+  })
+  boot.catch(()=>{if(!worker)boot=null})
+  return boot
+ }
+ const cueFiles=new Map()
+ function preload(p,text,emotion='conversation'){
+  const sample=spec(p,text,emotion).sample
+  if(!sample||offline)return
+  const {src}=sample[1]
+  if(!cueFiles.has(src)){
+   if(cueFiles.size>=10)cueFiles.delete(cueFiles.keys().next().value)
+   cueFiles.set(src,fetch(src).then(res=>res.ok?res.arrayBuffer():null).catch(()=>null))
+  }
+ }
+ const keyFor=(p,text,emotion)=>JSON.stringify([release.modelVersion,p,emotion,text])
+ function spec(p,text,emotion){
+  const tone=({anger:.05,panic:.115,grief:-.12,whisper:-.08,exhaustion:-.15,joy:.06,fear:.05,shout:.04,desperation:.1})[emotion]||0
+  const speed=+(p.speed*(1+tone*p.intensity)).toFixed(4)
+  const sample=Object.entries(previews).find(([,v])=>v.text===text&&v.voice===p.voiceId&&v.speed===speed&&p.spacing===110)
+  return {speed,sample}
+ }
+ async function get(p,text,emotion='conversation',publishable=false){
+  cancel()
+  const id=task,key=keyFor(p,text,emotion)
+  const check=()=>{if(id!==task)throw new DOMException('Cancelled','AbortError')}
+  if(memory.has(key))return memory.get(key)
+  text=text.trim()
+  if(!text)throw Error('Write a line to audition.')
+  const {speed,sample}=spec(p,text,emotion)
+  if(sample){
+   try{
+    const src=sample[1].src,bytes=await cueFiles.get(src)
+    const res=bytes?new Response(bytes):await fetch(src)
+    if(!res.ok)throw Error()
+    const audio=await ac.decodeAudioData(await res.arrayBuffer())
+    check();return remember(key,{pcm:audio.getChannelData(0),rate:audio.sampleRate,clip:sample[1].clip})
+   }catch(e){check()}
+  }
+  // Only explicitly authored public scripts may enter persistent audio storage.
+  let cache,url
+  if(publishable&&('caches' in window)&&crypto.subtle){
+   try{
+    cache=await caches.open(cacheName)
+    url=location.origin+'/__takes/'+Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(key))),x=>x.toString(16).padStart(2,'0')).join('')
+    const hit=await cache.match(url)
+    if(hit){
+     const buf=await hit.arrayBuffer(),n=new DataView(buf).getUint32(0)
+     check();return remember(key,{pcm:new Float32Array(buf.slice(4+n)),clip:JSON.parse(new TextDecoder().decode(buf.slice(4,4+n)))})
+    }
+   }catch{cache=null}
+  }
+  check();await install();check()
+  const msg={id,text,voice:p.voiceId,speed,spacing:p.spacing}
+  const answer=await new Promise((resolve,reject)=>{pending={resolve,reject,id,msg};worker.postMessage(msg)})
+  check()
+  if(cache&&url){
+   const info=new TextEncoder().encode(JSON.stringify(answer.clip)),prefix=new DataView(new ArrayBuffer(4));prefix.setUint32(0,info.length)
+   cache.put(url,new Response(new Blob([prefix,info,answer.pcm]))).then(async()=>{
+    const keys=await cache.keys()
+    for(const k of keys.slice(0,Math.max(0,keys.length-(storeKV('takeLimit')||24))))await cache.delete(k)
+   }).catch(()=>{})
+  }
+  return remember(key,answer)
+ }
+ // The visual performance reads the same audio clock as the output graph.
+ function play(take,p,space={},ended=()=>{}){
+  const buffer=ac.createBuffer(1,take.pcm.length,take.rate||24000)
+  buffer.copyToChannel(take.pcm,0)
+  const eq=(type,freq,gain=0)=>{const f=ac.createBiquadFilter();f.type=type;f.frequency.value=freq;f.gain.value=gain;return f}
+  const bass=eq('lowshelf',350,p.warmth),high=eq('peaking',3200,p.clarity),dist=eq('lowpass',Math.min(space.filter||19000,5400+13600*p.projection))
+  const gain=ac.createGain(),pan=ac.createStereoPanner?.()||ac.createGain()
+  if(pan.pan)pan.pan.value=space.pan||0
+  bass.connect(high).connect(dist).connect(gain).connect(pan).connect(ac.destination)
+  if(space.echo){let echo=ac.createDelay(),send=ac.createGain();echo.delayTime.value=.1;send.gain.value=space.echo;pan.connect(echo).connect(send).connect(ac.destination)}
+  const rate=2**(p.pitchSemitones/12)
+  let pos=0,start,node,stopped=false
+  const elapsed=()=>Math.min(buffer.duration,pos+(node?(ac.currentTime-start)*rate:0))
+  function volume(n){gain.gain.value=Math.max(0,n*p.volume*(.62+p.projection*.54))}
+  function resume(){
+   if(node||stopped)return
+   start=ac.currentTime;node=ac.createBufferSource();node.buffer=buffer;node.playbackRate.value=rate
+   node.connect(bass);node.onended=()=>{if(node){pos=buffer.duration;node=null;stopped=true;ended()}};node.start(0,pos)
+  }
+  function pause(){if(!node)return;pos=elapsed();node.onended=null;node.stop();node.disconnect();node=null}
+  volume(space.level??1);resume()
+  return {pause,resume,volume,stop(){pause();stopped=true;pan.disconnect()},elapsed,get paused(){return !node},duration:buffer.duration/rate,
+   sample:role=>deliveryLibrary.sample(take.clip,elapsed(),role),take}
+ }
+ async function clear(all=false){
+  cancel();memory.clear();cueFiles.clear()
+  if(all){sleep();use(false);storeKV('packCached',false)}
+  if('caches' in window)for(const k of all?[cacheName,'tellshade-kokoro-121','tellshade-embeddings-v1','tellshade-studio-shell-v1']:[cacheName])await caches.delete(k)
+  report(all?'Pack removed':'Preview cache cleared')
+ }
+ return {preload,hasSample:(p,t,e)=>!!spec(p,t,e).sample,sampleSpeed:id=>Object.values(previews).find(s=>s.voice===id&&s.text===lines.common)?.speed,cast,get,play,voices,byID,release,lines,defaults,clean,validate,save,limits,cancel,install,clear,use,size,
+  get enabled(){return enabled},get ready(){return ready},get status(){return status},get backend(){return backend},
+  get progress(){return loaded/catalog.size},restart(){cancel();sleep()}}
+})()
+;// Indexes into the half-second takes in the local recording bank.
 // The first pressure rise of each heel or sole is at the head of the take.
 const shoes=[
  // heel mix, speed, weight, tone, left/right emphasis
@@ -6675,6 +7250,7 @@ const houseSound=(()=>{
  function sync(){
   if(output)output.gain.setTargetAtTime(sound&&!D.hidden?vol:0,ac.currentTime,.045)
   if(!sound||D.hidden)stopSpeech()
+  if(generated)generated.volume(generated.level*vol)
   if(currentClip)currentClip.volume=Math.min(1,currentClip.gain*vol)
   voice.volume=vol;voice.muted=!sound
   const e=el('audioState')
@@ -6690,7 +7266,7 @@ const houseSound=(()=>{
  function frame(){
   if(!output||!sound||D.hidden||ac.state!=='running')return
   const t=ac.currentTime
-  priority(!!(speakingNow||currentClip||utterance||!voice.paused&&voice.paused!==undefined))
+  priority(!!(speakingNow||currentClip||generated||!voice.paused&&voice.paused!==undefined))
   if(t-last<.08)return
   const room=page==='playing'?s?.room||0:0
   updateRain(room,t)
@@ -6705,8 +7281,8 @@ const houseSound=(()=>{
   last=t
  }
 
- const synth=window.speechSynthesis
- let mimeUntil=0,serial=0, utterance=null, speakingNow=false, currentClip=null
+ let generated=null,preparing=false
+ let mimeUntil=0,serial=0, speakingNow=false, currentClip=null
  let performanceCue=null
  function spatial(a,space={}){
   if(!ac||!ac.createMediaElementSource||!ac.createStereoPanner||!space.pan&&!space.filter&&!space.echo)return
@@ -6723,22 +7299,24 @@ const houseSound=(()=>{
  function pose(a){
   const q=performanceCue
   a.score=null
+  if(preparing&&q?.i===a.i){a.down=.22+.09*Math.sin(performance.now()*.002);return}
   if(!q||a.i!==q.i||a.service||a.walk>.35)return
-  const u=(performance.now()-q.at)*.001
+  const u=generated?generated.elapsed():(performance.now()-q.at)*.001
   const w=Math.min(1,1-(u-q.duration)/q.role.hold)
   if(w>0)deliveryLibrary.direct(a,q.role,u,w)
  }
  function stopSpeech(){
   performanceCue=null
   mimeUntil=0;serial++
-  if(utterance)synth?.cancel()
+  voiceDesk.cancel();generated?.stop();generated=null;preparing=false
   if(currentClip){currentClip.pause();currentClip=null}
-  utterance=null;speakingNow=false
+  speakingNow=false
  }
  let phonetics='',started=0,word=0,wordAt=-1
  // Speech uses the recorded amplitude mask and estimates vowel timing
- // from the script. Device voices can also report exact word boundaries.
+ // from the script.
  function shape(){
+  if(generated)return generated.sample(performanceCue?.role)
   if(currentClip?.part?.clip?.[3])return deliveryLibrary.sample(currentClip.part.clip,currentClip.currentTime,currentClip.part)
   const elapsed=(performance.now()-started)*.001
   let u=currentClip?currentClip.currentTime/(currentClip.duration||5):elapsed/(phonetics.length*.062+.2)
@@ -6755,41 +7333,42 @@ const houseSound=(()=>{
   if(!sound||D.hidden||i<0)return role?.clip?.[1]
   priority(true)
   const ticket=serial
-  const mood=s?.social?.actors?.[i]?.mood
-  const low=[8,7,5].includes(mood),sharp=[3,10,13].includes(mood)
-  function readLive(){
-   if(!synth||!window.SpeechSynthesisUtterance||ticket!==serial)return
-   let u=utterance=new SpeechSynthesisUtterance(text)
-   const voices=synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang))
-   const male=/daniel|george|male\b|oliver|david|fred|alex|arthur|james|brian|guy|roger|ryan/i
-   const female=/female|samantha|victoria|moira|kate|hazel|serena|karen|zira|sonia|jenny|aria|libby|susan/i
-   const chosen=voices.filter(v=>i===3||i===4||i===6?male.test(v.name)&&!female.test(v.name):!male.test(v.name)||female.test(v.name))
-   const pool=chosen.length?chosen:voices
-   pool.sort((a,b)=>Number(b.lang==='en-GB')-Number(a.lang==='en-GB'))
-   const pref='voiceChoice'+i
-   const cast=pool.find(v=>v.name===storeKV(pref))||pool.find(v=>![0,1,2,3,4,5,6,7].some(n=>v.name===storeKV('voiceChoice'+n)))||pool[0]
-   if(cast&&cast.name!==storeKV(pref))storeKV(pref,cast.name)
-   if(cast)u.voice=cast
-   u.lang=cast?.lang||'en-GB';u.pitch=[1.12,.95,1.05,.7,.85,.87,.77,.89][i];u.rate=[1.03,.91,1.08,.87,.97,.91,.89,.94][i];u.volume=level*vol
-   u.rate*=low?.84:sharp?1.06:1;u.pitch*=mood===5?1.09:low?.94:1;u.volume*=low?.85:1
-   u.onstart=()=>{if(ticket===serial){speakingNow=true;started=performance.now()}}
-   u.onboundary=e=>{if(ticket===serial&&e.name==='word'){word=e.charIndex;wordAt=performance.now()}}
-   u.onend=u.onerror=e=>{if(ticket===serial){if(e.type==='end')mimeUntil=0;speakingNow=false;utterance=null}}
-   synth.resume();synth.speak(u)
-   setTimeout(()=>{if(ticket===serial&&utterance)stopSpeech()},Math.max(9500,text.length*116))
+  if(i>6){mimeUntil=0;return}
+  if(voiceDesk.enabled){
+   const p=voiceDesk.cast[i]
+   preparing=true;mimeUntil=0
+   const noteTimer=setTimeout(()=>{if(serial===ticket&&preparing)toast('Preparing local speech…')},1500)
+   const timer=setTimeout(()=>{if(serial===ticket&&preparing){stopSpeech();toast('Speech timed out · subtitles available. Replay to retry.')}},65000)
+   voiceDesk.get(p,text,role.name,false).then(take=>{
+    if(serial!==ticket||!sound||D.hidden)return
+    preparing=false;speakingNow=true
+    const strength=role.projection==='near'?.6:role.projection==='call'?1.12:1
+    const lineLevel=level*strength*(storeKV('dialogueLevel')??1)
+    generated=voiceDesk.play(take,p,{echo:role.projection==='call'?.105:0,...space,level:lineLevel*vol},()=>{
+     if(ticket===serial){generated=null;speakingNow=false}
+    })
+    generated.level=lineLevel
+    performanceCue={i,role,at:performance.now(),duration:generated.duration}
+   }).catch(e=>{
+    if(serial!==ticket)return
+    preparing=speakingNow=false;performanceCue=null
+    if(e.name!=='AbortError')toast('Voice unavailable · use replay to retry, or continue with subtitles.')
+   }).finally(()=>{clearTimeout(timer);clearTimeout(noteTimer)})
+   return Math.max(1.55,text.length*.045)
   }
+  if(storeKV('voiceMode')!=='archive'){mimeUntil=0;return}
   const take=recordings[i]?.[text]
   if(take){
    const a=currentClip=new Audio(take[0])
    a.part=role;spatial(a,{echo:role?.projection==='call'?.115:0,...space});a.gain=level;a.env=take[2];a.volume=Math.min(1,level*vol)
    a.onplaying=()=>{if(serial===ticket)speakingNow=true}
    a.onended=()=>{if(serial===ticket){mimeUntil=0;speakingNow=false;currentClip=null}}
-   const fallback=()=>{if(serial===ticket&&a===currentClip){currentClip=null;speakingNow=false;readLive()}}
+   const fallback=()=>{if(serial===ticket&&a===currentClip){currentClip=null;speakingNow=false;mimeUntil=0}}
    a.onerror=fallback
    if(typeof a.play==='function')a.play().catch(fallback);else fallback()
    return take[1]+.15
   }
-  readLive()
+  mimeUntil=0
  }
  function toggle(){sound=!sound;if(sound){if(vol<.03)vol=.78;activate();play('bell',.88)}else {voice.pause();stopSpeech()};storeKV('fx',sound);sync()}
  function slider(id,name,v){
@@ -6797,7 +7376,7 @@ const houseSound=(()=>{
   return '<div class="houseMix"><label for="'+id+'">'+name+'</label><input id="'+id+'" type="range" min="0" max="100" value="'+value+'"><output for="'+id+'" id="'+id+'Read">'+value+'%</output></div>'
  }
  function panel(){
-  pop('Sound in the house','<h2>Audio</h2><p id="audioState"></p>'+slider('level','Master volume',vol)+slider('weather','Rain and thunder',mix.weather)+slider('shoe','Footsteps',mix.shoe)+'<div class="actions">'+btn('checkBell','Test bell','primary','sound')+btn('sound',sound?'Mute':'Enable audio')+btn('line','Hear Inez')+'</div><p class="dim">Room sounds soften during dialogue. Some voices depend on your device. Captions stay on.</p><h4>Try the floors</h4><div class="actions">'+['Wood','Marble','Carpet','Tile'].map(x=>btn('surface:'+x.toLowerCase(),x)).join('')+'</div><details><summary>Recording credits</summary><p class="dim" style="white-space:pre-line;overflow-wrap:anywhere">Field recordings from Freesound. Edited for Tellshade with cuts, fades, filtering, level and pitch adjustments, and room reflections.<br><br>Walking with Boots on Hardwood by wolfmagpie<br>https://freesound.org/people/wolfmagpie/sounds/741230/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>Womens Shoes (2) by OwlStorm<br>https://freesound.org/people/OwlStorm/sounds/151208/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>Footsteps in a hallway by derjuli<br>https://freesound.org/people/derjuli/sounds/418491/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>High heels on marble floor by avakas<br>https://freesound.org/people/avakas/sounds/172358/<br>CC BY 4.0 https://creativecommons.org/licenses/by/4.0/<br><br>Footsteps on a carpet.wav by jop9798<br>https://freesound.org/people/jop9798/sounds/142008/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>Walking On Carpet by ME_Studios_Official<br>https://freesound.org/people/ME_Studios_Official/sounds/653529/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>Wood Creak Single V3 by Rudmer_Rotteveel<br>https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br></p></details>')
+  pop('Sound in the house','<h2>Audio</h2><p id="audioState"></p>'+slider('level','Master volume',vol)+slider('weather','Rain and thunder',mix.weather)+slider('shoe','Footsteps',mix.shoe)+'<div class="actions">'+btn('voiceSetup','Voice setup')+btn('checkBell','Test bell','primary','sound')+btn('sound',sound?'Mute':'Enable audio')+btn('line','Hear Inez')+'</div><p class="dim">Room sounds soften during dialogue. Choose local Kokoro voices, original recordings or subtitles in Voice setup. Captions stay on.</p><h4>Try the floors</h4><div class="actions">'+['Wood','Marble','Carpet','Tile'].map(x=>btn('surface:'+x.toLowerCase(),x)).join('')+'</div><details><summary>Recording credits</summary><p class="dim" style="white-space:pre-line;overflow-wrap:anywhere">Field recordings from Freesound. Edited for Tellshade with cuts, fades, filtering, level and pitch adjustments, and room reflections.<br><br>Walking with Boots on Hardwood by wolfmagpie<br>https://freesound.org/people/wolfmagpie/sounds/741230/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>Womens Shoes (2) by OwlStorm<br>https://freesound.org/people/OwlStorm/sounds/151208/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>Footsteps in a hallway by derjuli<br>https://freesound.org/people/derjuli/sounds/418491/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>High heels on marble floor by avakas<br>https://freesound.org/people/avakas/sounds/172358/<br>CC BY 4.0 https://creativecommons.org/licenses/by/4.0/<br><br>Footsteps on a carpet.wav by jop9798<br>https://freesound.org/people/jop9798/sounds/142008/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>Walking On Carpet by ME_Studios_Official<br>https://freesound.org/people/ME_Studios_Official/sounds/653529/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br><br>Wood Creak Single V3 by Rudmer_Rotteveel<br>https://freesound.org/people/Rudmer_Rotteveel/sounds/502511/<br>CC0 https://creativecommons.org/publicdomain/zero/1.0/<br></p></details>')
   sync()
  }
  D.addEventListener('pointerdown',()=>{if(sound&&(!unlocked||ac?.state!=='running'))activate()},{capture:true})
@@ -6816,7 +7395,7 @@ const houseSound=(()=>{
  function dimmer(active){
   if(duck){duck.active=undefined;duck.gain.setTargetAtTime(active?.012:1,ac.currentTime,active?.025:.26)}
  }
- return {pose,spatial,dimmer,level:()=>vol,foot,location,shape,frame,play,sync,activate,toggle,panel,say,stopSpeech,speaking:()=>speakingNow,lips:()=>!currentClip&&!speakingNow&&!utterance?performance.now()<mimeUntil:speakingNow&&(!currentClip||currentClip.env[Math.floor(currentClip.currentTime/(currentClip.part?.clip?.[3] ? .04 : .06))]==="1")}
+ return {pose,spatial,dimmer,level:()=>vol,foot,location,shape,frame,play,sync,activate,toggle,panel,say,stopSpeech,speaking:()=>speakingNow||preparing,lips:()=>generated?generated.sample(performanceCue?.role).active:!currentClip&&!speakingNow?performance.now()<mimeUntil:speakingNow&&(!currentClip||currentClip.env[Math.floor(currentClip.currentTime/(currentClip.part?.clip?.[3] ? .04 : .06))]==="1")}
 })()
 
 window.tellshadeStep=(i,level)=>{houseSound.activate();houseSound.foot(0,i%2?-1:1,'wood',level*.76)}
@@ -6835,7 +7414,7 @@ function interviewMood(i){
 }
 function animate(ms){
  if(director.frame(ms)){requestAnimationFrame(animate);return}
- houseSound.frame();screenplay.frame(ms);lens.frame();world.mapUpdate();if(audition.frame(ms)||rehearsal.frame(ms)){requestAnimationFrame(animate);return}if(world.visible()){world.draw(ms);requestAnimationFrame(animate);return}
+ houseSound.frame();screenplay.frame(ms);lens.frame();world.mapUpdate();if(casting.frame(ms)||audition.frame(ms)||rehearsal.frame(ms)){requestAnimationFrame(animate);return}if(world.visible()){world.draw(ms);requestAnimationFrame(animate);return}
  const t=calm?1:ms*.001
  if(rain.width!==innerWidth||rain.height!==innerHeight){rain.width=innerWidth;rain.height=innerHeight}
  rc.clearRect(0,0,rain.width,rain.height)
@@ -6853,7 +7432,7 @@ function animate(ms){
 function attach(){screenplay.paint();surfaces=[...A.querySelectorAll('canvas[data-i]')].map(cv=>({cv,c:cv.getContext('2d'),id:+cv.dataset.i}))}
 const drawing=(i,small=false)=>'<canvas class="'+(small?'':'art')+'" aria-label="'+roles[i][0]+'" data-i="'+i+'" width="'+(small?320:800)+'" height="'+(small?368:920)+'"></canvas>'
 const sky=r=>el('sky').style.backgroundImage='url('+r+'.jpg)'
-M.onclose=()=>{if(!M.open){M.classList.remove('mapOpen');audition.leave();rehearsal.leave();M.style.maxWidth='';M.style.width='';M.innerHTML=''}}
+M.onclose=()=>{if(!M.open){M.classList.remove('mapOpen');casting.leave();audition.leave();rehearsal.leave();M.style.maxWidth='';M.style.width='';M.innerHTML=''}}
 function pop(title,body){
  M.classList.remove('mapOpen')
  M.innerHTML='<div class="row">'+meta(title)+btn('close','<span class="vis">Close</span>','plain small','close')+'</div>'+body
@@ -14963,12 +15542,393 @@ const audition=(()=>{
  }
  return {plan,art,paint,command,frame,leave}
 })()
+;// The Casting Room operates on the existing articulated actors, outside the save.
+const casting=(()=>{
+ const v=voiceDesk,C=v.cast,V=v.voices,common=v.lines.common
+ const bios=['Curious, quick-witted · warm and bright','Poised, guarded · measured and dry','Precise, easily flustered · light and quick','Disciplined, commanding · deep and measured','Playful, charming · smooth, melodic phrasing','Observant, direct · warm, practical delivery','Calculated, theatrical · a rich, unhurried voice']
+ const jobs=['Journalist','Heiress','Accountant','General','Pianist','Housekeeper','Host']
+ const keys=['conversation','joy','laughter','sarcasm','suspicion','fear','nervous laughter','anger','panic','grief','whisper','shout','desperation','disbelief','relief','exhaustion','tension','concealment']
+ const labels=['Conversation','Happiness','Amusement','Sarcasm','Suspicion','Fear','Anxiety','Anger','Panic','Grief','Whisper','Shout','Desperation','Disbelief','Relief','Exhaustion','Romantic tension','Restraint']
+ const special=[
+ {0:"That's strange. I could have sworn this drawer was locked earlier.",4:"Interesting. That's almost exactly what you told me the first time.",5:"Wait... Did you hear that? Someone's in here."},
+ {0:"Miss Rios, has anyone ever told you that curiosity can be terribly inconvenient?",7:"How dare you suggest that I had anything to do with this!",9:"Father? Please... Say something."},
+ {6:"I was only checking the accounts. I didn't think anyone would mind.",8:"No, no, no... Those figures were different yesterday. I'm certain of it!"},
+ {0:"Nobody leaves this room until we've established what happened.",4:"You have made a rather serious mistake, Miss Rios."},
+ {0:"A beautiful evening, wouldn't you say? Well, apart from the murder.",17:"I was at the piano. Ask anyone. They could all hear me playing."},
+ {0:"I've worked in this house long enough to know when something isn't right.",11:"Help! Somebody, please! Mr. Blackwood isn't breathing!"},
+ {0:"I invited each of you because I trust your discretion.",17:"You would be surprised how much I know about the people sitting at this table."}]
+ const prepared={1:['They ran my story on the front page!','He remembered the roses. How lovely.','It balances! To the very penny.','A fine shot. Splendid!','They want an encore!','There, a proper rise at last.','All seven of us at one table. Excellent.'],
+ 3:['A locked room. How original.','How very public spirited of you.','By all means, let us misplace another thousand.','Brilliant. Shall we invite the press as well?','How kind. A piano with only six dead keys.','Shall I polish the rain too, sir?','What an impressive display of loyalty.'],
+ 6:['My pen... I just had it.','Surely he cannot have read it all?','A moment. I must count again.','Has anyone secured the garden door?','I usually know the next note.','Where have I put that second key?','Is my solicitor here yet?'],
+ 8:['Open it! He is still inside!','Father! Somebody do something!','No, wait, I made a mistake!','Back! Get back from that door!','The curtains! They are catching fire!','Quickly! Fetch the doctor!','Where is she? Find her!'],
+ 13:['You sold it? For a shilling?','You told my father?','A second set of books?','You expect me to believe that?','You never heard the piano?','You ate the lot?','My own signature? Impossible.'],
+ 14:['Oh, thank goodness. The plate survived.','You came back after all.','There it is. On the other side.','All present. Good.','Only the wind. Thank heaven.','There now. He is breathing.','At last. A little peace.'],
+ 15:['One more question, then I am done.','It has been a very long night.','I cannot read another column.','I have been awake since dawn.','My hands have given up.','Let the silver wait till morning.','No more visitors tonight.'],
+ 16:['I had hoped you might ask me to stay.','I kept the last dance for you.','Was that note meant for me?','I still have your letters. Every one.','I wrote this one for you.','I saved you a place by the fire.','I remember that dress. And that evening.'],
+ 17:['That part stays off the record.','It changes nothing. Pass the salt.','Everything is quite in order.','I shall make my report in the morning.','Of course. Another waltz.','I will see to it, miss.','Let us leave it there.']}
+ function script(i,n){return n<0?common:special[i][n]||prepared[n]?.[i]||takes[i][[1,1,7,1,2,5,1,4,6,8,3,6,6,2,1,1,1,0][n]]}
+ const booth=new Image();booth.src='booth.jpg'
+ const names=C.map(x=>x.characterName),first=i=>names[i].split(' ')[0]
+ const get=k=>storeKV('studio-'+k),put=(k,d)=>storeKV('studio-'+k,d)
+ let fav=get('stars')||[],short=get('short')||[],notes=get('notes')||{},history=get('history')||[],prev=get('prev')||{},stats=get('stats')||[]
+ const star=id=>fav.includes(id)?'★':'☆'
+ const B=(action,label,cl='',title='',off=false)=>'<button type="button" class="'+cl+'" data-do="'+action+'" '+(title?'title="'+esc(title)+'" aria-label="'+esc(title)+'"':'')+(off?' disabled':'')+'>'+label+'</button>'
+ const opt=(id,name,val)=>'<option value="'+esc(id)+'" '+(id==val?'selected':'')+'>'+esc(name)+'</option>'
+ let active=false,mode=0,i=0,draft,text=common,emotion=-1,filter='all',gender='',query='',mix=false,drawer='',scene=0,pair=[],side=0,blind=false,random=-1,guess=-1
+ let status='',performing=null,actors=[],sequence=0,pause=false,work=false,playing=false,clock=0,last=0,stageLine='',lastLine='',pendingScene=false
+ const picked=()=>mode===2?C[random]:mode===1?pair[side]:draft
+ function reset(){draft={...C[i]};pair=[{...draft},{...draft,voiceId:V.find(q=>q.id!==draft.voiceId&&q.gender===v.byID(draft.voiceId).gender).id}];pair[1].speed=v.sampleSpeed(pair[1].voiceId);side=0;blind=false}
+ function setLine(s){text=s;const box=el('scriptText');if(box)box.value=text}
+ function msg(s){status=s;if(el('studioStatus'))el('studioStatus').textContent=s}
+ function stop(){
+  sequence++;v.cancel();performing?.audio.stop();performing=null;work=playing=pause=pendingScene=false;stageLine='';lastLine=''
+  msg('');transport()
+ }
+ function leave(){if(!active)return;stop();active=false;actors=[];M.classList.remove('studio');houseSound.dimmer(false)}
+ let launch=null,installTicket=0
+ function proceed(){
+  storeKV('voiceChoiceMade',true)
+  if(!launch)return
+  const action=launch;launch=null;M.close();doIt(action)
+ }
+ function setup(next=null){
+  launch=next
+  leave()
+  pop('Voice setup','<h2>Bring Blackwood Manor to life</h2><p>Generate each character’s dialogue on this device, including replies to your questions. The optional Kokoro pack uses '+v.size+' of storage. No subscription or account required.</p><p id="setupState">'+esc(v.status||(v.enabled?'Local voices selected':storeKV('voiceMode')==='archive'?'Original recordings selected':'Subtitles selected'))+'</p><progress id="installMeter" max="1" value="'+v.progress+'"></progress><div class="actions">'+B('install','Install / retry','primary')+B('subtitles','Continue with subtitles')+B('archive','Original recordings')+'</div><p>Original recordings cover selected lines only. Unrecorded lines retain their subtitles.</p><label>Dialogue volume <input type="range" id="voiceVol" min="0" max="1" step=".05" value="'+(storeKV('dialogueLevel')??1)+'"></label><label>Public preview cache <select id="takeLimit">'+[8,24,48].map(x=>opt(x,x+' clips',storeKV('takeLimit')||24)).join('')+'</select></label><label><input type="checkbox" id="gpu" '+(storeKV('voiceGPU')?'checked':'')+'> Try WebGPU on this device (experimental)</label><div class="actions">'+B('clear','Clear previews')+B('remove','Remove pack')+B('room','Casting Room')+btn('close','Back')+'</div>')
+ }
+ async function install(){
+  if(offline||location.protocol==='file:'){msg('Use the hosted game or local server to install voices.');if(el('setupState'))el('setupState').textContent=status;return}
+  const ticket=++installTicket
+  try{await v.install();if(ticket!==installTicket)return;v.use(true);msg('Local voices ready · '+v.backend.toUpperCase());if(el('setupState')&&M.open){el('setupState').textContent=status;proceed()}}catch{msg('Could not install. Check storage and connection, then retry.')}
+ }
+ D.addEventListener('voice-progress',({detail})=>{
+  if(el('setupState'))el('setupState').textContent=detail
+  if(el('installMeter'))el('installMeter').value=v.progress
+  if(el('studioPack'))el('studioPack').textContent=detail
+  if(work)msg(v.ready?'Generating on device…':detail)
+ })
+ function open(){
+  houseSound.stopSpeech();houseSound.dimmer(true)
+  M.classList.add('studio');M.style.width='';M.style.maxWidth=''
+  if(!M.open)M.showModal()
+  active=true;mode=0;actors=C.map((_,j)=>dressActor(j));emotion=-1;text=common;filter='all';mix=false;drawer='';reset();render()
+ }
+ const blinded=()=>mode===2&&guess===-1||mode===1&&blind
+ const glyph='<svg viewBox="0 0 44 49" fill="none" stroke="currentColor" stroke-width="2"><rect x="13" y="3" width="18" height="29" rx="9"/><path d="M7 20v4a15 15 0 0030 0v-4M22 39v7M12 46h20M13 12h18M13 17h18M13 22h18"/></svg>'
+ function render(){
+  if(!active)return
+  let hide=blinded()
+  M.innerHTML='<div class="studioBody '+(drawer?'open-'+drawer:'')+'"><div class="mast">'+B('exit','‹ <span>Manor</span>','exit','Return to manor')+'<div class="marque">'+glyph+'<div><small>T E L L S H A D E</small>The Casting Room</div></div><nav>'+['Audition','Compare','Who Said That?','Scenes'].map((x,k)=>B('tab:'+k,x,mode===k?'on':'')).join('')+'</nav>'+B('manage','Cast sheet ↗','sheet')+'</div>'+
+   '<div class="console"><aside class="company">'+(hide?'<h3>Blind audition</h3><p>Listen for pace, vowels and the spaces between words.</p>':company())+'</aside>'+
+   '<section class="booth"><div class="mobilebar">'+B('drawer:cast','Cast')+B('drawer:voices','Voices & mixer')+'</div><div class="live"><canvas width="1080" height="610" id="boothArt"></canvas><span class="studioFlag">STUDIO &nbsp; A</span><span id="air">STANDBY</span><div id="performer"></div></div>'+
+   '<div class="deck"><canvas width="920" height="74" id="signal"></canvas><div id="transport"></div></div><div class="copy">'+copyBlock()+'</div><div class="feedback" role="status" id="studioStatus">'+esc(status)+'</div></section>'+
+   '<aside class="shelf" id="shelf"></aside></div><div class="sill">'+B('voiceset','◉ &nbsp; <span id="studioPack">'+esc(v.status||(v.enabled?'Local speech enabled':'Voice setup · '+v.size))+'</span>')+'<span>BLACKWOOD &nbsp; • &nbsp; 1936</span>'+B('old','Original recordings ↗')+'</div></div>'
+  for(const canvas of M.querySelectorAll('[data-head]')){
+   const c=canvas.getContext('2d'),j=+canvas.dataset.head
+   c.scale(.31,.31);c.translate(3,36);face(c,j,1,0,false,.24,0,costume(j,startingProps()))
+  }
+  shelf();transport();M.scrollTop=0
+  if(mode===3)for(const [j,t] of sceneList())v.preload(C[j],t,deliveryLibrary.get(j,t).name)
+  else if(mode===1)pair.forEach(p=>v.preload(p,text))
+  else if(mode===0)v.preload(draft,text)
+ }
+ function company(){
+  return '<h3>Cast <small>0'+C.length+'</small></h3><div class="people">'+C.map((p,j)=>B('actor:'+j,'<canvas width="126" height="126" data-head="'+j+'"></canvas><span><b>'+names[j]+'</b><small>'+jobs[j]+' · '+v.byID(p.voiceId).name+(p.locked?' ◆':'')+'</small></span>',i===j?'chosen':'')).join('')+'</div><div class="bio"><small>DIRECTION &nbsp; / &nbsp; '+deliveryLibrary.cast[i].age+'</small><p>'+bios[i]+'</p>'+deliveryLibrary.cast[i].accent+'<br>'+deliveryLibrary.cast[i].signature+'.</div>'
+ }
+ function transport(){
+  if(!el('transport'))return
+  const normal=mode===0
+  el('air').textContent=playing&&!pause?'●  ON AIR':work?'LOADING':pause?'PAUSED':'STANDBY'
+  el('air').classList.toggle('hot',playing&&!pause)
+  el('transport').innerHTML=(normal?B('back','❮','','Previous voice'):'')+
+  B('replay','↻','','Replay')+B('play',work?'Generating…':playing&&!pause?'Ⅱ　Pause':pause?'▶　Resume':mode===3?'▶　Play scene':'▶　Play','go','',work)+B('stop','■','','Stop')+
+  (normal?B('next','❯','','Next voice')+B('random','⤨','','Random voice'):'')
+  el('performer').innerHTML=blinded()?'<strong>Listening test</strong>':mode===3?'<b>'+esc(stageLine||'Ensemble rehearsal')+'</b>':'<strong>'+names[i]+'</strong><span>'+esc(v.byID(picked()?.voiceId||draft.voiceId).name)+' &nbsp; • &nbsp; '+(picked()?.voiceId||draft.voiceId)+'</span>'
+ }
+ function compareButtons(){return '<div class="ab">'+pair.map((p,j)=>B('side:'+j,(j?'B':'A')+(blind?'':' · '+v.byID(p.voiceId).name),side===j?'go':'')).join('')+B('blind',blind?'Reveal':'Blind A/B')+'</div>'}
+ function copyBlock(){
+  if(mode===2)return '<small>WHO SAID THAT? &nbsp; / &nbsp; '+stats.filter(s=>s[0]===s[1]).length+' CORRECT IN '+stats.length+'</small><p>'+common+'</p><div class="choices">'+names.map((x,j)=>B('guess:'+j,x,guess>=0&&random===j?'go':'','',guess>=0)).join('')+'</div>'+B('round','Another voice →')
+  if(mode===3)return '<label>Scene <select id="session">'+Object.keys(v.lines.scenes).map((s,k)=>opt(k,s,scene)).join('')+'</select></label><p id="caption">Listen to the current cast together. The discovery and accusation scenes contain story material.</p>'
+  let compare=mode===1?compareButtons():''
+  return compare+'<div class="scriptHead"><small>READING</small><select id="emotion">'+opt(-1,'Library line',emotion)+labels.map((x,k)=>opt(k,x,emotion)).join('')+'</select>'+B('restoreLine','Reset line')+'</div><textarea aria-label="Audition text" maxlength="600" id="scriptText" rows="2">'+esc(text)+'</textarea>'
+ }
+ function filtered(){
+  return V.filter(a=>(!gender||gender===a.gender)&&(!query||(a.name+' '+a.id+' '+(notes[a.id]||'')).toLowerCase().includes(query.toLowerCase()))&&(
+   filter==='all'||filter===a.language||filter==='stars'&&fav.includes(a.id)||filter==='short'&&short.includes(a.id)||filter==='used'&&C.some(p=>p.voiceId===a.id)||filter==='free'&&!C.some(p=>p.voiceId===a.id)))
+ }
+ function list(){
+  if(!el('candidates'))return
+  let current=picked().voiceId
+  el('candidates').innerHTML=filtered().map(q=>{
+   const assigned=C.filter(c=>c.voiceId===q.id).map(c=>c.characterName.split(' ')[0])
+   return '<div class="candidate '+(current===q.id?'picked':'')+'">'+B('hear:'+q.id,'▶','mini','Preview '+q.name)+B('select:'+q.id,'<b>'+q.name+'</b> <em>'+(q.language==='en-gb'?'UK':'US')+' · '+q.gender[0]+'</em><small>'+q.id+(assigned.length?' · '+assigned.join(', '):'')+'</small>','pickVoice')+B('star:'+q.id,star(q.id),'heart','Favorite '+q.name)+'</div>'
+  }).join('')||'<p>No voices in this filter.</p>'
+ }
+ function shelf(){
+  const right=el('shelf')
+  if(mode===2){
+   right.innerHTML='<h3>Recognition</h3>'+(guess===-1?'<p>Press Play, then name the speaker.</p>':names.map((n,j)=>{
+    const seen=stats.filter(a=>a[0]===j),wrong=seen.filter(a=>a[1]!==j),conf=wrong.map(a=>a[1]).sort((a,b)=>wrong.filter(x=>x[1]===b).length-wrong.filter(x=>x[1]===a).length)[0]
+    return '<p>'+n+' · '+(seen.length-wrong.length)+' / '+seen.length+(conf!=null?'<small>Often heard as '+first(conf)+'</small>':'')+'</p>'
+   }).join(''))+B('clearStats','Reset scores')
+   return
+  }
+  if(mode===3){
+   right.innerHTML='<h3>Running order</h3><div class="order">'+sceneList().map(([j,t],k)=>'<p id="cue'+k+'"><small>'+first(j)+'</small>'+esc(t)+'</p>').join('')+'</div>';return
+  }
+  if(blind){right.innerHTML='<h3>Blind A/B</h3><p>A and B have been shuffled. Play either take as often as you like before revealing the pair.</p>';return}
+  const p=picked(),q=v.byID(p.voiceId),id=q.id,lock=C[i].locked
+  const sliders=['Speed','Pitch · semitones','Volume','Sentence gap · ms','Warmth · dB','Clarity · dB','Projection','Intensity']
+  right.innerHTML='<div class="railTabs">'+B('library','Voices · '+V.length,mix?'':'on')+B('mix','Mixer',mix?'on':'')+'</div>'+
+  (mix?'<div class="faders"><h3>'+q.name+'</h3>'+Object.entries(v.limits).map(([k,[lo,hi]],j)=>'<label>'+sliders[j]+'<output id="val'+k+'">'+p[k]+'</output><input type="range" data-param="'+k+'" min="'+lo+'" max="'+hi+'" step="'+(k==='spacing'?10:hi>1.5?.1:.01)+'" value="'+p[k]+'"></label>').join('')+
+   '<p>Speed is synthesized. Pitch also changes duration. Emotion uses acting, tempo and level cues.</p>'+B('dry','Hear original')+B('reset','Reset settings')+'</div>':
+   '<div class="filters"><select id="region" aria-label="Voice filter">'+[['all','All English'],['en-gb','British'],['en-us','American'],['stars','Favorites'],['short','Shortlist'],['used','Assigned'],['free','Unassigned']].map(([k,x])=>opt(k,x,filter)).join('')+'</select><select id="gender" aria-label="Voice category">'+['','Female','Male'].map(x=>opt(x,x||'All voices',gender)).join('')+'</select></div><input id="vQuery" placeholder="Search names, IDs or tags" aria-label="Search voices" value="'+esc(query)+'"><div id="candidates"></div>')+
+   '<div class="commit"><div><b>'+q.name+'</b> '+B('star:'+id,star(id),'heart','Favorite current voice')+B('short',short.includes(id)?'✓ Listed':'+ Shortlist')+B('notes','Notes')+'</div>'+
+    (lock?B('unlock','◆ Unlock '+first(i)+'’s voice','unlock'):B('assign','Assign')+B('lock','Assign & lock','go'))+
+    '<small>Saved · '+v.byID(C[i].voiceId).name+' &nbsp; '+B('undo','Restore previous','','',!prev[i]||lock)+'</small></div>'
+  list()
+ }
+ function sceneList(){return Object.values(v.lines.scenes)[scene]}
+ function popup(html){
+  const panel=D.createElement('div');panel.className='studioOverlay'
+  panel.innerHTML='<section>'+B('dismiss','×','dismiss','Close panel')+html+'</section>'
+  M.querySelector('.studioOverlay')?.remove();M.append(panel)
+ }
+ function manage(){
+  popup('<h2>Cast sheet</h2><p>These working choices belong to this browser. A lock prevents changes until you unlock it. Export the cast for another device or for production review.</p>'+
+   C.map((p,j)=>'<div class="savedRow"><b>'+names[j]+'</b><span>'+p.voiceId+' · '+p.speed+'×</span>'+B('toggle:'+j,p.locked?'Unlock':'Lock')+'</div>').join('')+
+   '<div class="actions">'+B('export','Export cast','go')+B('import','Import JSON')+'<input hidden type="file" accept=".json" id="castFile"></div><p id="importState">Import preserves your locks. Unlock any profiles you want to replace.</p><h3>Recent auditions</h3>'+history.slice(0,16).map(h=>'<p>'+esc(h)+'</p>').join(''))
+ }
+ async function start(dry=false){
+  stop()
+  if(!sound)houseSound.toggle()
+  houseSound.activate()
+  if(!ac)return msg('Audio unavailable on this device.')
+  const token=sequence,sceneMode=mode===3
+  const p=mode===2?random:i
+  const profile=dry?{...picked(),...v.defaults}:{...picked()}
+  const line=mode===2?common:text.trim()
+  const queue=sceneMode?sceneList():[[p,line]]
+  if(!sceneMode&&!line)return msg('Enter a sentence first.')
+  const ready=[]
+  work=true;transport()
+  try{
+   for(const [j,t] of queue){
+    if(token!==sequence)return
+    const choice=sceneMode?{...C[j]}:profile
+    const feeling=sceneMode?deliveryLibrary.get(j,t).name:mode===2||emotion<0?'conversation':keys[emotion]
+    const role={...deliveryLibrary.cast[j].emotions[feeling==='tension'?'concealment':feeling],i:j}
+    if(feeling==='tension'){role.mood=6;role.projection='near'}
+    role.force*=.5+.8*choice.intensity
+    msg(sceneMode?'Preparing scene · '+(ready.length+1)+' / '+queue.length:'Preparing take…')
+    const prepared=sceneMode||t===common||t===script(j,emotion)
+    if(!v.hasSample(choice,t,feeling)&&!v.ready&&!v.enabled&&!storeKV('packCached')){
+     work=false;transport()
+     popup('<h2>Local speech</h2><p>Custom takes use the '+v.size+' Kokoro voice pack. Speech is generated here, on this device. No account or paid service.</p>'+B('download','Install & play','go')+B('dismiss','Later'))
+     return
+    }
+    const take=await v.get(choice,t,feeling,prepared)
+    if(token!==sequence)return
+    ready.push({j,t,choice,take,role})
+   }
+   work=false;playing=true;pendingScene=sceneMode
+   if(!sceneMode&&mode!==2&&!blinded()){
+    history.unshift(names[p]+' · '+profile.voiceId+' · '+(labels[emotion]||'Reading')+' · '+new Date().toLocaleString());put('history',history=history.slice(0,60))
+   }
+   function cue(k){
+    if(token!==sequence)return
+    if(pause){setTimeout(()=>cue(k),80);return}
+    if(k===ready.length){playing=pendingScene=false;performing=null;transport();msg('Take complete');return}
+    const {j,t,choice,take,role}=ready[k]
+    stageLine=names[j];lastLine=t
+    if(sceneMode){
+     M.querySelectorAll('.order p').forEach((e,n)=>e.classList.toggle('current',n===k))
+     el('caption').textContent='“'+t+'”'
+    }
+    const level=(role.projection==='near'?.65:role.projection==='call'?1.16:1)*houseSound.level()
+    const audio=v.play(take,choice,{level,pan:sceneMode?k%2?.23:-.23:0},()=>{
+     if(token!==sequence)return
+     if(k===ready.length-1)cue(k+1)
+     else setTimeout(()=>cue(k+1),k===0&&scene===0?40:290)
+    })
+    performing={j,role,audio,k};if(mode===2)heard=true;transport()
+    msg(blinded()?'Listen to the voice':(dry?'Original · ':'')+(take.ms?'Local take · '+(take.ms/1000).toFixed(1)+' s generation':'Kokoro · prepared take'))
+   }
+   cue(0)
+  }catch(e){if(token===sequence){work=playing=false;transport();msg('Take unavailable · '+e.message+' · Press Play to retry.')}}
+ }
+ function select(id){
+  stop();const item=mode===1?pair[side]:draft
+  if(item.voiceId!==id){
+   const sample=C.find(p=>p.voiceId===id)
+   Object.assign(item,v.defaults,{voiceId:id,speed:v.sampleSpeed(id)??sample?.speed??1})
+  }
+  transport()
+  if(mode===1)M.querySelector('.ab').outerHTML=compareButtons()
+  const top=el('candidates')?.scrollTop;shelf()
+  if(top&&el('candidates'))el('candidates').scrollTop=top
+ }
+ function swap(arr,id){return arr.includes(id)?arr.filter(x=>x!==id):arr.concat(id)}
+ function round(){heard=false;const last=random;do{random=Math.floor(Math.random()*C.length)}while(last===random);guess=-1;render()}
+ function refresh(){render();if(mix||mode!==0)return;el('candidates')?.querySelector('.picked')?.scrollIntoView({block:'nearest'})}
+ async function action(cmd,x){
+  const k=+x
+  if(cmd==='install')return install()
+  if(cmd==='voiceset'){stop();setup();return}
+  if(cmd==='room'){launch=null;return open()}
+  if(['clear','remove'].includes(cmd)){houseSound.stopSpeech();await v.clear(cmd==='remove');return setup(launch)}
+  if(['subtitles','archive'].includes(cmd)){installTicket++;houseSound.stopSpeech();v.use(false);storeKV('voiceMode',cmd);M.close();proceed();toast(cmd==='archive'?'Original recordings · gaps use subtitles':'Subtitles selected');return}
+  if(cmd==='exit'){M.close();if(location.hash==='#casting')historyReplace();return}
+  if(cmd==='dismiss'){M.querySelector('.studioOverlay')?.remove();return}
+  if(cmd==='download'){const current=sequence;M.querySelector('.studioOverlay')?.remove();await install();if(active&&v.ready&&sequence===current)start();return}
+  if(cmd==='manage'){stop();manage();return}
+  if(cmd==='toggle'){C[k].locked=!C[k].locked;v.save();render();manage();return}
+  if(cmd==='export'){
+   const a=D.createElement('a'),data={...v.release,status:C.every(p=>p.locked)?'locked draft':'working draft',cast:C}
+   a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}))
+   a.download='Tellshade-Cast.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000);return
+  }
+  if(cmd==='import')return el('castFile').click()
+  if(cmd==='old'){leave();audition.command('voices');return}
+  if(cmd==='drawer'){drawer=drawer===x?'':x;render();return}
+  if(cmd==='tab'){stop();if(mode===2&&emotion>=0)text=script(i,emotion);mode=k;drawer='';mix=false;blind=false;reset();if(k===2)return round();return render()}
+  if(cmd==='actor'){stop();i=k;if(mode>1)mode=0;reset();drawer='';if(emotion>=0)text=script(i,emotion);return refresh()}
+  if(cmd==='stop')return stop()
+  if(cmd==='play'&&playing){
+   pause=!pause
+   if(pause)performing?.audio.pause();else performing?.audio.resume()
+   return transport()
+  }
+  if(['play','dry','replay'].includes(cmd))return start(cmd==='dry')
+  if(cmd==='select'||cmd==='hear'){select(x);if(cmd==='hear')start();return}
+  if(cmd==='side'){stop();side=k;render();return start()}
+  if(cmd==='blind'){stop();if(!blind&&Math.random()<.5)pair.reverse();blind=!blind;side=0;render();return}
+  if(cmd==='round'){stop();round();return start()}
+  if(cmd==='clearStats'){stats=[];put('stats',stats);return render()}
+  if(cmd==='guess'){
+   if(guess!==-1)return
+   if(!heard)return msg('Play the line before guessing.')
+   guess=k;i=random;reset();stats.push([random,k]);put('stats',stats=stats.slice(-500));stop();render()
+   return msg((k===random?'Correct · ':'The speaker was ')+names[random])
+  }
+  if(cmd==='random'||cmd==='next'||cmd==='back'){
+   const group=filtered()
+   if(!group.length)return msg('No matching voices.')
+   let n=group.findIndex(a=>a.id===draft.voiceId)
+   if(cmd==='random')n=(n+1+Math.floor(Math.random()*Math.max(1,group.length-1)))%group.length
+   else n=(n+(cmd==='next'?1:-1)+group.length)%group.length
+   select(group[n].id);el('candidates')?.querySelector('.picked')?.scrollIntoView({block:'nearest'});return start()
+  }
+  if(cmd==='restoreLine'){stop();return setLine(script(i,emotion))}
+  if(cmd==='star'){put('stars',fav=swap(fav,x));const n=el('candidates')?.scrollTop;shelf();if(n&&el('candidates'))el('candidates').scrollTop=n;return}
+  const p=picked(),id=p?.voiceId
+  if(cmd==='short'){put('short',short=swap(short,id));shelf();return}
+  if(cmd==='notes'){popup('<h2>'+v.byID(id).name+'</h2><label>Listening notes and tags<textarea maxlength="600" id="listeningNotes" rows="5">'+esc(notes[id]||'')+'</textarea></label>'+B('keep','Save notes','go'));return}
+  if(cmd==='keep'){notes[id]=el('listeningNotes').value;put('notes',notes);M.querySelector('.studioOverlay').remove();return}
+  if(cmd==='library'||cmd==='mix'){mix=cmd==='mix';shelf();return}
+  if(cmd==='reset'){stop();Object.assign(p,v.defaults);shelf();return}
+  if(cmd==='unlock'){C[i].locked=false;v.save();return render()}
+  if(['assign','lock','undo'].includes(cmd)&&!C[i].locked){
+   stop()
+   const after=cmd==='undo'?prev[i]:{...p,locked:cmd==='lock'}
+   if(!after)return
+   prev[i]={...C[i]};put('prev',prev);C[i]=v.clean(after,i);v.save()
+   if(v.ready||storeKV('packCached'))v.use(true)
+   draft={...C[i]};render();msg(first(i)+' · '+C[i].voiceId+(C[i].locked?' locked':' saved')+(v.enabled?'':' · install voices to use in game'));return
+  }
+ }
+ let heard=false
+ function historyReplace(){try{window.history.replaceState(null,'',location.pathname+location.search)}catch{}}
+ M.addEventListener('click',e=>{const b=e.target.closest('[data-do]');if(b&&!b.disabled)action(...b.dataset.do.split(':')).catch(e=>msg(e.message))})
+ M.addEventListener('input',({target:t})=>{
+  if(t.id==='scriptText'){if(work||playing)stop();text=t.value}
+  if(t.id==='vQuery'){query=t.value;list()}
+  if(t.id==='voiceVol')storeKV('dialogueLevel',+t.value)
+  if(t.dataset.param){const k=t.dataset.param;picked()[k]=+t.value;el('val'+k).textContent=t.value}
+ })
+ M.addEventListener('change',async({target:t})=>{
+  if(t.id==='emotion'){stop();emotion=+t.value;setLine(script(i,emotion))}
+  if(t.id==='session'){stop();scene=+t.value;render()}
+  if(t.id==='region'){filter=t.value;list()}
+  if(t.id==='gender'){gender=t.value;list()}
+  if(t.id==='takeLimit')storeKV('takeLimit',+t.value)
+  if(t.id==='gpu'){storeKV('voiceGPU',t.checked);v.restart();msg('Applied on next generation')}
+  if(t.id==='castFile'&&t.files[0]){
+   try{
+    if(t.files[0].size>100000)throw Error('Choose a cast JSON file.')
+    const profiles=v.validate(JSON.parse(await t.files[0].text()))
+    profiles.forEach((p,j)=>{if(!C[j].locked){prev[j]=C[j];C[j]=p}})
+    put('prev',prev);v.save();reset();render();msg('Imported unlocked roles. Existing locks preserved.')
+   }catch(e){el('importState').textContent='Import failed · '+e.message}
+  }
+ })
+ function brass(c,x,y,scale=1){
+  c.save();c.translate(x,y);c.scale(scale,scale)
+  const gold=c.createLinearGradient(-58,0,58,0)
+  ;['#63351f','#fbe19a','#b57936','#f8c978','#4e2719'].forEach((q,j)=>gold.addColorStop(j/4,q))
+  function slab(x,y,w,h,r,f=gold,b='#21121b',n=4){c.fillStyle=f;c.strokeStyle=b;c.lineWidth=n;c.beginPath();c.roundRect(x,y,w,h,r);c.fill();c.stroke()}
+  slab(-10,60,20,310,6);slab(-18,91,36,27,6)
+  c.strokeStyle='#201218';c.lineWidth=22
+  c.beginPath();c.moveTo(-61,-11);c.lineTo(-61,21);c.bezierCurveTo(-61,105,61,105,61,21);c.lineTo(61,-11);c.stroke()
+  c.strokeStyle=gold;c.lineWidth=13;c.stroke()
+  slab(-50,-13,100,18,7);slab(-43,-75,86,134,36)
+  slab(-35,-65,70,115,29,'#271e20','#e4a256',3)
+  for(let j=0;j<10;j++){const y=-55+j*10.8,w=32-Math.max(0,Math.abs(j-4.5)-3)*7;slab(-w,y,w*2,5,2,gold,'#361c14',1)}
+  slab(-5,-63,10,112,4,gold,'#5a2d16',2)
+  slab(-17,-17,34,34,17,'#511c23','#f2c26d',3);c.fillStyle='#ffdda0';c.font='bold 20px Georgia';c.textAlign='center';c.fillText('T',0,7)
+  for(const x of [-61,61])slab(x-10,-15,20,24,8)
+  c.restore()
+ }
+ function frame(ms){
+  if(!active||!el('boothArt'))return false
+  const dt=Math.min(.06,(ms-last)/1000);last=ms;if(!pause)clock+=dt
+  const c=el('boothArt').getContext('2d'),t=clock
+  c.save();c.fillStyle='#2a1720';c.fillRect(0,0,1080,610)
+  if(booth.naturalWidth)c.drawImage(booth,0,0,1080,610)
+  const glow=c.createRadialGradient(540,0,0,540,0,470)
+  glow.addColorStop(0,'rgba(255,186,88,'+(.22+.02*Math.sin(t*2))+')');glow.addColorStop(1,'#fff00000')
+  c.fillStyle=glow;c.fillRect(0,0,1080,610)
+  for(let j=0;j<39;j++){c.fillStyle='#ffe5b356';c.fillRect(245+(j*139+12*Math.sin(j+t*.4))%600,520-(t*8+j*83)%520,2,2)}
+  const f=performing,hidden=blinded(),role=f?.role,u=f?.audio.elapsed()||0,reading=playing&&!pause
+  function actor(j,x,height,angle){
+   const a=actors[j],speaking=reading&&j===f?.j
+   a.spin=0;a.rot=angle+.035*Math.sin(t*.82+j);a.h=height;a.x=x;a.y=0;a.phase=0;a.gaze=Math.sin(angle)*1.3+.1*Math.sin(t);a.down=.05
+   a.mood=speaking?role.mood:work?12:reading?1:0;a.listen=!speaking&&reading;a.speaking=speaking;a.score=null;a.pauseMusic=true
+   a.viseme=speaking?f.audio.sample(role):null;a.talk=!!a.viseme?.active
+   if(speaking)deliveryLibrary.direct(a,role,u)
+   if(speaking&&!a.onMic){if(j)ensemble.signal(a,'gesture',t);else a.reaching=true}else a.reaching=false
+   a.onMic=speaking
+   c.save();c.translate(x,height+65);drawPlayer(c,a,t);c.restore()
+  }
+  if(hidden){c.fillStyle='#110e19a1';c.fillRect(0,0,1080,610);brass(c,540,275,1.7)}
+  else if(mode===3){
+   const order=sceneList(),k=f?.k||0,j=order[k][0],other=(order[k+1]||order[k-1])[0]
+   actor(k%2?other:j,305,845,.65);actor(k%2?j:other,775,845,-.65);brass(c,535,388,.88)
+  }else{actor(i,515,i?1120:902,.22);brass(c,742,395,1.17)}
+  const shade=c.createLinearGradient(0,448,0,610);shade.addColorStop(0,'#0c091000');shade.addColorStop(1,'#0c0910f0');c.fillStyle=shade;c.fillRect(0,448,1080,162);c.restore()
+  const pen=el('signal').getContext('2d');pen.clearRect(0,0,920,74)
+  const wave=f?.audio.take.clip[4]||'',pos=u/.04,peak=reading?+wave[Math.floor(pos)]||0:0
+  for(let j=0;j<117;j++){
+   const r=wave.length?j/117*wave.length:0,h=wave.length?2+Number(wave[Math.floor(r)]||0)*5:3+3*Math.abs(Math.sin(j*.3))
+   pen.fillStyle=r<=pos&&reading?'#ffcb6b':'#b583498c';pen.fillRect(170+5*j,37-h/2,3,h)
+  }
+  for(const x of [74,846]){
+   pen.fillStyle='#e7c58b';pen.beginPath();pen.roundRect(x-62,6,124,62,6);pen.fill()
+   pen.save();pen.translate(x,76)
+   for(let j=-6;j<=6;j++){pen.save();pen.rotate(j*.121);pen.fillStyle=j>3?'#ac3423':'#4b3124';pen.fillRect(-1,-61,2,j%3?7:11);pen.restore()}
+   pen.fillStyle='#604531';pen.font='bold 14px Georgia';pen.textAlign='center';pen.fillText('VU',0,-22)
+   pen.rotate(-.71+peak*.13+(reading?.045*Math.cos(19*t+x):0));pen.fillStyle='#9b2118';pen.fillRect(-1.6,-59,3.2,54);pen.restore()
+  }
+  return true
+ }
+ return {frame,open,setup,leave}
+})()
 
 function render(){
  D.body.className=page==='home'?'title':world.visible()?'touring':page==='playing'&&s?.p===2?'dark':page;sky(s&&page==='playing'?s.room||1:0)
  let html='',foot='<footer>'+meta('England &nbsp; / &nbsp; November 1936')+btn('cinema','Between glances','plain small')+btn('supper:0','At supper','plain small')+btn('studyModel:glass','Object study','plain small','eye')+btn('help','How to play','plain small','book')+'</footer>'
  if(page==='home'){
- html=head()+'<section class="hero in"><div class="deco">Episode one</div><h1>Tellshade</h1><h2>The Last Supper at Blackwood Manor</h2><p>Six guests. One seat laid for Conscience.<br>By the second bell, your host will be dead.</p><div class="actions">'+btn('journey','Walk in as Inez','primary','quill')+btn('solo','Play solo')+btn('voices','Voice room')+(offline?'':btn('host','Host a room','','people')+btn('join','Join','', 'exit'))+'</div>'+(saved?btn('resume','Resume as '+names[saved.i]+' · '+(parts[saved.p]||'Lobby')||'Resume','plain'):'')+'</section>'+foot
+ html=head()+'<section class="hero in"><div class="deco">Episode one</div><h1>Tellshade</h1><h2>The Last Supper at Blackwood Manor</h2><p>Six guests. One seat laid for Conscience.<br>By the second bell, your host will be dead.</p><div class="actions">'+btn('journey','Walk in as Inez','primary','quill')+btn('solo','Play solo')+btn('casting','The Casting Room')+btn('voiceSetup',voiceDesk.enabled?'Voice setup':'Install voices · '+voiceDesk.size,'plain small')+(offline?'':btn('host','Host a room','','people')+btn('join','Join','', 'exit'))+'</div>'+(saved?btn('resume','Resume as '+names[saved.i]+' · '+(parts[saved.p]||'Lobby')||'Resume','plain'):'')+'</section>'+foot
  }else if(page==='cast'){
  html=head()+'<section class="panel in">'+meta(mode==='join'?'Invitation':'The six guests')+'<h2>Choose your part</h2><div class="pickgrid">'+range.map(j=>btn('seat:'+j,drawing(j,true)+'<span>'+names[j]+'</span><small>'+roles[j][1]+'</small>','pick '+(j===seat?'active':''))).join('')+'</div><p style="margin-top:1em"><b>'+roles[seat][0]+'.</b> '+roles[seat][3]+'</p>'+
  (mode==='host'?'Invite up to five friends. Unclaimed seats become computer guests. Guilt is drawn when the host starts.':mode==='join'?'<label for="code">Room code</label><input id="code" maxlength="7" value="'+esc(draft.code)+'" placeholder="Seven characters" autocomplete="off" style="text-transform:uppercase">':'<div class="actions">'+['sleuth','random','murder'].map((k,z)=>btn('mode:'+k,['Investigate','Surprise me','Be the killer'][z],mode===k?'active':'')).join('')+'</div><small>'+({sleuth:'Five computer guests. One of them will kill Gideon.',random:'Fate chooses the murderer from all six guests.',murder:'Choose your escape, plant doubt and keep four votes off your name.'})[mode]+'</small>')+
@@ -15086,7 +16046,7 @@ function help(){
 }
 function feed(j=-1){screenplay.show(j)}
 function menu(){
- pop('Tellshade','<h2>House rules</h2><div class="stack">'+btn('voices','Voice room')+btn('cinema','Between glances','plain small')+btn('supper:0','At supper','plain small')+btn('studyModel:glass','Object study','plain small','eye')+btn('help','How to play')+(page==='playing'?btn('recap','Story recap')+btn('hint','Optional hint'):'')+btn('castStudy:1','Cast rehearsal')+btn('studio','Visit Inez’s library')+btn('audio','Audio settings & sound check')+btn('motion',calm?'Enable motion':'Reduce motion')+(s&&page==='playing'?btn('brief','View my private brief')+btn('notes','Open notebook'):'')+
+ pop('Tellshade','<h2>House rules</h2><div class="stack">'+btn('casting','The Casting Room')+btn('voiceSetup','Voice setup','plain small')+btn('cinema','Between glances','plain small')+btn('supper:0','At supper','plain small')+btn('studyModel:glass','Object study','plain small','eye')+btn('help','How to play')+(page==='playing'?btn('recap','Story recap')+btn('hint','Optional hint'):'')+btn('castStudy:1','Cast rehearsal')+btn('studio','Visit Inez’s library')+btn('audio','Audio settings & sound check')+btn('motion',calm?'Enable motion':'Reduce motion')+(s&&page==='playing'?btn('brief','View my private brief')+btn('notes','Open notebook'):'')+
  (s&&!local&&s.host===s.i?s.offline.filter(x=>x!==s.i).map(x=>btn('auto:'+x,'Replace absent '+names[x]+' with a computer guest')).join(''):'')+
  btn('home','Return to title')+'</div><p class="dim">One current game is remembered on this device. A new deal replaces that shortcut. Network rooms expire after 24 hours of inactivity. Use fictional names and messages.</p>')
 }
@@ -15152,6 +16112,9 @@ async function request(a,fresh=false){
 }
 async function doIt(k){
  let [cmd,x,y]=k.split(':'),j=Number(x)
+ if(cmd==='casting'){casting.open();return}
+ if(['journey','solo','host','join'].includes(cmd)&&!offline&&!storeKV('voiceChoiceMade')&&!voiceDesk.enabled){casting.setup(k);return}
+ if(cmd==='voiceSetup'){casting.setup();return}
  if(audition.command(cmd,x,y))return
  if(director.command(cmd,x)||director.active)return
  if(['answerCall','inviteTalk','ally','askAlibi','confirm','tellDeath','reply','askWho','interrupt','joinPair'].includes(cmd)){await interviewCommand(cmd,x,y);return}
@@ -15268,7 +16231,7 @@ async function doIt(k){
   M.style.maxWidth='96vw';M.style.width='1250px';el('rehearsal').src='inez.html'
  }
  if(cmd==='bell'){journal.add('Observation','One press of the desk bell. One note.');fx('bell');pop('Free observation','<h2>One press. One note.</h2><p>The brass button rises slowly. The sound dies away.</p>'+btn('line','Hear Inez','primary','sound'))}
- if(cmd==='line'){houseSound.stopSpeech();if(!sound)houseSound.toggle();houseSound.activate();render();voice.currentTime=0;voice.play().catch(()=>toast('Audio unavailable'));pop('Inez Rios','<blockquote>“Funny. You heard the second bell. I only rang it once.”</blockquote><small>Inez rang it at the demonstration before supper.</small>')}
+ if(cmd==='line'){houseSound.stopSpeech();if(!sound)houseSound.toggle();houseSound.activate();render();houseSound.say(0,'Funny. You heard the second bell. I only rang it once.');pop('Inez Rios','<blockquote>“Funny. You heard the second bell. I only rang it once.”</blockquote><small>Inez rang it at the demonstration before supper.</small>')}
  if(cmd==='vote'){let proof=[...D.querySelectorAll('.proof:checked')].map(x=>x.value);if(proof.length>4)return toast('Choose up to four records.');await request({type:'ready',j:+el('target').value,choice:el('door').value,proof,print:el('publish').checked})}
 }
 D.addEventListener('input',e=>{if(e.target.id==='code')draft.code=e.target.value;if(e.target.id==='notes')storeKV(key+'-notes',e.target.value)})
@@ -15277,6 +16240,10 @@ function refreshRoom(){if(s&&!loading&&(!local||world.visible()&&world.touring&&
 setInterval(refreshRoom,1300)
 D.addEventListener('visibilitychange',()=>{if(!D.hidden)refreshRoom()})
 render();requestAnimationFrame(animate)
+
+if(location.hash==='#casting')casting.open()
+else if(!offline&&voiceDesk.enabled)voiceDesk.install().catch(()=>toast('Voices unavailable. Subtitles remain on.'))
+if(!offline&&'serviceWorker' in navigator)navigator.serviceWorker.register('voice-sw.js',{scope:'./'}).catch(()=>{})
 
 })();</script>
 </body></html>

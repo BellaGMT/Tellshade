@@ -1,0 +1,280 @@
+{
+ "voices": [
+  {
+   "id": "af_heart",
+   "name": "Heart",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_alloy",
+   "name": "Alloy",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_aoede",
+   "name": "Aoede",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_bella",
+   "name": "Bella",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_jessica",
+   "name": "Jessica",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_kore",
+   "name": "Kore",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_nicole",
+   "name": "Nicole",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_nova",
+   "name": "Nova",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_river",
+   "name": "River",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_sarah",
+   "name": "Sarah",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "af_sky",
+   "name": "Sky",
+   "language": "en-us",
+   "gender": "Female"
+  },
+  {
+   "id": "am_adam",
+   "name": "Adam",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_echo",
+   "name": "Echo",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_eric",
+   "name": "Eric",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_fenrir",
+   "name": "Fenrir",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_liam",
+   "name": "Liam",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_michael",
+   "name": "Michael",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_onyx",
+   "name": "Onyx",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_puck",
+   "name": "Puck",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "am_santa",
+   "name": "Santa",
+   "language": "en-us",
+   "gender": "Male"
+  },
+  {
+   "id": "bf_emma",
+   "name": "Emma",
+   "language": "en-gb",
+   "gender": "Female"
+  },
+  {
+   "id": "bf_isabella",
+   "name": "Isabella",
+   "language": "en-gb",
+   "gender": "Female"
+  },
+  {
+   "id": "bm_george",
+   "name": "George",
+   "language": "en-gb",
+   "gender": "Male"
+  },
+  {
+   "id": "bm_lewis",
+   "name": "Lewis",
+   "language": "en-gb",
+   "gender": "Male"
+  },
+  {
+   "id": "bf_alice",
+   "name": "Alice",
+   "language": "en-gb",
+   "gender": "Female"
+  },
+  {
+   "id": "bf_lily",
+   "name": "Lily",
+   "language": "en-gb",
+   "gender": "Female"
+  },
+  {
+   "id": "bm_daniel",
+   "name": "Daniel",
+   "language": "en-gb",
+   "gender": "Male"
+  },
+  {
+   "id": "bm_fable",
+   "name": "Fable",
+   "language": "en-gb",
+   "gender": "Male"
+  }
+ ],
+ "parts": [
+  [
+   "config.json",
+   44,
+   "df34b4f930b23447cd4dc410fabfb42eb3f24e803e6c3f97d618fb359380a36f"
+  ],
+  [
+   "tokenizer.json",
+   3497,
+   "77a02c8e164413299b4b4c403b14f8e0e1c1b727db4d46a09d6327b861060a34"
+  ],
+  [
+   "tokenizer_config.json",
+   113,
+   "be1cb066d6ef6b074b3f15e6a6dd21ac88ff3cdaedf325f0aaed686c70f75d20"
+  ],
+  [
+   "graph0.bin",
+   8000000,
+   "3f058b88d2b6a95c1ad1b3c4ece72f6a824056c7299252a6097a1418c589cd5a"
+  ],
+  [
+   "graph1.bin",
+   8000000,
+   "f89a3471ac310bde22b25875c7599bc156cbbd3ee65476b8bb06f0a7f47634c7"
+  ],
+  [
+   "graph2.bin",
+   8000000,
+   "a190d1b5bf3c70f93ad2588a961a4b85411c46d5ead089daec062a3200902cc2"
+  ],
+  [
+   "graph3.bin",
+   8000000,
+   "62af6b58adae3546147f922f619ed7c8902c26ab46815bd9560b4d95ba61421f"
+  ],
+  [
+   "graph4.bin",
+   8000000,
+   "f9c6cf82af735e216b8a5c36090b607ab349ca5dfce4556f3047343e248a530a"
+  ],
+  [
+   "graph5.bin",
+   8000000,
+   "31c250da3a1f0cf697987539ef66316cbfd2d67d80ec5e8f3c3623550f756f46"
+  ],
+  [
+   "graph6.bin",
+   8000000,
+   "ce990c0f9b7b5d97d81d6c5423cdecdce20326b801ba640718db264c6f062c2e"
+  ],
+  [
+   "graph7.bin",
+   8000000,
+   "2f12e30783a5940678048c5710976e1b44e22239437ee2a818438c56b2d09314"
+  ],
+  [
+   "graph8.bin",
+   8000000,
+   "6557e0a4bf142f5729fe752cc998732b741448423198491657475bdb18df3026"
+  ],
+  [
+   "graph9.bin",
+   8000000,
+   "a90b90dcd3b0c4369b9cbf131775f60073027ec8eb95108e3a95d8c8e424933c"
+  ],
+  [
+   "graph10.bin",
+   8000000,
+   "19bcff910d215f56e23e0bcfece2f4c9c34c039a464be2ce9781de2e3a40aa80"
+  ],
+  [
+   "graph11.bin",
+   4361116,
+   "af24ece114276318b28c40337255bb34171893358db30ec1d503e4b5bdd37d9b"
+  ],
+  [
+   "kernel0.bin",
+   8000000,
+   "6914a03fbd47e04f4ecbe12793350b39bbc326b6121adda990d14c2bf79bb317"
+  ],
+  [
+   "kernel1.bin",
+   8000000,
+   "e568be6e4906bbd1db6c4dc82fb60ba3874ffaf941e7aab3467cfae49d13439a"
+  ],
+  [
+   "kernel2.bin",
+   5596019,
+   "f7a9670d5d48ccfb3045ece46b18a73d92e29abe45e27135f478216e64d5565c"
+  ],
+  [
+   "engine.js",
+   2135212,
+   "9f11b49981f9792bbde1e06dd018eca2ac219194b4d33430429d59759da33647"
+  ],
+  [
+   "bank0.bin",
+   8000000,
+   "5cf754f68b5cdedfc2d656dd573e07f410884f0c22cf66fe7b5b98467e492a5b"
+  ],
+  [
+   "bank1.bin",
+   6622720,
+   "6e538fa691311fc72873143ab71ffbdff1bbbe5a2a3c0cabb2266f487ed9f677"
+  ]
+ ],
+ "size": 130718721
+}

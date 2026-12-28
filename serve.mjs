@@ -15,9 +15,9 @@ http.createServer(async (req,res)=>{
  res.setHeader('Content-Type','application/json');res.setHeader('Cache-Control','no-store')
  res.end(JSON.stringify(await service(db,JSON.parse(t))));return}
  if(path==='/'){res.writeHead(302,{Location:'/manor/play.html'});res.end();return}
- if(!/^\/manor\/[a-z0-9.-]+\.(html|js|woff|jpg|mp3)$/.test(path)){res.writeHead(404);res.end();return}
- const types={jpg:'image/jpeg',js:'application/javascript',woff:'font/woff',html:'text/html;charset=utf-8',mp3:'audio/mpeg'}
+ if(!/^\/manor\/(?:kokoro\/)?[a-z0-9._-]+\.(html|js|woff|jpg|mp3|bin|json)$/.test(path)){res.writeHead(404);res.end();return}
+ const types={bin:'application/octet-stream',json:'application/json',jpg:'image/jpeg',js:'application/javascript',woff:'font/woff',html:'text/html;charset=utf-8',mp3:'audio/mpeg'}
  let buf=readFileSync('public'+path)
- res.setHeader('Content-Type',types[path.split('.').pop()]);res.end(buf)
+ res.setHeader('Content-Length',buf.length);res.setHeader('Content-Type',types[path.split('.').pop()]);res.end(buf)
  }catch(e){res.writeHead(400);res.end(JSON.stringify({error:e.message}))}
-}).listen(port,'0.0.0.0',()=>{for(let a of Object.values(networkInterfaces()).flat().filter(v=>v.family==='IPv4'))console.log('http://'+a.address+':'+port)})
+}).listen(port,'0.0.0.0',()=>{try{for(let a of Object.values(networkInterfaces()).flat().filter(v=>v.family==='IPv4'))console.log('http://'+a.address+':'+port)}catch{console.log('http://127.0.0.1:'+port)}})

@@ -1,0 +1,12 @@
+{
+ "provider":"kokoro","modelVersion":"1.0","profileVersion":1,"status":"provisional",
+ "cast":[
+  {"characterId":"inez_rios","characterName":"Inez Rios","voiceId":"af_heart","speed":1.06,"locked":false},
+  {"characterId":"vera_blackwood","characterName":"Vera Blackwood","voiceId":"bf_emma","speed":0.98,"locked":false},
+  {"characterId":"ada_finch","characterName":"Ada Finch","voiceId":"bf_lily","speed":1.10,"locked":false},
+  {"characterId":"bram_vale","characterName":"Bram Vale","voiceId":"bm_george","speed":0.96,"locked":false},
+  {"characterId":"luc_march","characterName":"Luc March","voiceId":"am_fenrir","speed":1.02,"locked":false},
+  {"characterId":"nell_pike","characterName":"Nell Pike","voiceId":"bf_alice","speed":1.01,"locked":false},
+  {"characterId":"gideon_blackwood","characterName":"Gideon Blackwood","voiceId":"bm_fable","speed":0.92,"locked":false}
+ ]
+}

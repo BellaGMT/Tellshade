@@ -109,6 +109,7 @@ const houseSound=(()=>{
  function sync(){
   if(output)output.gain.setTargetAtTime(sound&&!D.hidden?vol:0,ac.currentTime,.045)
   if(!sound||D.hidden)stopSpeech()
+  if(generated)generated.volume(generated.level*vol)
   if(currentClip)currentClip.volume=Math.min(1,currentClip.gain*vol)
   voice.volume=vol;voice.muted=!sound
   const e=el('audioState')
@@ -124,7 +125,7 @@ const houseSound=(()=>{
  function frame(){
   if(!output||!sound||D.hidden||ac.state!=='running')return
   const t=ac.currentTime
-  priority(!!(speakingNow||currentClip||utterance||!voice.paused&&voice.paused!==undefined))
+  priority(!!(speakingNow||currentClip||generated||!voice.paused&&voice.paused!==undefined))
   if(t-last<.08)return
   const room=page==='playing'?s?.room||0:0
   updateRain(room,t)
@@ -139,8 +140,8 @@ const houseSound=(()=>{
   last=t
  }
 
- const synth=window.speechSynthesis
- let mimeUntil=0,serial=0, utterance=null, speakingNow=false, currentClip=null
+ let generated=null,preparing=false
+ let mimeUntil=0,serial=0, speakingNow=false, currentClip=null
  let performanceCue=null
  function spatial(a,space={}){
   if(!ac||!ac.createMediaElementSource||!ac.createStereoPanner||!space.pan&&!space.filter&&!space.echo)return
@@ -157,22 +158,24 @@ const houseSound=(()=>{
  function pose(a){
   const q=performanceCue
   a.score=null
+  if(preparing&&q?.i===a.i){a.down=.22+.09*Math.sin(performance.now()*.002);return}
   if(!q||a.i!==q.i||a.service||a.walk>.35)return
-  const u=(performance.now()-q.at)*.001
+  const u=generated?generated.elapsed():(performance.now()-q.at)*.001
   const w=Math.min(1,1-(u-q.duration)/q.role.hold)
   if(w>0)deliveryLibrary.direct(a,q.role,u,w)
  }
  function stopSpeech(){
   performanceCue=null
   mimeUntil=0;serial++
-  if(utterance)synth?.cancel()
+  voiceDesk.cancel();generated?.stop();generated=null;preparing=false
   if(currentClip){currentClip.pause();currentClip=null}
-  utterance=null;speakingNow=false
+  speakingNow=false
  }
  let phonetics='',started=0,word=0,wordAt=-1
  // Speech uses the recorded amplitude mask and estimates vowel timing
- // from the script. Device voices can also report exact word boundaries.
+ // from the script.
  function shape(){
+  if(generated)return generated.sample(performanceCue?.role)
   if(currentClip?.part?.clip?.[3])return deliveryLibrary.sample(currentClip.part.clip,currentClip.currentTime,currentClip.part)
   const elapsed=(performance.now()-started)*.001
   let u=currentClip?currentClip.currentTime/(currentClip.duration||5):elapsed/(phonetics.length*.062+.2)
@@ -189,41 +192,42 @@ const houseSound=(()=>{
   if(!sound||D.hidden||i<0)return role?.clip?.[1]
   priority(true)
   const ticket=serial
-  const mood=s?.social?.actors?.[i]?.mood
-  const low=[8,7,5].includes(mood),sharp=[3,10,13].includes(mood)
-  function readLive(){
-   if(!synth||!window.SpeechSynthesisUtterance||ticket!==serial)return
-   let u=utterance=new SpeechSynthesisUtterance(text)
-   const voices=synth.getVoices().filter(v=>/^en[-_]/i.test(v.lang))
-   const male=/daniel|george|male\b|oliver|david|fred|alex|arthur|james|brian|guy|roger|ryan/i
-   const female=/female|samantha|victoria|moira|kate|hazel|serena|karen|zira|sonia|jenny|aria|libby|susan/i
-   const chosen=voices.filter(v=>i===3||i===4||i===6?male.test(v.name)&&!female.test(v.name):!male.test(v.name)||female.test(v.name))
-   const pool=chosen.length?chosen:voices
-   pool.sort((a,b)=>Number(b.lang==='en-GB')-Number(a.lang==='en-GB'))
-   const pref='voiceChoice'+i
-   const cast=pool.find(v=>v.name===storeKV(pref))||pool.find(v=>![0,1,2,3,4,5,6,7].some(n=>v.name===storeKV('voiceChoice'+n)))||pool[0]
-   if(cast&&cast.name!==storeKV(pref))storeKV(pref,cast.name)
-   if(cast)u.voice=cast
-   u.lang=cast?.lang||'en-GB';u.pitch=[1.12,.95,1.05,.7,.85,.87,.77,.89][i];u.rate=[1.03,.91,1.08,.87,.97,.91,.89,.94][i];u.volume=level*vol
-   u.rate*=low?.84:sharp?1.06:1;u.pitch*=mood===5?1.09:low?.94:1;u.volume*=low?.85:1
-   u.onstart=()=>{if(ticket===serial){speakingNow=true;started=performance.now()}}
-   u.onboundary=e=>{if(ticket===serial&&e.name==='word'){word=e.charIndex;wordAt=performance.now()}}
-   u.onend=u.onerror=e=>{if(ticket===serial){if(e.type==='end')mimeUntil=0;speakingNow=false;utterance=null}}
-   synth.resume();synth.speak(u)
-   setTimeout(()=>{if(ticket===serial&&utterance)stopSpeech()},Math.max(9500,text.length*116))
+  if(i>6){mimeUntil=0;return}
+  if(voiceDesk.enabled){
+   const p=voiceDesk.cast[i]
+   preparing=true;mimeUntil=0
+   const noteTimer=setTimeout(()=>{if(serial===ticket&&preparing)toast('Preparing local speech…')},1500)
+   const timer=setTimeout(()=>{if(serial===ticket&&preparing){stopSpeech();toast('Speech timed out · subtitles available. Replay to retry.')}},65000)
+   voiceDesk.get(p,text,role.name,false).then(take=>{
+    if(serial!==ticket||!sound||D.hidden)return
+    preparing=false;speakingNow=true
+    const strength=role.projection==='near'?.6:role.projection==='call'?1.12:1
+    const lineLevel=level*strength*(storeKV('dialogueLevel')??1)
+    generated=voiceDesk.play(take,p,{echo:role.projection==='call'?.105:0,...space,level:lineLevel*vol},()=>{
+     if(ticket===serial){generated=null;speakingNow=false}
+    })
+    generated.level=lineLevel
+    performanceCue={i,role,at:performance.now(),duration:generated.duration}
+   }).catch(e=>{
+    if(serial!==ticket)return
+    preparing=speakingNow=false;performanceCue=null
+    if(e.name!=='AbortError')toast('Voice unavailable · use replay to retry, or continue with subtitles.')
+   }).finally(()=>{clearTimeout(timer);clearTimeout(noteTimer)})
+   return Math.max(1.55,text.length*.045)
   }
+  if(storeKV('voiceMode')!=='archive'){mimeUntil=0;return}
   const take=recordings[i]?.[text]
   if(take){
    const a=currentClip=new Audio(take[0])
    a.part=role;spatial(a,{echo:role?.projection==='call'?.115:0,...space});a.gain=level;a.env=take[2];a.volume=Math.min(1,level*vol)
    a.onplaying=()=>{if(serial===ticket)speakingNow=true}
    a.onended=()=>{if(serial===ticket){mimeUntil=0;speakingNow=false;currentClip=null}}
-   const fallback=()=>{if(serial===ticket&&a===currentClip){currentClip=null;speakingNow=false;readLive()}}
+   const fallback=()=>{if(serial===ticket&&a===currentClip){currentClip=null;speakingNow=false;mimeUntil=0}}
    a.onerror=fallback
    if(typeof a.play==='function')a.play().catch(fallback);else fallback()
    return take[1]+.15
   }
-  readLive()
+  mimeUntil=0
  }
  function toggle(){sound=!sound;if(sound){if(vol<.03)vol=.78;activate();play('bell',.88)}else {voice.pause();stopSpeech()};storeKV('fx',sound);sync()}
  function slider(id,name,v){
@@ -231,7 +235,7 @@ const houseSound=(()=>{
   return '<div class="houseMix"><label for="'+id+'">'+name+'</label><input id="'+id+'" type="range" min="0" max="100" value="'+value+'"><output for="'+id+'" id="'+id+'Read">'+value+'%</output></div>'
  }
  function panel(){
-  pop('Sound in the house','<h2>Audio</h2><p id="audioState"></p>'+slider('level','Master volume',vol)+slider('weather','Rain and thunder',mix.weather)+slider('shoe','Footsteps',mix.shoe)+'<div class="actions">'+btn('checkBell','Test bell','primary','sound')+btn('sound',sound?'Mute':'Enable audio')+btn('line','Hear Inez')+'</div><p class="dim">Room sounds soften during dialogue. Some voices depend on your device. Captions stay on.</p><h4>Try the floors</h4><div class="actions">'+['Wood','Marble','Carpet','Tile'].map(x=>btn('surface:'+x.toLowerCase(),x)).join('')+'</div><details><summary>Recording credits</summary><p class="dim" style="white-space:pre-line;overflow-wrap:anywhere">/*CREDITS*/</p></details>')
+  pop('Sound in the house','<h2>Audio</h2><p id="audioState"></p>'+slider('level','Master volume',vol)+slider('weather','Rain and thunder',mix.weather)+slider('shoe','Footsteps',mix.shoe)+'<div class="actions">'+btn('voiceSetup','Voice setup')+btn('checkBell','Test bell','primary','sound')+btn('sound',sound?'Mute':'Enable audio')+btn('line','Hear Inez')+'</div><p class="dim">Room sounds soften during dialogue. Choose local Kokoro voices, original recordings or subtitles in Voice setup. Captions stay on.</p><h4>Try the floors</h4><div class="actions">'+['Wood','Marble','Carpet','Tile'].map(x=>btn('surface:'+x.toLowerCase(),x)).join('')+'</div><details><summary>Recording credits</summary><p class="dim" style="white-space:pre-line;overflow-wrap:anywhere">/*CREDITS*/</p></details>')
   sync()
  }
  D.addEventListener('pointerdown',()=>{if(sound&&(!unlocked||ac?.state!=='running'))activate()},{capture:true})
@@ -250,7 +254,7 @@ const houseSound=(()=>{
  function dimmer(active){
   if(duck){duck.active=undefined;duck.gain.setTargetAtTime(active?.012:1,ac.currentTime,active?.025:.26)}
  }
- return {pose,spatial,dimmer,level:()=>vol,foot,location,shape,frame,play,sync,activate,toggle,panel,say,stopSpeech,speaking:()=>speakingNow,lips:()=>!currentClip&&!speakingNow&&!utterance?performance.now()<mimeUntil:speakingNow&&(!currentClip||currentClip.env[Math.floor(currentClip.currentTime/(currentClip.part?.clip?.[3] ? .04 : .06))]==="1")}
+ return {pose,spatial,dimmer,level:()=>vol,foot,location,shape,frame,play,sync,activate,toggle,panel,say,stopSpeech,speaking:()=>speakingNow||preparing,lips:()=>generated?generated.sample(performanceCue?.role).active:!currentClip&&!speakingNow?performance.now()<mimeUntil:speakingNow&&(!currentClip||currentClip.env[Math.floor(currentClip.currentTime/(currentClip.part?.clip?.[3] ? .04 : .06))]==="1")}
 })()
 
 window.tellshadeStep=(i,level)=>{houseSound.activate();houseSound.foot(0,i%2?-1:1,'wood',level*.76)}

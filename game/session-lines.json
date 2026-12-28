@@ -1,0 +1,9 @@
+{
+"common":"I thought I heard someone in the library, but when I opened the door, there was nobody there.",
+"scenes":{
+"Dinner at Blackwood":[[6,"I invited each of you because I trust your discretion."],[1,"How unusually optimistic of you, Father."],[3,"Perhaps we should hear what he has to say."],[4,"Oh, I've been looking forward to this."],[2,"Are we certain this is the appropriate time?"],[5,"Shall I bring another bottle, sir?"],[0,"Something tells me I should be taking notes."]],
+"Private questioning":[[0,"When did you last see him, Miss Blackwood?"],[1,"I was in the drawing room when the lights went out."],[0,"That wasn't quite my question."],[1,"No. I rather hoped you wouldn't notice."]],
+"The discovery":[[5,"Help! Somebody, please! Mr. Blackwood isn't breathing!"],[3,"Stand back. Nell, give me the lamp."],[2,"But he was just here. We were talking."],[1,"Father? Please... Say something."]],
+"The confrontation":[[3,"You have made a rather serious mistake, Miss Rios."],[0,"Which one? I keep a list."],[4,"She was with me. Ask anyone."],[2,"I was there. You never came in."]],
+"Final accusations":[[0,"You had the key all evening."],[2,"A key, yes. To the little cash box."],[1,"Give it to her, Ada."],[5,"If that's a cash box key, I'm the Queen of Spain."]]
+}}

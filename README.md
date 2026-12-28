@@ -4,7 +4,7 @@
 
 ## Play
 
-Install Node.js 24. No npm packages are required. From the project root, run
+Install Node.js 24. The game, 28 prepared voice samples and dinner rehearsal need no npm installation. From the project root, run
 
 ```sh
 node serve.mjs
@@ -14,6 +14,21 @@ Open [Blackwood Manor](http://127.0.0.1:8787/) on the host computer. Friends on 
 
 On Windows, you can also launch the server by double-clicking `Start-Tellshade.cmd`. See [the playtest guide](START-HERE.txt) for controls and current limitations.
 
+## The Casting Room
+
+[Open the studio locally](http://127.0.0.1:8787/manor/play.html#casting) and select **Scenes → Play scene**. Seven provisional voices are ready to audition. Nothing is locked. Use **Cast sheet** to export or import a working cast.
+
+The full downloadable bundle includes the runtime. To generate new dialogue from a GitHub checkout, prepare the optional 130.7 MB pack once from the project root, then launch the server.
+
+```sh
+npm ci --ignore-scripts --prefix tools
+node tools/prepare-voices.mjs
+node make.mjs
+node serve.mjs
+```
+
+Select **Install voices** in the game, or type an audition and press **Play**. The model runs locally. Read the [casting guide](VOICE_CASTING.md), [technical notes](VOICE_SYSTEM.md), [performance results](VOICE_PERFORMANCE.md) and [voice credits](VOICE_LICENSES.md).
+
 ## Develop
 
 Edit the source in [game](game/), then run the following command to rebuild the multiplayer client and create a standalone single-player file.
@@ -22,7 +37,7 @@ Edit the source in [game](game/), then run the following command to rebuild the 
 node make.mjs standalone.html
 ```
 
-The multiplayer client lives in `public/manor/play.html`. Open the generated `standalone.html` directly in a browser for offline play.
+The multiplayer client lives in `public/manor/play.html`. Open the generated `standalone.html` directly in a browser for offline play with prepared samples. Custom synthesis requires the served version.
 
 ## Test
 
@@ -32,6 +47,7 @@ node audit.mjs
 node game/validate.mjs
 node game/social-test.mjs
 node game/voice-test.mjs
+node game/casting-test.mjs
 node game/seating-test.mjs
 ```
 
